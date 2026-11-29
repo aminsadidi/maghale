@@ -189,16 +189,16 @@ def main():
     # --- Fig p5: validity of the adiabatic (paper) formula and detector jitter
     fig, ax = plt.subplots(1, 3, figsize=(15, 4.3))
     GT = rates(D, ('single', 10))['GT']; tau = np.linspace(0, 6e3 / GT, 1500)          # ps
-    gP = paper_g2(tau * 1e-3, GT, Om); ax[0].plot(tau, gP, 'k-', lw=2.2, label='paper formula (adiabatic)')
+    gP = paper_g2(tau * 1e-3, GT, Om); ax[0].plot(tau, gP, 'k-', lw=2.2, label='analytic weak-Rabi solution (Eq. 6)')
     for gd_ueV, ls in ((0, '--'), (10, '-.'), (100, ':')):
-        gE = exact_g2(tau * 1e-3, GT, Om, 0.0, gd_ueV / HB); ax[0].plot(tau, gE, ls, lw=2, label=f'exact master eq., hbar gamma* = {gd_ueV} ueV')
+        gE = exact_g2(tau * 1e-3, GT, Om, 0.0, gd_ueV / HB); ax[0].plot(tau, gE, ls, lw=2, label=f'full master equation, hbar gamma* = {gd_ueV} ueV')
     ax[0].set_title(f'(a) single rod, h = 10 nm (hbar Gamma_T = {HB*GT:.0f} ueV)', fontsize=10.5); ax[0].set_xlabel('delay tau (ps)'); ax[0].set_ylabel('g2(tau)'); ax[0].legend(fontsize=8.5)
     # ratio of exact width to paper width vs gamma*/Gamma
     rr = np.logspace(-2, 2, 40); wr = []
     for r in rr:
         tt = np.linspace(0, 20, 4000); wr.append(width(tt, exact_g2(tt, 1.0, 0.1, 0.0, r)) / width(tt, paper_g2(tt, 1.0, 0.1)))
     ax[1].semilogx(rr, wr, 'k-', lw=2); ax[1].axhline(1, c='0.5', lw=1)
-    ax[1].set_xlabel('gamma* / Gamma_T'); ax[1].set_ylabel('tau_ab(exact) / tau_ab(paper formula)'); ax[1].set_title('(b) when is the adiabatic formula exact?', fontsize=10.5)
+    ax[1].set_xlabel('gamma* / Gamma_T'); ax[1].set_ylabel('tau_ab(full) / tau_ab(Eq. 6)'); ax[1].set_title('(b) full solution / analytic solution', fontsize=10.5)
     # jitter: measured g2(0) vs structure for detector FWHM 20, 50 ps
     for fw, mk in ((20, 'o'), (50, 's')):
         for k in kinds:
