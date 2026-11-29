@@ -1,7 +1,7 @@
 @echo off
 rem RUN_TRIMER.bat - ring-trimer BEM campaign (MATLAB + MNPBEM17). Resumes automatically: if the PC restarts, run this file again.
-rem   RUN_TRIMER.bat          full campaign (both bands 1320 / 1550 nm, about 4-6 days)
-rem   RUN_TRIMER.bat quick    first look, 1550 nm only (about 1 day)
+rem   RUN_TRIMER.bat          full campaign (both bands 1320 / 1550 nm, about 2-4 days)
+rem   RUN_TRIMER.bat quick    first look, 1550 nm only (about half a day)
 cd /d "%~dp0"
 title ring trimer BEM - DO NOT CLOSE THIS WINDOW
 if not exist "%~dp0logs" mkdir "%~dp0logs"
