@@ -9,15 +9,16 @@ function job_tri2(spec, outdir)
 %    G<nm>   gap between R1 and R2 (default 40);  N<n> refractive index of the host (default 1.5)
 %    P       emitter positions on a line across the gap, x = 0 ... gap/2 - 3 nm (distance to the tip h = gap/2 - x)
 %    E       single rod only: emitter on the rod axis facing the tip of R1, at distances h = 4..40 nm from the tip (labels h<value>)
+%    W<s>    single rod only: emitter at s nm from the R1 surface, polar angles 0..90 deg around the tip cap (t<deg>) and on the side (s30, s60, smid)
 %  e.g. 'L270_c3' (dimer), 'L270_R300_A35_Y160_c2' (trimer), 'S_L300_H3_M' (single rod, 3 nm mesh)
 %  Output columns as in job_trimer.
-n = 1.5;  g = 40;  pline = false;  eline = false;  D = 60;  L = 300;  L3 = 0;  A = 35;  X3 = 0;  Y3 = 160;  single = false;  h = 5;  mtest = false;  chunk = 0;  sub = 0;
+n = 1.5;  g = 40;  pline = false;  eline = false;  wdist = 0;  D = 60;  L = 300;  L3 = 0;  A = 35;  X3 = 0;  Y3 = 160;  single = false;  h = 5;  mtest = false;  chunk = 0;  sub = 0;
 tok = strsplit(spec, '_');
 for k = 1:numel(tok)
     t = tok{k};  v = str2double(t(2:end));
     switch t(1)
         case 'L', L = v;   case 'R', L3 = v;  case 'A', A = v;  case 'X', X3 = v;  case 'Y', Y3 = v;
-        case 'G', g = v;   case 'N', n = v;   case 'P', pline = true;  case 'E', eline = true;
+        case 'G', g = v;   case 'N', n = v;   case 'P', pline = true;  case 'E', eline = true;  case 'W', wdist = v;
         case 'S', single = true;  case 'H', h = v;  case 'M', mtest = true;  case 'c', chunk = v;  case 'k', sub = v;
         otherwise, error('job_tri2: unknown token %s', t);
     end
@@ -57,6 +58,14 @@ if eline
     if ~single, error('job_tri2: E (distance line) is for the single rod only'); end
     hs = [4 6 8 10 12 15 20 25 30 40];  pos = [(-g / 2 + hs(:)), 0 * hs(:), 0 * hs(:)];   % tip of R1 is at x = -g/2
     plab = arrayfun(@(x) sprintf('h%g', x), hs, 'UniformOutput', false);
+end
+if wdist > 0   % W<s>: single rod, emitter at distance s from the surface of R1, around the tip cap and along the side
+    if ~single, error('job_tri2: W (angular scan) is for the single rod only'); end
+    xcap = -g / 2 - D / 2;  rr = D / 2 + wdist;  th = [0 15 30 45 60 75 90];
+    pos = [xcap + rr * cosd(th(:)), rr * sind(th(:)), 0 * th(:)];
+    xside = [xcap - 30, xcap - 60, -xc];                                    % side of the cylinder, up to the rod centre
+    pos = [pos; xside(:), rr + 0 * xside(:), 0 * xside(:)];
+    plab = [arrayfun(@(t) sprintf('t%g', t), th, 'UniformOutput', false), {'s30', 's60', 'smid'}];
 end
 np = size(pos, 1);
 pt = compoint(p, pos, op);
