@@ -39,7 +39,7 @@ C.gstar_ueV = [1 10];            % pure dephasing for the indistinguishability e
 C.gold = 'gold.dat';             % Johnson-Christy (MNPBEM table)
 switch mode
     case 'ci'                    % very small, coarse run that exercises every code path (GitHub test)
-        C.bands = 1550; C.R = 25; C.phi = [75 90]; C.xoff = [0 30]; C.sgap = 10; C.rtip = 20; C.Ltune = [-10 10];
+        C.bands = [1320 1550]; C.R = 25; C.phi = [75 90]; C.xoff = [0 30]; C.sgap = 10; C.rtip = 20; C.Ltune = [-10 10];
         C.hscreen = 14; C.hfine = 14; C.hcheck = 12; C.lamspec = [1450 1500 1550 1600 1650]; C.topK = 1; C.budget_h = 2; C.refine = true;
     case 'quick'                 % one band, two radii: a first look in about a day
         C.bands = 1550; C.R = [20 30]; C.phi = [60 75 90]; C.xoff = [0 30 100]; C.sgap = 10; C.rtip = 20; C.topK = 3; C.budget_h = 30;
