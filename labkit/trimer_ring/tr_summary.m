@@ -31,7 +31,7 @@ for b = C.bands
         for q = 1:3
             ax = subplot(2, 3, (fi - 1) * 3 + q);  hold(ax, 'on');  box(ax, 'on');
             for r = 1:numel(C.R)
-                sel = rows(cellfun(@(x) strcmp(x.G.fam, fam) && x.b == b && x.G.R == C.R(r) && x.G.b == 0 && x.G.L3 == x.G.L, rows));
+                sel = rows(cellfun(@(x) strcmp(x.G.fam, fam) && x.b == b && x.G.R == C.R(r) && x.G.b == famb(fam, C) && x.G.L3 == x.G.L, rows));
                 if isempty(sel), continue; end
                 a = cellfun(@(x) x.G.a, sel);  [a, o] = sort(a);  sel = sel(o);
                 switch q
@@ -95,4 +95,8 @@ end
 
 function xline_(ax, x)
 yl = get(ax, 'YLim');  plot(ax, [x x], yl, ':', 'Color', [0.4 0.4 0.4], 'HandleVisibility', 'off');
+end
+
+function b = famb(fam, C)
+if strcmp(fam, 'shift'), b = C.sgap(1); else, b = 0; end
 end

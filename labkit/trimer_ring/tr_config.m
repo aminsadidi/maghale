@@ -6,7 +6,7 @@ function C = tr_config(mode)
 %              The circle of radius R centred on the emitter passes through both tips (supervisor's construction).
 %    R3      : third rod. Family RING: lies along a radius, its inner tip ON the circle (or rtip nm outside it),
 %              at polar angle phi (90 deg = straight above the emitter).
-%              Family SHIFT: R3 vertical (as at phi = 90) but moved left/right by xoff.
+%              Family SHIFT: R3 vertical, its tip sgap nm above the dimer surface, moved left/right by xoff.
 %              Family DUAL: as RING at phi = 90, R3 length tuned to the OTHER band (pump/emission double resonance).
 %              Family DOLMEN: reference, R3 parallel to the dimer (previous final design).
 %  Bands: every geometry is evaluated at 1320 and 1550 nm; the arm length L of the dimer is tuned per band and gap.
@@ -18,6 +18,7 @@ C.bands = [1320 1550];           % target wavelengths (nm)
 C.R = [20 25 30 40];             % circle radius = emitter-tip distance (nm), gap = 2R
 C.phi = [45 52.5 60 67.5 75 82.5 90];   % RING: polar angles of R3 (deg); mirror images (180 - phi) are identical -> not computed
 C.xoff = [0 15 30 60 100 150];   % SHIFT: lateral offsets of the vertical R3 (nm); -xoff is the mirror image
+C.sgap = [10 20];                % SHIFT: gap between the R3 tip and the top surface of the dimer (nm)
 C.rtip = [10 20 40];             % RING at 90 deg with R3 tip at R + rtip (nm)
 C.dmin = 5;                      % minimal surface-to-surface distance between rods (nm); closer geometries are skipped
 C.emin = 2;                      % minimal emitter-surface distance (nm)
@@ -38,9 +39,9 @@ C.gstar_ueV = [1 10];            % pure dephasing for the indistinguishability e
 C.gold = 'gold.dat';             % Johnson-Christy (MNPBEM table)
 switch mode
     case 'ci'                    % very small, coarse run that exercises every code path (GitHub test)
-        C.bands = 1550; C.R = 25; C.phi = [75 90]; C.xoff = [0 30]; C.rtip = 20; C.Ltune = [-10 10];
+        C.bands = 1550; C.R = 25; C.phi = [75 90]; C.xoff = [0 30]; C.sgap = 10; C.rtip = 20; C.Ltune = [-10 10];
         C.hscreen = 14; C.hfine = 14; C.hcheck = 12; C.lamspec = [1500 1550 1600]; C.topK = 1; C.budget_h = 2; C.refine = false;
     case 'quick'                 % one band, two radii: a first look in about a day
-        C.bands = 1550; C.R = [20 30]; C.phi = [60 75 90]; C.xoff = [0 30 100]; C.rtip = 20; C.topK = 3; C.budget_h = 30;
+        C.bands = 1550; C.R = [20 30]; C.phi = [60 75 90]; C.xoff = [0 30 100]; C.sgap = 10; C.rtip = 20; C.topK = 3; C.budget_h = 30;
 end
 end

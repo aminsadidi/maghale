@@ -1,7 +1,8 @@
 function G = tr_geom(fam, R, L, L3, a, b, C)
 %  TR_GEOM - one geometry: dimer (tips at x = -R, +R, arm length L) plus, unless fam = 'dimer', a third rod R3 (length L3).
 %    fam = 'ring'  : a = phi (deg), b = rtip (nm): R3 along the radius at angle phi, inner tip at distance R + rtip
-%    fam = 'shift' : a = xoff (nm), b = rtip   : R3 vertical (+y), inner tip at (xoff, R + rtip)
+%    fam = 'shift' : a = xoff (nm), b = sgap   : R3 vertical (+y), inner tip at (xoff, D/2 + sgap), i.e. sgap nm above the
+%                    top surface of the dimer, slid sideways (at xoff = 0 it is straight above the emitter)
 %    fam = 'dolmen': a = Y3 (nm, centre height), b unused : R3 parallel to x, centred at (0, Y3)
 %    fam = 'dimer' : no R3
 %  Output: struct with capsules (centre c, unit axis u, length L, diameter D), validity flags, a canonical key
@@ -14,7 +15,7 @@ switch fam
         u = [cosd(a), sind(a), 0];  tip = (R + b) * u;
         caps(3) = struct('c', tip + u * L3 / 2, 'u', u, 'L', L3, 'D', D);
     case 'shift'
-        u = [0 1 0];  tip = [a, R + b, 0];
+        u = [0 1 0];  tip = [a, D / 2 + b, 0];
         caps(3) = struct('c', tip + u * L3 / 2, 'u', u, 'L', L3, 'D', D);
     case 'dolmen'
         caps(3) = struct('c', [0, a, 0], 'u', [1 0 0], 'L', L3, 'D', D);
@@ -61,7 +62,7 @@ end
 function s = label(G)
 switch G.fam
     case 'ring',   s = sprintf('ring R=%g phi=%g rtip=%g L=%g L3=%g', G.R, G.a, G.b, G.L, G.L3);
-    case 'shift',  s = sprintf('shift R=%g xoff=%g rtip=%g L=%g L3=%g', G.R, G.a, G.b, G.L, G.L3);
+    case 'shift',  s = sprintf('shift R=%g xoff=%g sgap=%g L=%g L3=%g', G.R, G.a, G.b, G.L, G.L3);
     case 'dolmen', s = sprintf('dolmen R=%g Y3=%g L=%g L3=%g', G.R, G.a, G.L, G.L3);
     otherwise,     s = sprintf('dimer R=%g L=%g', G.R, G.L);
 end

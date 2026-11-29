@@ -5,7 +5,7 @@ function tr_main(mode)
 %  Stages (each skips everything already on disk, so a stopped run simply continues where it was):
 %    0  smoke test (small rod), timing of this computer, first time estimate
 %    T  dimer arm length L tuned for each band (1320, 1550 nm) and each radius R: maximise Fp(x dipole, centre) at the band
-%    A  screening at both bands, mesh C.hscreen: RING (phi), SHIFT (xoff), TIP (R3 tip further out), DUAL, DOLMEN (reference)
+%    A  screening at both bands, mesh C.hscreen: RING (phi), SHIFT (xoff, sgap), TIP (R3 tip further out), DUAL, DOLMEN (reference)
 %    B  adaptive refinement: phi and xoff halfway between the best value and its neighbours
 %    C  full spectra (C.lamspec, mesh C.hfine) of the best geometries; how many is set by the remaining time budget
 %    D  mesh check (C.hcheck) of the best geometry per band
@@ -66,7 +66,7 @@ for b = C.bands
     for R = C.R
         L = Lt(tkey(b, R));
         for phi = C.phi, plan{end + 1} = {tr_geom('ring', R, L, L, phi, 0, C), b}; end %#ok<AGROW>
-        for x = C.xoff, plan{end + 1} = {tr_geom('shift', R, L, L, x, 0, C), b}; end %#ok<AGROW>
+        for sg = C.sgap, for x = C.xoff, plan{end + 1} = {tr_geom('shift', R, L, L, x, sg, C), b}; end, end %#ok<AGROW>
         for rt = C.rtip, plan{end + 1} = {tr_geom('ring', R, L, L, 90, rt, C), b}; end %#ok<AGROW>
         if isKey(Lt, tkey(ob(1), R)) && ob(1) ~= b
             L3 = Lt(tkey(ob(1), R)) + 20;                          % R3 resonant near the other band (single rod ~ dimer arm + 20 nm)
@@ -90,10 +90,12 @@ if C.refine
                 [~, i] = max(sc);  nb = ph(max(i - 1, 1):min(i + 1, numel(ph)));
                 for v = unique((nb(1:end - 1) + nb(2:end)) / 2), add{end + 1} = {tr_geom('ring', R, L, L, v, 0, C), b}; end %#ok<AGROW>
             end
-            [xs, sc] = famscores(plan, 'shift', R, b, C, root, 0);
-            if numel(xs) >= 2
-                [~, i] = max(sc);  nb = xs(max(i - 1, 1):min(i + 1, numel(xs)));
-                for v = unique((nb(1:end - 1) + nb(2:end)) / 2), add{end + 1} = {tr_geom('shift', R, L, L, v, 0, C), b}; end %#ok<AGROW>
+            for sg = C.sgap
+                [xs, sc] = famscores(plan, 'shift', R, b, C, root, sg);
+                if numel(xs) >= 2
+                    [~, i] = max(sc);  nb = xs(max(i - 1, 1):min(i + 1, numel(xs)));
+                    for v = unique((nb(1:end - 1) + nb(2:end)) / 2), add{end + 1} = {tr_geom('shift', R, L, L, v, sg, C), b}; end %#ok<AGROW>
+                end
             end
         end
     end
