@@ -100,6 +100,7 @@ This file is the project's memory. It holds everything the users and the supervi
 - (2026-11-23) The supervisor approved the English Tamm report (`tamm/report/tamm_report_en.pdf`); it is being sent to Prof. Paternò as a reply in his thread (his reply of 2026-11-05 said "go ahead").
 - Lumerical is not needed for the Tamm work. The Lumerical priority is nanorod campaign 3 on the supervisor's PC (`lab_update_c3.zip` → `C3.bat`).
 
+- (2026-11-29) The supervisor's own paper (Bagheri Harouni & Rafieian Najaf Abadi, Plasmonics 12:1-8 (2017), QD near one/two metal spheres, DKW Green function, CW weak drive, anti-bunching time vs distance) is the group's prior work: treat the single rod / dimer / trimer distance study as its nanorod, telecom, real-gold generalisation; cite it and compare with it explicitly.
 ## Change log
 - 2026-11-22 Skill created from the full conversation history.
 - 2026-11-22 Supervisor's single rod / dimer / trimer distance study recorded (section 7).
