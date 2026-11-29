@@ -104,6 +104,9 @@ This file is the project's memory. It holds everything the users and the supervi
 - (2026-11-29) Trimer direction: circle of radius R centred on the emitter through both dimer tips; R3 with one tip on the circle, rotated by phi (90 deg expected best); then R3 slid left/right; targets 1320 AND 1550 nm; goal: everything enhanced for indistinguishable single photons. Campaign code: `labkit/trimer_ring/` (zip `lab_trimer_ring.zip`, runs on the supervisor's PC, no duplicate solves).
 - (2026-11-29) **Never critique the supervisor's papers** in reports or chat. Use them as the framework, show agreement, and present our extensions (full solution, pulsed, real metal) neutrally as our own results. Focus on our own article.
 - (2026-11-29) The supervisor's own paper (Bagheri Harouni & Rafieian Najaf Abadi, Plasmonics 12:1-8 (2017), QD near one/two metal spheres, DKW Green function, CW weak drive, anti-bunching time vs distance) is the group's prior work: treat the single rod / dimer / trimer distance study as its nanorod, telecom, real-gold generalisation; cite it and compare with it explicitly.
+### Trifolium study (with Dr. Amos Kiyumbi, 2026-11-29)
+- His paper: arXiv:2603.09279 (single author; now in Optics Communications): FIB-milled trifolium V-groove nanocavities in Au(111) microplates, 15x15 square arrays, pitch ~1.35 um, depths 300/350 nm, reflection 450-900 nm, NA 0.4, normalised to a silver mirror; long-wavelength minimum 716 -> 779 nm. No simulations in the paper. He asked us to reproduce one measured plot first, then a follow-up paper on the cavity modes. Tool: Meep 3D on GitHub Actions (as for Tamm).
+
 ## Change log
 - 2026-11-22 Skill created from the full conversation history.
 - 2026-11-22 Supervisor's single rod / dimer / trimer distance study recorded (section 7).
