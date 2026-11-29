@@ -6,7 +6,8 @@ function tr_main(mode)
 %    0  smoke test (small rod), timing of this computer, first time estimate
 %    T  dimer arm length L tuned for each band (1320, 1550 nm) and each radius R: maximise Fp(x dipole, centre) at the band
 %    A  screening at both bands, mesh C.hscreen: RING (phi), SHIFT (xoff, sgap), TIP (R3 tip further out), DUAL, DOLMEN (reference)
-%    B  adaptive refinement: phi and xoff halfway between the best value and its neighbours
+%    B  adaptive refinement: phi and xoff halfway between the best value and its neighbours; then the arm length of the
+%       three best trimers per band is re-tuned with R3 present (L +-10, +-20 nm)
 %    C  full spectra (C.lamspec, mesh C.hfine) of the best geometries; how many is set by the remaining time budget
 %    D  mesh check (C.hcheck) of the best geometry per band
 %    S  summary tables, figures and the results zip
@@ -100,6 +101,21 @@ if C.refine
         end
     end
     add = runplan(add, C.hscreen, C, root, T0, 'B');
+    plan = [plan, add];
+    % re-tune the arm length with R3 present: R3 shifts the resonance, so the best trimers get L (and L3 = L) +-10, +-20 nm
+    [best, ~] = ranking(plan, C, root);  add = {};
+    for b = C.bands
+        ib = find(cellfun(@(x) x{2} == b && ~strcmp(x{1}.fam, 'dolmen'), best));
+        for k = ib(1:min(3, numel(ib)))
+            G = best{k}{1};
+            for dL = [-20 -10 10 20]
+                L3 = G.L3 + dL * (G.L3 == G.L);
+                Gn = tr_geom(G.fam, G.R, G.L + dL, L3, G.a, G.b, C);
+                add{end + 1} = {Gn, b}; %#ok<AGROW>
+            end
+        end
+    end
+    add = runplan(add, C.hscreen, C, root, T0, 'B2');
     plan = [plan, add];
 end
 
