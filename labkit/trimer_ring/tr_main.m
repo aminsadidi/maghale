@@ -1,4 +1,4 @@
-function tr_main(mode)
+function tr_main(mode, wid, nw)
 %  TR_MAIN - "ring trimer" BEM campaign for the supervisor's PC (MATLAB R2018b or newer + MNPBEM17, bundled in this folder).
 %  Run with RUN_TRIMER.bat, or in MATLAB:  cd <this folder>; tr_main      (tr_main('quick') or tr_main('ci') for shorter runs)
 %
@@ -14,6 +14,8 @@ function tr_main(mode)
 %  Every geometry is identified by its rods only (canonical key, mirror images merged): the same rods are never solved twice,
 %  whatever family or stage asks for them; a wavelength already on disk is never recomputed.
 if nargin < 1, mode = 'full'; end
+if nargin < 3, wid = 1; nw = 1; end
+W = tr_worker(wid, nw);
 root = fileparts(mfilename('fullpath'));
 addpath(root);
 mnp = fullfile(root, 'MNPBEM17');
@@ -21,13 +23,14 @@ if exist(mnp, 'dir'), addpath(genpath(mnp)); end
 if ~exist('bemoptions', 'file'), error('MNPBEM17 not found: put it in %s or on the MATLAB path', mnp); end
 C = tr_config(mode);
 if strcmp(mode, 'all'), C = tr_config('full'); end
-tr_log(root, sprintf('===== ring-trimer campaign, mode %s, MATLAB %s, %d cores =====', mode, version, feature('numcores')));
+nth = max(1, floor(2 * feature('numcores') / nw));  maxNumCompThreads(nth);   % share the logical processors between the workers
+tr_log(root, sprintf('===== ring-trimer campaign, mode %s, worker %d of %d (%d threads), MATLAB %s, %d cores, %.0f GB free =====', mode, wid, nw, nth, version, feature('numcores'), tr_freemem()));
 T0 = tic;
 
 % ---------------- stage 0: smoke test
 Cs = C;  Cs.D = 30;  Cs.pos = [0 0 0];  Cs.plab = {'c'};
 G0 = tr_geom('dimer', 20, 120, 0, 0, 0, Cs);
-tr_solve(G0, 10, 1550, Cs, root);
+tr_wait(G0, 10, 1550, Cs, root);
 m = tr_metrics(resfile(root, 10, G0, 1550), Cs);
 tr_log(root, sprintf('smoke test OK: small dimer Fp = %.1f, eta = %.2f, |K|^2 = %.1f, %.0f s', m.Fp_x, m.eta_x, m.K2x, m.seconds));
 if ~(m.Fp_x > 1 && m.eta_x > 0 && m.eta_x <= 1.05), error('smoke test: unphysical result, stop'); end
@@ -42,12 +45,18 @@ if any(strcmp(mode, {'paper1', 'all', 'ci'}))
         fid = fopen(fullfile(root, 'logs', 'paper1_error.txt'), 'w');  fprintf(fid, '%s', getReport(err, 'extended', 'hyperlinks', 'off'));  fclose(fid);
     end
     if strcmp(mode, 'paper1')
-        packit(root);  return
+        if W.id == 1, packit(root); end
+        return
     end
 end
 
 % ---------------- stage T: tuning of the dimer arm length per band and radius
 Lt = containers.Map();
+for b = C.bands                                         % first pass: every worker grabs free tuning points (no waiting)
+    for R = C.R
+        for dL = C.Ltune, tr_solve(tr_geom('dimer', R, guessL(b, 2 * R) + dL, 0, 0, 0, C), C.hscreen, b, C, root); end
+    end
+end
 for b = C.bands
     for R = C.R
         L0 = guessL(b, 2 * R);  Ls = L0 + C.Ltune;
@@ -55,7 +64,7 @@ for b = C.bands
             F = zeros(size(Ls));
             for k = 1:numel(Ls)
                 G = tr_geom('dimer', R, Ls(k), 0, 0, 0, C);
-                tr_solve(G, C.hscreen, b, C, root);
+                tr_wait(G, C.hscreen, b, C, root);
                 mm = tr_metrics(resfile(root, C.hscreen, G, b), C);  F(k) = mm.Fp_x;
             end
             [~, i] = max(F);
@@ -148,16 +157,18 @@ for k = 1:K
     tr_log(root, sprintf('  #%d %s  (band %d, score %.3f)', k, best{k}{1}.label, best{k}{2}, bs(k)));
     tr_solve(best{k}{1}, C.hfine, C.lamspec, C, root);  status(root, T0, sprintf('C %d/%d', k, K), NaN);
 end
+for k = 1:K, tr_wait(best{k}{1}, C.hfine, C.lamspec, C, root); end
 
 % ---------------- stage D: mesh check of the best geometry per band
 for b = C.bands
     i = find(cellfun(@(x) x{2} == b, best), 1);
     if ~isempty(i)
-        tr_solve(best{i}{1}, C.hcheck, b, C, root);  tr_solve(best{i}{1}, C.hfine, b, C, root);
+        tr_wait(best{i}{1}, C.hcheck, b, C, root);  tr_wait(best{i}{1}, C.hfine, b, C, root);
     end
 end
 
 % ---------------- summary
+if W.id > 1, tr_log(root, 'worker done (worker 1 writes the summary)'); return; end
 tr_summary(root, C, plan, Lt);
 tr_log(root, sprintf('===== finished in %.1f h =====', toc(T0) / 3600));
 packit(root);
@@ -203,6 +214,7 @@ for i = 1:numel(plan)
     tr_solve(plan{i}{1}, h, plan{i}{2}, C, root);
     status(root, T0, sprintf('%s %d/%d', stage, i, numel(plan)), sum(cost(i + 1:end)));
 end
+for i = 1:numel(plan), tr_wait(plan{i}{1}, h, plan{i}{2}, C, root); end      % barrier: every worker sees the whole stage
 end
 
 function [vals, sc] = famscores(plan, fam, R, b, C, root, rt)
@@ -236,6 +248,6 @@ function status(root, T0, where, rest)
 el = toc(T0);
 if isnan(rest), s = sprintf('%s | elapsed %.1f h', where, el / 3600);
 else, s = sprintf('%s | elapsed %.1f h | this stage still about %.1f h (estimate from the measured speed of this PC)', where, el / 3600, rest / 3600); end
-fid = fopen(fullfile(root, 'logs', 'STATUS.txt'), 'w');  fprintf(fid, '%s\n', s);  fclose(fid);
+W = tr_worker();  fid = fopen(fullfile(root, 'logs', sprintf('STATUS_w%d.txt', W.id)), 'w');  fprintf(fid, '%s\n', s);  fclose(fid);
 fprintf('>>> %s\n', s);
 end

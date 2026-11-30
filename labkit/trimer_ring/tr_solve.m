@@ -12,7 +12,17 @@ for l = lams(:)'
     if ~exist(fullfile(odir, sprintf('lam_%g.csv', l)), 'file'), todo(end + 1) = l; end %#ok<AGROW>
 end
 writegeom(G, h, fullfile(odir, 'geom.txt'));
+lk = @(l) fullfile(odir, sprintf('lam_%g.lock', l));
+todo = todo(arrayfun(@(l) ~tr_lock('busy', lk(l)), todo));          % wavelengths another worker is solving right now
 if isempty(todo), return; end
+W = tr_worker();
+nf = tr_faces(G, h);  need = 1.7e-7 * nf ^ 2;                          % GB for the retarded BEM matrices (measured order)
+if W.n > 1
+    t0w = tic;
+    while tr_freemem() < 1.1 * need && toc(t0w) < 7200                  % let the other workers finish first (max 2 h)
+        pause(60);
+    end
+end
 op = bemoptions('sim', 'ret', 'interp', 'curv', 'pinfty', trisphere(1444, 2));
 gold = epstable(C.gold);
 parts = {};
@@ -53,6 +63,9 @@ for ip = 1:size(C.pos, 1)
     hdr = [hdr, sprintf(',Kxx_%s,Kyx_%s,Kyy_%s,Kxy_%s', C.plab{ip}, C.plab{ip}, C.plab{ip}, C.plab{ip})]; %#ok<AGROW>
 end
 for l = todo
+    if exist(fullfile(odir, sprintf('lam_%g.csv', l)), 'file') || ~tr_lock('acquire', lk(l)), continue; end
+    if exist(fullfile(odir, sprintf('lam_%g.csv', l)), 'file'), tr_lock('release', lk(l)); continue; end
+    try
     t0 = tic;
     sig = bem \ dip(p, l);
     [tot, rad] = decayrate(dip, sig);
@@ -98,6 +111,10 @@ for l = todo
     fprintf(fid, [repmat('%.8g,', 1, numel(row) - 1), '%.8g\n'], row);
     fclose(fid);
     movefile(tmp, fn, 'f');
+    tr_lock('release', lk(l));
+    catch err
+        tr_lock('release', lk(l));  rethrow(err);
+    end
     info.nsolved = info.nsolved + 1;  info.seconds = info.seconds + row(3);
     tr_log(root, sprintf('  solved %-60s h=%g lambda=%g faces=%d  %.0f s', G.key, h, l, p.n, row(3)));
     tr_timing(root, 'add', tr_faces(G, h), row(3));

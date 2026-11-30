@@ -1,8 +1,13 @@
 @echo off
 cd /d "%~dp0"
-echo ===== STATUS =====
+echo ===== STATUS (one line per parallel worker) =====
+for %%f in (logs\STATUS_w*.txt) do type "%%f"
 if exist logs\STATUS.txt type logs\STATUS.txt
 echo.
+if exist logs\ERROR*.txt echo !!! an ERROR file exists in logs - send it !!!
 echo ===== last lines of the log =====
 powershell -NoProfile -Command "if (Test-Path 'logs\run_log.txt') { Get-Content 'logs\run_log.txt' -Tail 25 }"
+echo.
+echo ===== memory and MATLAB processes =====
+powershell -NoProfile -Command "$m = Get-CimInstance Win32_OperatingSystem; '{0:N1} GB free of {1:N1} GB' -f ($m.FreePhysicalMemory/1MB), ($m.TotalVisibleMemorySize/1MB); (Get-Process MATLAB -ErrorAction SilentlyContinue | Measure-Object).Count.ToString() + ' MATLAB processes running'"
 pause

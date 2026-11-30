@@ -34,9 +34,13 @@ for i = 1:numel(jobs)
         tr_log(root, sprintf('  FAILED (%s) - continuing with the next job', err.message));
     end
     rest = sum(arrayfun(@(k) numel(jobs{k}{3}) * tr_timing(root, 'predict', tr_faces(jobs{k}{1}, jobs{k}{2})), i + 1:numel(jobs)));
-    fid = fopen(fullfile(root, 'logs', 'STATUS.txt'), 'w');
+    Wk = tr_worker();  fid = fopen(fullfile(root, 'logs', sprintf('STATUS_w%d.txt', Wk.id)), 'w');
     fprintf(fid, 'paper-1 checks %d/%d | elapsed %.1f h | still about %.1f h\n', i, numel(jobs), toc(T0) / 3600, rest / 3600);  fclose(fid);
 end
+for i = 1:numel(jobs)                                   % barrier: wait for the jobs other workers are solving
+    try, tr_wait(jobs{i}{1}, jobs{i}{2}, jobs{i}{3}, jobs{i}{4}, root); catch, end
+end
+Wk = tr_worker();  if Wk.id > 1, return; end
 % ---- summary: Fp vs mesh, relative change, Richardson estimate
 sd = fullfile(root, 'summary');  if ~exist(sd, 'dir'), mkdir(sd); end
 fid = fopen(fullfile(sd, 'paper1_mesh.csv'), 'w');
