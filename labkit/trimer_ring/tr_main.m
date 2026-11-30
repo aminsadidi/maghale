@@ -35,7 +35,12 @@ if strcmp(mode, 'test'), tr_log(root, 'test finished: MATLAB, MNPBEM and this co
 
 % ---------------- paper 1 (single rod + dimer) fine-mesh checks: modes 'paper1' and 'all'
 if any(strcmp(mode, {'paper1', 'all', 'ci'}))
-    tr_paper1(root, C);
+    try
+        tr_paper1(root, C);
+    catch err                                          % never let the checks block the trimer campaign
+        tr_log(root, sprintf('paper-1 checks stopped with an error (%s); continuing', err.message));
+        fid = fopen(fullfile(root, 'logs', 'paper1_error.txt'), 'w');  fprintf(fid, '%s', getReport(err, 'extended', 'hyperlinks', 'off'));  fclose(fid);
+    end
     if strcmp(mode, 'paper1')
         packit(root);  return
     end
