@@ -1,0 +1,2 @@
+Crossref check 2026-11-30: harouni2017, dung1998, scheel1999, kimble1977, portalupi2019, raza2015 verified (title, journal, volume, page, year).
+Others (purcell, novotny, bharadwaj2009, johnson, anger, senellart, hohenester2012/2018) were verified for isi/paper (doi_check.txt there).
