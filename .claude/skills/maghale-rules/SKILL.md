@@ -43,6 +43,11 @@ This file is the project's memory. It holds everything the users and the supervi
 - Physics corrections already made (keep them): absorption of gold below ~520 nm comes from **interband** (5d→6sp) transitions, not intraband. The CFL cost grows polynomially (~Δx⁻⁴), not exponentially. The ellipsoid depolarisation factor L_i is only an approximation for a capped cylinder. In the Lumerical runs the rod axis is **z**. Transverse/longitudinal ratios must match the numbers quoted.
 - A gold nanosphere is compared with the nanorod under fair conditions (equal volume) throughout the text.
 
+## 3b. Journal articles (English)
+- (2026-11-30) The supervisor approved an article on the single rod + dimer in the style of the reports / his 2017 Plasmonics paper; trimer is a later article. Draft: `isi/paper3/main.tex` (isi/paper and isi/paper2 are older, different manuscripts: never overwrite them).
+- (2026-11-30) **Write articles in a natural, human style**: plain first-person plural, concrete numbers, varied sentences, modest claims, no buzzwords or AI-typical phrasing.
+- (2026-11-30) State Claude's role honestly: an Acknowledgements line (simulation/analysis code written by Claude, Anthropic, run and checked by the authors) plus a "Declaration of generative AI use" (code and help with drafting). AI is never listed as an author.
+
 ## 4. Defense slides
 
 - Every slide has a number. No Q&A slide.
