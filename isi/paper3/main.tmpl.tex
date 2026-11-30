@@ -1,0 +1,425 @@
+% GENERATED FILE main.tex -- edit main.tmpl.tex, then run:  python isi/analysis/article.py && python isi/paper3/make_article.py
+% Article (supervisor-approved, 2026-11-30): single gold nanorod and tip-to-tip dimer, telecom emitter, photon statistics
+% from the BEM Green function. Numbers: isi/results/article.json; figures: isi/figures/fig_a1, fig_b2..b12.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,xcolor,textcomp}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{authblk}
+\newcommand{\TBD}[1]{\textcolor{red}{[#1]}}
+\newcommand{\Fp}{F_p}
+\newcommand{\tab}{\tau_{\mathrm{ab}}}
+\newcommand{\micro}{\textmu}\newcommand{\percent}{\%}
+\newcommand{\SI}[2]{#1\,#2}\newcommand{\si}[1]{#1}
+\graphicspath{{../figures/}}
+
+\title{Photon statistics of a telecom quantum emitter coupled to a gold nanorod and a nanorod dimer}
+\author[1]{Amin Hossein Sadidi}
+\author[1]{Seyed Mohammad Parsa Molaei Tabari}
+\author[1,2]{Malek Bagheri Harouni\thanks{Corresponding author: \TBD{e-mail}}}
+\affil[1]{Department of Physics, Faculty of Science, University of Isfahan, Hezar Jerib St., Isfahan 81746-73441, Iran}
+\affil[2]{Quantum Optics Group, Department of Physics, University of Isfahan, Isfahan, Iran}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study the photon statistics of a two-level quantum emitter at \SI{1550}{nm} placed near a gold nanorod and in the
+gap of two collinear nanorods. The electromagnetic field is quantized in the presence of the absorbing metal, and the
+dyadic Green function of each structure is computed with the retarded boundary-element method, so that the decay rate,
+the Lamb shift and the enhancement of the pump field are obtained without fitting. Under weak continuous driving the
+second-order correlation function has the form $g^{(2)}(\tau)=1-\exp(-\tau/\tab)$, and we follow the antibunching time
+$\tab$ as the emitter distance, its position around the rod and in the gap, the dipole orientation and the rod length
+change. Next to a single rod $\tab$ falls from \SI{<<ts40>>}{ps} to \SI{<<ts4>>}{ps} when the emitter approaches the tip
+from \SI{40}{nm} to \SI{4}{nm}; in a \SI{10}{nm} gap it reaches \SI{<<td10>>}{ps}, against \SI{1.5}{ns} in the host
+medium. The antibunching time is longest at the centre of the gap, rises as the rods are pulled apart, and is two to
+three orders of magnitude longer for a dipole perpendicular to the rod axis. The system stays in the weak-coupling
+regime down to a \SI{10}{nm} gap. We also solve the master equation beyond the adiabatic limit, include the timing
+jitter of the detectors and consider pulsed excitation, which together set the practical limits for a bright and
+indistinguishable single-photon source at telecom wavelengths.
+\end{abstract}
+
+\noindent\textbf{Keywords:} photon antibunching; gold nanorod; plasmonic dimer; dyadic Green function;
+Purcell effect; telecom single-photon source.
+
+% =============================================================================================
+\section{Introduction}
+
+A quantum emitter placed in the near field of a metal nanostructure feels a modified vacuum. Its decay rate changes
+(the Purcell effect~\cite{purcell}), its transition frequency is shifted, and the field that drives it is enhanced by
+the same structure~\cite{novotny,bharadwaj2009}. Because a two-level emitter cannot emit a second photon before it has
+been re-excited, the emitted light is antibunched, and the time scale of this antibunching is set by the decay and
+pumping rates~\cite{kimble1977,carmichael}. The geometry of the metal therefore controls the photon statistics of the
+emitter, and it does so through a single object: the dyadic Green function of the structure.
+
+In an earlier work, one of us studied this question for a quantum dot next to one or two spherical metal
+nanoparticles~\cite{harouni2017}. The field was quantized in the absorbing medium following Dung, Kn\"oll and
+Welsch~\cite{dung1998,scheel1999}, the Green function was obtained analytically, and an expression for the
+antibunching time was derived in the weak Rabi-frequency regime. That study showed that the distance to the particles,
+their size and number and the dipole orientation can all be used to tune the photon statistics.
+
+Here we apply the same framework to gold nanorods at telecom wavelengths. There are two reasons for this choice.
+First, the longitudinal plasmon of a nanorod can be placed at \SI{1550}{nm} simply by choosing its length, and
+semiconductor quantum dots that emit in the telecom bands are now a realistic source of single
+photons~\cite{portalupi2019}. Second, two rods aligned tip to tip form a gap antenna with a strongly confined field,
+which is the natural counterpart of the two-sphere cluster of Ref.~\cite{harouni2017}. Nanorods have no analytical
+Green function, so we compute it with the retarded boundary-element method~\cite{hohenester2012} for real gold
+\cite{johnson} and insert it into the same quantum-optical model. We then go one step further: we solve the master
+equation without the adiabatic approximation, ask what a real Hanbury Brown--Twiss set-up would record, and look at
+pulsed excitation, which is how single-photon sources are operated in practice.
+
+% =============================================================================================
+\section{Theoretical model}
+
+The system is shown in Fig.~\ref{fig:geom}: a two-level emitter with ground state $|g\rangle$, excited state
+$|e\rangle$ and transition frequency $\omega_{eg}$, either near a single gold rod (Fig.~\ref{fig:geom}a) or between two
+collinear rods separated by a gap $g$ (Fig.~\ref{fig:geom}b). The rods have a diameter of \SI{60}{nm} and hemispherical
+caps and are embedded in a medium of refractive index $n=1.5$.
+
+\begin{figure}[t]
+\centering\includegraphics[width=0.82\linewidth]{fig_a1_geometry.png}
+\caption{Top view of the two structures, drawn to scale. (a) Single gold nanorod; the emitter (red, dipole along $x$)
+is on the rod axis at a distance $h$ from the tip; blue dots mark the computed positions. (b) Two collinear nanorods
+with gap $g$; the emitter is in the gap. The tick marks show the tip positions for $g=10$--\SI{80}{nm}.}
+\label{fig:geom}
+\end{figure}
+
+With the field quantized in the presence of the absorbing metal~\cite{dung1998}, the Hamiltonian reads
+\begin{equation}
+H=\hbar\omega_{eg}\sigma^+\sigma^- +\int d^3r\int_0^\infty d\omega\,\hbar\omega\,\mathbf f^\dagger(\mathbf r,\omega)\cdot\mathbf f(\mathbf r,\omega)
+-\left[\sigma^+\mathbf d+\sigma^-\mathbf d^*\right]\cdot\mathbf E(\mathbf r_d,t),
+\label{eq:H}
+\end{equation}
+where $\mathbf f$ are the bosonic operators of the medium-assisted field, $\mathbf d$ is the transition dipole and
+$\mathbf E(\mathbf r_d,t)=\mathbf E_0(\mathbf r_d,t)+\hat{\mathbf E}(\mathbf r_d)$ is the sum of the classical pump and
+the field operator
+\begin{equation}
+\hat{\mathbf E}(\mathbf r)=i\sqrt{\frac{\hbar}{\pi\varepsilon_0}}\int d^3r'\int_0^\infty d\omega\,\frac{\omega^2}{c^2}
+\sqrt{\varepsilon_I(\mathbf r',\omega)}\;\mathbf G(\mathbf r,\mathbf r';\omega)\cdot\mathbf f(\mathbf r',\omega)+\mathrm{h.c.}
+\label{eq:E}
+\end{equation}
+The dyadic Green function solves
+\begin{equation}
+\nabla\times\nabla\times\mathbf G(\mathbf r,\mathbf r';\omega)-\frac{\omega^2}{c^2}\varepsilon(\mathbf r,\omega)\,\mathbf G(\mathbf r,\mathbf r';\omega)
+=\delta(\mathbf r-\mathbf r')\,\mathbf I ,
+\label{eq:G}
+\end{equation}
+and it carries all the information about the geometry. Eliminating the field in the Born--Markov approximation, the
+total decay rate and the frequency shift of the emitter are
+\begin{align}
+\Gamma_T(\mathbf r_d)&=\frac{2\omega_{eg}^2}{\hbar\varepsilon_0c^2}\,\hat{\mathbf n}\cdot\mathrm{Im}\,\mathbf G(\mathbf r_d,\mathbf r_d;\omega_{eg})\cdot\hat{\mathbf n}\,|\mathbf d|^2
+=\Gamma_0\,\Fp(\mathbf r_d,\omega_{eg}),
+\label{eq:Gamma}\\
+\hbar\delta(\mathbf r_d)&=-\frac{\hbar\Gamma_0}{2}\,\mathrm{Re}\,G_s(\mathbf r_d,\mathbf r_d;\omega_{eg}),
+\label{eq:shift}
+\end{align}
+where $\hat{\mathbf n}$ is the dipole direction, $\Gamma_0$ the rate in the homogeneous host and $G_s$ the scattered part of
+the Green function normalized so that $\Fp=1+\mathrm{Im}\,G_s$. The boundary-element solver returns $\Fp$ and
+$\mathrm{Re}\,G_s$ directly. It also returns the power radiated to the far field, $T$, in units of the power of the
+same dipole in the homogeneous host, so that $\eta=T/\Fp$ is the fraction of $\Gamma_T$ that leaves the structure as
+light; the rest is absorbed in the gold.
+
+The reduced density operator of the emitter obeys
+\begin{equation}
+\dot\rho=-\frac{i}{\hbar}\left[H_e(t),\rho\right]+\frac{\Gamma_T}{2}\left(2\sigma^-\rho\sigma^+-\sigma^+\sigma^-\rho-\rho\sigma^+\sigma^-\right),
+\label{eq:master}
+\end{equation}
+with $H_e=-\hbar\Delta\sigma^+\sigma^-+\hbar(\Omega^+\sigma^++\Omega^-\sigma^-)$ in the frame of the pump,
+$\Omega^\pm=-\mathbf d\cdot\boldsymbol\varepsilon(\mathbf r_d,\omega_0)e^{\pm i\phi}/2\hbar$ and $\Delta$ the detuning
+of the pump from the shifted transition. When the Rabi frequency is small compared with $\Gamma_T$, the coherences
+follow the populations adiabatically and the excited-state population evolves as~\cite{harouni2017}
+\begin{equation}
+\rho_{ee}(t)=\frac{A/2}{A+\Gamma_T}\left[1-e^{-(A+\Gamma_T)t}\right],\qquad
+A=\frac{2\Omega^+\Omega^-\,\Gamma_T}{\Delta^2+(\Gamma_T/2)^2}.
+\label{eq:rho}
+\end{equation}
+Detecting a photon projects the emitter onto $|g\rangle$, so by the quantum regression theorem
+\begin{equation}
+g^{(2)}(\tau)=\frac{\rho_{ee}(\tau)}{\rho_{ee}(\infty)}=1-e^{-\tau/\tab},\qquad \tab=\frac{1}{A+\Gamma_T}.
+\label{eq:g2}
+\end{equation}
+Equations~(\ref{eq:Gamma}) and~(\ref{eq:g2}) link the geometry to the antibunching time through a single number, the
+Purcell factor at the emission wavelength. We take $\Gamma_0^{-1}=\SI{1.5}{ns}$ at \SI{1550}{nm}, scaled as
+$\omega^3$ with frequency, a weak pump $\Omega=0.1\,\Gamma_0$ and $\Delta=0$. Near the rods $\Gamma_T\gg\Gamma_0$, so
+that $A/\Gamma_T<10^{-3}$ for a dipole along the rod axis and $\tab$ is in practice $1/\Gamma_T$. As an example, an
+emitter \SI{10}{nm} from the tip of the \SI{<<Ls>>}{nm} rod has $\Fp=<<Fs10>>$, $\hbar\Gamma_T=\SI{<<hG10>>}{\micro eV}$
+and $\tab=\SI{<<ts10>>}{ps}$, compared with \SI{1.5}{ns} in the host.
+
+Equation~(\ref{eq:rho}) is exact only when the coherence decays much faster than the population. To see when this
+matters we also solve Eq.~(\ref{eq:master}) numerically, with an additional pure-dephasing term
+$\gamma^*\mathcal D[\sigma^+\sigma^-]$, and compute $g^{(2)}(\tau)$ from the regression theorem. Without dephasing and
+for $\Omega\ll\Gamma_T$ the result is the familiar~\cite{carmichael}
+\begin{equation}
+g^{(2)}(\tau)=\left(1-e^{-\Gamma_T\tau/2}\right)^2 .
+\label{eq:g2full}
+\end{equation}
+For pulsed excitation we drive the emitter with a Gaussian $\pi$ pulse and compute, from the same master equation, the
+number of photons per pulse, the integrated $g^{(2)}(0)$ and the indistinguishability
+$I=\iint|G^{(1)}(t,t')|^2\,dt\,dt'/N^2$ of consecutive photons~\cite{senellart}.
+
+The local field that drives the emitter is also enhanced by the antenna. By reciprocity~\cite{novotny}, the intensity
+enhancement for a plane wave arriving along $-z$ with polarization $\hat{\mathbf n}$ is
+\begin{equation}
+\left|\frac{E_{\mathrm{loc}}}{E_0}\right|^2=T\,\frac{D(+z)}{D_0(+z)} ,
+\label{eq:K}
+\end{equation}
+where $D$ and $D_0$ are the directivities of the dipole emission towards $+z$ with and without the antenna, evaluated
+over a cone of numerical aperture 0.9.
+
+% =============================================================================================
+\section{Numerical method}
+
+The Green function was computed with the MNPBEM toolbox~\cite{hohenester2012,hohenester2018} in its retarded version,
+which solves Maxwell's equations for the full three-dimensional geometry. Gold is described by the data of Johnson
+and Christy~\cite{johnson}. The rod surfaces were meshed with boundary elements of \SI{4}{nm}, and the wavelength was
+varied from 1100 to \SI{1900}{nm} in steps of \SI{20}{nm}. For each wavelength and emitter position, dipoles along
+$x$, $y$ and $z$ were computed; the decay rate, the radiated power, the Lamb shift and the angular distribution of the
+emission come from the same solution. The single rod is \SI{<<Ls>>}{nm} long, <<sres>>. For the dimers the arm length
+was adjusted for each gap so that the bonding mode stays close to \SI{1550}{nm}, from \SI{<<Ld10>>}{nm} at
+$g=\SI{10}{nm}$ to \SI{<<Ld80>>}{nm} at \SI{80}{nm}; without this adjustment a comparison of gaps would mostly reflect
+the shift of the resonance. <<pending>>
+
+The accuracy of the boundary-element results was checked against the mesh size, down to \SI{2.5}{nm} elements for the
+single rods and \SI{3}{nm} for the dimers, on a workstation with \SI{64}{GB} of memory. <<meshtext>> Distances below
+about \SI{5}{nm} are comparable to the mesh size and to the length scale at which the local-response model of gold
+starts to fail~\cite{raza2015}; results for $h<\SI{6}{nm}$ are therefore shown to indicate trends.
+<<meshtable>>
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{fig_b2_spectra.png}
+\caption{Purcell factor of a dipole along the rod axis, Eq.~(\ref{eq:Gamma}). (a) Single rod (\SI{<<Ls>>}{nm}), emitter
+at distance $h$ from the tip. (b) Dimers at the gap centre; the arm length of each dimer is given in the legend. The
+dotted line marks \SI{1550}{nm}.}
+\label{fig:spectra}
+\end{figure}
+
+% =============================================================================================
+\section{Emitter near a single nanorod}
+
+Figure~\ref{fig:spectra}a shows the spectrum of the Purcell factor that enters Eq.~(\ref{eq:Gamma}). The longitudinal
+dipolar mode of the rod peaks near \SI{<<peakS>>}{nm} for every distance. At the smallest distances a flat background
+appears at long wavelengths; it comes from the direct transfer of energy into the metal surface and has nothing to do
+with the resonance.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{fig_b3_single.png}
+\caption{Antibunching time of an emitter on the axis of a single nanorod versus its distance $h$ from the tip.
+(a) Rod of \SI{<<Ls>>}{nm}, emission at 1450 (solid), 1550 (dashed) and \SI{1650}{nm} (dotted).
+(b) Emission at \SI{1550}{nm} for several rod lengths; the resonance wavelength of each rod is given in brackets.}
+\label{fig:single}
+\end{figure}
+
+The antibunching time follows directly (Fig.~\ref{fig:single}a). At \SI{1550}{nm} it is \SI{<<ts40>>}{ps} for
+$h=\SI{40}{nm}$, \SI{<<ts20>>}{ps} for \SI{20}{nm}, \SI{<<ts10>>}{ps} for \SI{10}{nm} and \SI{<<ts4>>}{ps} for
+\SI{4}{nm}. Even at \SI{40}{nm} it is <<ratio40>> times shorter than in the host, because the rod is resonant near the
+emission wavelength. At $h=\SI{10}{nm}$ the emission wavelengths of 1450 and \SI{1650}{nm} give \SI{<<t1450>>}{ps} and
+\SI{<<t1650>>}{ps}.
+
+The rod length acts through the resonance (Fig.~\ref{fig:single}b). For rods of <<lenlist>>~nm, whose resonances lie at
+<<lenpk>>~nm, an emitter \SI{10}{nm} from the tip has $\tab$ = <<lentau>>~ps. The shortest value, \SI{<<lenbesttau>>}{ps},
+is found for the \SI{<<lenbest>>}{nm} rod, whose resonance is closest to the emission wavelength. The corresponding
+$g^{(2)}(\tau)$ curves (Fig.~\ref{fig:single_g2}) all start at zero, and the width of the dip is $\tab$.
+
+<<oband>>
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{fig_b4_single_g2.png}
+\caption{Second-order correlation function of the light emitted near a single nanorod, Eq.~(\ref{eq:g2}).
+(a) Distances of 10, 20 and \SI{40}{nm} from the tip. (b) Different rod lengths for $h=\SI{10}{nm}$.}
+\label{fig:single_g2}
+\end{figure}
+
+The position of the emitter around the rod matters as much as its distance. In Fig.~\ref{fig:angle} the emitter is kept
+at a fixed distance $s$ from the gold surface and moved from the axis ($0^\circ$) around the hemispherical cap to its
+side ($90^\circ$) and then along the body of the rod. For a dipole along the rod axis and $s=\SI{10}{nm}$, $\tab$ grows
+from \SI{<<a10x0>>}{ps} on the axis to \SI{<<a10x45>>}{ps} at $45^\circ$ and \SI{<<a10x90>>}{ps} at $90^\circ$. A dipole
+along $y$ behaves in the opposite way: it is hardly enhanced on the axis (\SI{<<a10y0>>}{ps}) but reaches
+\SI{<<a10ymin>>}{ps} between $60^\circ$ and $90^\circ$, where it points along the local normal of the cap, and returns to
+\SI{<<a10ysm>>}{ps} beside the middle of the rod. What couples the emitter to the rod is the component of the dipole
+normal to the gold surface near the tip; along the body of the rod the coupling is weak for every orientation, and the
+radiative efficiency drops there as well.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{fig_b5_angle.png}
+\caption{Emitter at a fixed distance $s$ from the surface of a single rod (dark: $s=\SI{5}{nm}$, light:
+$s=\SI{10}{nm}$), moved from the rod axis ($0^\circ$) around the cap to $90^\circ$ and along the side of the rod (30 and
+\SI{60}{nm} behind the cap centre, and at the rod centre). (a) Antibunching time for dipoles along $x$ (rod axis), $y$
+and $z$. (b) Radiative efficiency $\eta=T/\Fp$.}
+\label{fig:angle}
+\end{figure}
+
+Orientation along the axis also keeps the emission radiative. On the axis at $h=\SI{4}{nm}$ the radiative efficiency
+of the $x$ dipole is still <<es4>>\%, whereas a perpendicular dipole at the same place has $\Fp=<<Fy4>>$ but
+$\eta=<<ey4>>$\%. Its antibunching time is short only because the energy is absorbed in the metal, the non-radiative
+channel that limits $\tab$ at small distances in the spherical case as well~\cite{harouni2017,anger}.
+
+% =============================================================================================
+\section{Emitter between two nanorods}
+
+Adding a second rod tip to tip creates a bonding mode with a field concentrated in the gap. With the arm lengths
+adjusted, its resonance stays between \SI{<<pk80>>}{nm} ($g=\SI{80}{nm}$) and \SI{<<pk10>>}{nm} ($g=\SI{10}{nm}$)
+(Fig.~\ref{fig:spectra}b), and the Purcell factor at the gap centre reaches <<Fd10>> at \SI{1550}{nm} for the smallest
+gap.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{fig_b6_dimer_position.png}
+\caption{Antibunching time of an emitter that moves along the axis inside a \SI{<<pgap>>}{nm} gap. The horizontal axis
+is the distance from the gap centre; the end points are \SI{3}{nm} from the tips. (a) Dipole along the rod axis ($x$);
+(b) dipole perpendicular to it ($z$). Emission at 1480 (solid), 1550 (dashed) and \SI{1660}{nm} (dotted).}
+\label{fig:dimerpos}
+\end{figure}
+
+Figure~\ref{fig:dimerpos} shows how $\tab$ depends on the position of the emitter inside the gap. The curve is
+symmetric about the centre, where $\tab$ has its maximum, and decreases towards either tip. This is the behaviour found
+for a quantum dot between two spheres~\cite{harouni2017}. The orientation dependence is also the same but much stronger:
+at the centre of the \SI{<<pgap>>}{nm} gap and \SI{1550}{nm}, $\tab$ is \SI{<<pxc>>}{ps} for a dipole along the axis and
+\SI{<<pzc>>}{ps} for a perpendicular one. The field of the bonding mode in the gap points along the axis, and a
+perpendicular dipole sees almost none of it.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{fig_b7_dimer_gaps.png}
+\caption{Antibunching time versus position in the gap for different gaps (\SI{1550}{nm}). (a) Dipole along $x$
+(logarithmic scale); (b) dipole along $z$.}
+\label{fig:dimergaps}
+\end{figure}
+
+Pulling the rods apart lengthens the antibunching time (Fig.~\ref{fig:dimergaps}). For a dipole along the axis at the
+gap centre, $\tab$ goes from \SI{<<td10>>}{ps} at $g=\SI{10}{nm}$ to \SI{<<td40>>}{ps} at \SI{40}{nm} and
+\SI{<<td80>>}{ps} at \SI{80}{nm}. For a perpendicular dipole at the centre of the \SI{40}{nm} gap $\tab$ is
+\SI{<<tz40>>}{ps}, close to or even longer than in the host: the gap suppresses the field component normal to the axis.
+Figure~\ref{fig:dimerg2} shows the resulting correlation functions for a \SI{40}{nm} gap.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{fig_b8_dimer_g2.png}
+\caption{$g^{(2)}(\tau)$ for an emitter at the centre of the \SI{40}{nm} gap, for a dipole along the axis (a) and
+perpendicular to it (b), at 1450 (solid), 1550 (dashed) and \SI{1650}{nm} (dotted). Note the different time axes.}
+\label{fig:dimerg2}
+\end{figure}
+
+When the emitter sits at the same distance from the nearest tip, the dimer always gives a shorter antibunching time than
+the single rod (Fig.~\ref{fig:compare}): \SI{<<td20>>}{ps} against \SI{<<ts10>>}{ps} at $h=\SI{10}{nm}$ and
+\SI{<<td40>>}{ps} against \SI{<<ts20>>}{ps} at \SI{20}{nm}. A single rod thus gives the wider antibunching dip, as a
+single sphere does compared with a two-sphere cluster~\cite{harouni2017}. The radiative efficiency of the dimers is high,
+<<ed_min>>--<<ed_max>>\% at \SI{1550}{nm}, because the gap couples the emitter to a bright, strongly radiating mode.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{fig_b9_compare.png}
+\caption{Single rod and dimer compared at the same distance $h$ from the nearest tip: (a) $h=\SI{10}{nm}$,
+(b) $h=\SI{20}{nm}$. Dipole along the axis, \SI{1550}{nm}.}
+\label{fig:compare}
+\end{figure}
+
+\paragraph{Coupling regime.} Plasmonic cavities are lossy, and it is worth checking whether the coupling ever becomes
+strong. Taking the full width $\kappa$ of the Purcell peak as the linewidth of the mode, the ratio $4\Gamma_T/\kappa$
+(larger than one for strong coupling in a single-mode picture) stays below <<Rsc_d>> for the dimers and below <<Rsc_s>>
+for the single rod: the modes are <<kap_min>>--\SI{<<kap_max>>}{meV} wide, while $\hbar\Gamma_T$ is at most a few meV.
+The memory time of the reservoir, $2\hbar/\kappa$ of a few femtoseconds, is also much shorter than the shortest lifetime,
+so the Markov approximation behind Eq.~(\ref{eq:master}) holds. The frequency shift of Eq.~(\ref{eq:shift}) is not small
+at short distances, however: \SI{<<dl10>>}{meV} at the centre of a \SI{10}{nm} gap, or about \SI{<<dl10nm>>}{nm} in
+wavelength. The emitter has to be chosen, or tuned, so that its shifted line falls at the design wavelength.
+
+% =============================================================================================
+\section{Excitation, detection and pulsed operation}
+
+\paragraph{Pump enhancement.} The antenna also concentrates the pump field (Fig.~\ref{fig:bright}a). By
+Eq.~(\ref{eq:K}), the intensity at the emitter is enhanced <<K2s_lo>>--<<K2s_hi>> times near the single rod and
+<<K2d_lo>>--<<K2d_hi>> times in the dimer gap, and the pump power needed to saturate the emitter is reduced by the same
+factor. The fraction of emission events that end as a photon in an objective of numerical aperture 0.9, $\eta$ times
+the collected fraction, is <<br_lo>>--<<br_hi>>\% for both antennas (Fig.~\ref{fig:bright}b); it is limited by the
+dipolar radiation pattern rather than by absorption.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{fig_b10_bright.png}
+\caption{(a) Enhancement of the pump intensity at the emitter, Eq.~(\ref{eq:K}), for normal incidence polarized along the
+rod axis. (b) Radiative efficiency times the fraction of the emission collected by an objective of NA 0.9 above the
+structure. \SI{1550}{nm}, dipole along the axis.}
+\label{fig:bright}
+\end{figure}
+
+\paragraph{Beyond the adiabatic limit.} Figure~\ref{fig:validity}a compares Eq.~(\ref{eq:g2}) with the full solution
+of Eq.~(\ref{eq:master}). With strong pure dephasing the two agree. Without dephasing the full solution,
+Eq.~(\ref{eq:g2full}), rises as $\tau^2$ near zero delay and its dip is <<ratio0>> times wider; the ratio of the two
+widths is plotted against $\gamma^*/\Gamma_T$ in Fig.~\ref{fig:validity}b. Near the antennas $\Gamma_T$ is large, so
+telecom quantum dots with $\hbar\gamma^*$ of a few \si{\micro eV} lie on the left of this plot, and the measured
+antibunching dip will be two to three times wider than $1/\Gamma_T$.
+
+\paragraph{Detector jitter.} An antibunching dip that is only a few picoseconds wide cannot be resolved by detectors whose
+timing jitter is tens of picoseconds. Convolving $g^{(2)}(\tau)$ with a Gaussian response of 20 or \SI{50}{ps} gives the
+value a Hanbury Brown--Twiss set-up would record (Fig.~\ref{fig:validity}c). For the dimers with small gaps the recorded
+$g^{(2)}(0)$ approaches one although the source is ideal. In this regime antibunching cannot be measured under
+continuous excitation, and pulsed excitation is the appropriate way to characterise the source.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{fig_b11_validity.png}
+\caption{(a) $g^{(2)}(\tau)$ for an emitter \SI{10}{nm} from the tip of the single rod: Eq.~(\ref{eq:g2}) (black) and the
+full solution of the master equation for pure dephasing $\hbar\gamma^*=0$, 10 and \SI{100}{\micro eV}. (b) Ratio of the
+antibunching time of the full solution to that of Eq.~(\ref{eq:g2}) versus $\gamma^*/\Gamma_T$. (c) $g^{(2)}(0)$ recorded
+with detector jitter of \SI{20}{ps} (circles) and \SI{50}{ps} (squares).}
+\label{fig:validity}
+\end{figure}
+
+\paragraph{Pulsed excitation.} Under resonant $\pi$-pulse excitation, $g^{(2)}(0)$ is set by the probability that the
+emitter decays and is re-excited during the same pulse, which grows with the ratio of pulse length to lifetime
+(Fig.~\ref{fig:pulse}a). For the single rod at $h=\SI{10}{nm}$ it is <<pg_s200>> for \SI{200}{fs} pulses. For a dimer
+with a \SI{20}{nm} gap it is <<pg_d20>> for \SI{20}{fs} pulses, <<pg_d200>> for \SI{200}{fs} and <<pg_d1600>> for
+\SI{1.6}{ps}. The indistinguishability (Fig.~\ref{fig:pulse}b) benefits from the short lifetime, since dephasing has less
+time to act, but falls again for long pulses through re-excitation. The pulse should therefore be about ten times
+shorter than the lifetime set by the antenna.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{fig_b12_pulse.png}
+\caption{Pulsed $\pi$-pulse excitation: (a) $g^{(2)}(0)$ per pulse and (b) indistinguishability versus pulse length
+(intensity FWHM), for $\hbar\gamma^*=\SI{1}{\micro eV}$. The dotted line marks \SI{200}{fs}.}
+\label{fig:pulse}
+\end{figure}
+
+% =============================================================================================
+\section{Conclusion}
+
+We have used the framework of Ref.~\cite{harouni2017}, field quantization in an absorbing medium and an antibunching
+time obtained from the Green function, to describe a telecom quantum emitter coupled to a gold nanorod and a nanorod
+dimer, with the Green function computed numerically for the real structures. The trends found for spheres hold for rods:
+the antibunching time shortens near the metal, a cluster gives a shorter $\tab$ than a single particle, the time is
+longest at the centre of the gap and grows as the particles move apart, and a dipole perpendicular to the axis has a much
+longer $\tab$. For rods the effects are larger, because the plasmon can be tuned to the emission wavelength by the rod
+length: $\tab$ falls from \SI{1.5}{ns} to tens of picoseconds near a single rod and below a picosecond in a \SI{10}{nm}
+gap, while the radiative efficiency of an axial dipole stays high. The position of the emitter around the rod and the
+orientation of its dipole relative to the local surface normal are as important as its distance. The system remains
+weakly coupled. For an experiment, two further points matter: when the dephasing is weak the antibunching dip is up to
+three times wider than $1/\Gamma_T$, and for lifetimes of a few picoseconds the dip is hidden by detector jitter, so that
+pulsed excitation with pulses about ten times shorter than the lifetime is the way to obtain a bright and
+indistinguishable single-photon source.
+
+\section*{Acknowledgements}
+\TBD{Funding, if any.} The simulation, analysis and plotting code used in this work (boundary-element calculations,
+master-equation solvers and the scripts behind all figures) was written by Claude (Anthropic), an AI model, following
+the authors' specifications, and was run and checked by the authors.
+
+\section*{Declaration of generative AI use}
+During the preparation of this work the authors used Claude (Anthropic) to write the simulation and analysis code and
+to help draft and edit the text. The authors reviewed and verified all code, results and text and take full
+responsibility for the content of the publication.
+
+\section*{Data and code availability}
+The code and the computed Green-function data are available from the authors on request.
+
+\begin{thebibliography}{99}
+\bibitem{purcell} E. M. Purcell, Spontaneous emission probabilities at radio frequencies, Phys. Rev. \textbf{69}, 681 (1946).
+\bibitem{novotny} L. Novotny, B. Hecht, \textit{Principles of Nano-Optics}, 2nd ed., Cambridge University Press (2012).
+\bibitem{bharadwaj2009} P. Bharadwaj, B. Deutsch, L. Novotny, Optical antennas, Adv. Opt. Photon. \textbf{1}, 438 (2009).
+\bibitem{kimble1977} H. J. Kimble, M. Dagenais, L. Mandel, Photon antibunching in resonance fluorescence, Phys. Rev. Lett. \textbf{39}, 691 (1977).
+\bibitem{carmichael} H. J. Carmichael, \textit{Statistical Methods in Quantum Optics 1}, Springer, Berlin (1999).
+\bibitem{harouni2017} M. Bagheri Harouni, M. Rafieian Najaf Abadi, Photon statistics of a hybrid quantum dot--metal nanoparticle cluster, Plasmonics \textbf{12}, 1--8 (2017).
+\bibitem{dung1998} H. T. Dung, L. Kn\"oll, D.-G. Welsch, Three-dimensional quantization of the electromagnetic field in dispersive and absorbing inhomogeneous dielectrics, Phys. Rev. A \textbf{57}, 3931 (1998).
+\bibitem{scheel1999} S. Scheel, L. Kn\"oll, D.-G. Welsch, Spontaneous decay of an excited atom in an absorbing dielectric, Phys. Rev. A \textbf{60}, 4094 (1999).
+\bibitem{portalupi2019} S. L. Portalupi, M. Jetter, P. Michler, InAs quantum dots grown on metamorphic buffers as non-classical light sources at telecom C-band: a review, Semicond. Sci. Technol. \textbf{34}, 053001 (2019).
+\bibitem{hohenester2012} U. Hohenester, A. Tr\"ugler, MNPBEM -- A Matlab toolbox for the simulation of plasmonic nanoparticles, Comput. Phys. Commun. \textbf{183}, 370 (2012).
+\bibitem{hohenester2018} U. Hohenester, Making simulations with the MNPBEM toolbox big: Hierarchical matrices and iterative solvers, Comput. Phys. Commun. \textbf{222}, 209 (2018).
+\bibitem{johnson} P. B. Johnson, R. W. Christy, Optical constants of the noble metals, Phys. Rev. B \textbf{6}, 4370 (1972).
+\bibitem{raza2015} S. Raza, S. I. Bozhevolnyi, M. Wubs, N. A. Mortensen, Nonlocal optical response in metallic nanostructures, J. Phys.: Condens. Matter \textbf{27}, 183204 (2015).
+\bibitem{anger} P. Anger, P. Bharadwaj, L. Novotny, Enhancement and quenching of single-molecule fluorescence, Phys. Rev. Lett. \textbf{96}, 113002 (2006).
+\bibitem{senellart} P. Senellart, G. Solomon, A. White, High-performance semiconductor quantum-dot single-photon sources, Nat. Nanotechnol. \textbf{12}, 1026 (2017).
+\end{thebibliography}
+\end{document}
