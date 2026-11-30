@@ -20,6 +20,7 @@ mnp = fullfile(root, 'MNPBEM17');
 if exist(mnp, 'dir'), addpath(genpath(mnp)); end
 if ~exist('bemoptions', 'file'), error('MNPBEM17 not found: put it in %s or on the MATLAB path', mnp); end
 C = tr_config(mode);
+if strcmp(mode, 'all'), C = tr_config('full'); end
 tr_log(root, sprintf('===== ring-trimer campaign, mode %s, MATLAB %s, %d cores =====', mode, version, feature('numcores')));
 T0 = tic;
 
@@ -30,6 +31,15 @@ tr_solve(G0, 10, 1550, Cs, root);
 m = tr_metrics(resfile(root, 10, G0, 1550), Cs);
 tr_log(root, sprintf('smoke test OK: small dimer Fp = %.1f, eta = %.2f, |K|^2 = %.1f, %.0f s', m.Fp_x, m.eta_x, m.K2x, m.seconds));
 if ~(m.Fp_x > 1 && m.eta_x > 0 && m.eta_x <= 1.05), error('smoke test: unphysical result, stop'); end
+if strcmp(mode, 'test'), tr_log(root, 'test finished: MATLAB, MNPBEM and this code work on this PC'); return; end
+
+% ---------------- paper 1 (single rod + dimer) fine-mesh checks: modes 'paper1' and 'all'
+if any(strcmp(mode, {'paper1', 'all', 'ci'}))
+    tr_paper1(root, C);
+    if strcmp(mode, 'paper1')
+        packit(root);  return
+    end
+end
 
 % ---------------- stage T: tuning of the dimer arm length per band and radius
 Lt = containers.Map();
@@ -145,8 +155,13 @@ end
 % ---------------- summary
 tr_summary(root, C, plan, Lt);
 tr_log(root, sprintf('===== finished in %.1f h =====', toc(T0) / 3600));
+packit(root);
+end
+
+function packit(root)
 zipname = fullfile(root, sprintf('results_trimer_%s.zip', datestr(now, 'yyyymmdd_HHMM')));
-zip(zipname, {'results', 'summary', 'logs'}, root);
+d = {'results', 'summary', 'logs'};  d = d(cellfun(@(x) exist(fullfile(root, x), 'dir') == 7, d));
+zip(zipname, d, root);
 tr_log(root, ['results packed: ' zipname]);
 end
 

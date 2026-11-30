@@ -37,11 +37,17 @@ C.budget_h = 144;                % total time budget (hours); the PC may run for
 C.tau0_ns = 1.5;                 % free-space lifetime of the emitter
 C.gstar_ueV = [1 10];            % pure dephasing for the indistinguishability estimate
 C.gold = 'gold.dat';             % Johnson-Christy (MNPBEM table)
+C.p1mesh = [4 3 2.5];            % paper-1 mesh checks (tr_paper1): meshes, single-rod wavelengths, dimer wavelengths
+C.p1lam = [1250 1320 1400 1480 1550 1620 1700];  C.p1lamd = [1450 1550 1650];
 switch mode
+    case {'full', 'all', 'paper1', 'test'}
     case 'ci'                    % very small, coarse run that exercises every code path (GitHub test)
         C.bands = [1320 1550]; C.R = 25; C.phi = [75 90]; C.xoff = [0 30]; C.sgap = 10; C.rtip = 20; C.Ltune = [-10 10];
         C.hscreen = 14; C.hfine = 14; C.hcheck = 12; C.lamspec = [1450 1500 1550 1600 1650]; C.topK = 1; C.budget_h = 2; C.refine = true;
+        C.p1mesh = [14 12 10]; C.p1lam = [1500 1550]; C.p1lamd = 1550;
     case 'quick'                 % one band, two radii: a first look in about a day
         C.bands = 1550; C.R = [20 30]; C.phi = [60 75 90]; C.xoff = [0 30 100]; C.sgap = 10; C.rtip = 20; C.topK = 3; C.budget_h = 30;
+    otherwise
+        error('tr_config: unknown mode %s (use all, paper1, full, quick, test, ci)', mode);
 end
 end

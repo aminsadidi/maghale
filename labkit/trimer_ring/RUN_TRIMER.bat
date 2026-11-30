@@ -1,10 +1,11 @@
 @echo off
 rem RUN_TRIMER.bat - ring-trimer BEM campaign (MATLAB + MNPBEM17). Resumes automatically: if the PC restarts, run this file again.
-rem   RUN_TRIMER.bat          full campaign (both bands 1320 / 1550 nm, about 2-4 days)
+rem   RUN_TRIMER.bat <mode>   mode = all, paper1, full, quick, test   (START.bat shows a menu)
 rem   RUN_TRIMER.bat quick    first look, 1550 nm only (about half a day)
 cd /d "%~dp0"
 title ring trimer BEM - DO NOT CLOSE THIS WINDOW
 if not exist "%~dp0logs" mkdir "%~dp0logs"
+if exist "%~dp0logs\ERROR.txt" del "%~dp0logs\ERROR.txt"
 set "ML="
 for /f "delims=" %%i in ('where matlab 2^>nul') do if not defined ML set "ML=%%i"
 if not defined ML for /d %%d in ("C:\Program Files\MATLAB\R20*") do if exist "%%d\bin\matlab.exe" set "ML=%%d\bin\matlab.exe"
