@@ -4,6 +4,9 @@ echo ===== STATUS (one line per parallel worker) =====
 for %%f in (logs\STATUS_w*.txt) do type "%%f"
 if exist logs\STATUS.txt type logs\STATUS.txt
 echo.
+echo ===== what each worker is computing right now (and since when) =====
+for %%f in (logs\NOW_w*.txt) do type "%%f"
+echo.
 if exist logs\ERROR*.txt echo !!! an ERROR file exists in logs - send it !!!
 echo ===== last lines of the log =====
 powershell -NoProfile -Command "if (Test-Path 'logs\run_log.txt') { Get-Content 'logs\run_log.txt' -Tail 25 }"

@@ -18,9 +18,19 @@ if isempty(todo), return; end
 W = tr_worker();
 nf = tr_faces(G, h);  need = 1.7e-7 * nf ^ 2;                          % GB for the retarded BEM matrices (measured order)
 if W.n > 1
+    % Never start a solve that does not fit in free memory: several big solves at once make Windows swap to disk and
+    % the run crawls for days. Big problems (> 25 % of the RAM) also run one at a time (heavy.lock); a worker that
+    % cannot start simply leaves the job for later (tr_wait retries) and takes other work.
+    [~, totm] = tr_freemem();
+    if need > 0.25 * totm
+        hl = fullfile(root, 'logs', 'heavy.lock');
+        if ~tr_lock('acquire', hl), return; end
+        relH = onCleanup(@() tr_lock('release', hl)); %#ok<NASGU>
+    end
     t0w = tic;
-    while tr_freemem() < 1.1 * need && toc(t0w) < 7200                  % let the other workers finish first (max 2 h)
-        pause(60);
+    while tr_freemem() < 1.3 * need
+        if toc(t0w) > 600, return; end
+        pause(30);
     end
 end
 op = bemoptions('sim', 'ret', 'interp', 'curv', 'pinfty', trisphere(1444, 2));
@@ -67,6 +77,9 @@ for l = todo
     if exist(fullfile(odir, sprintf('lam_%g.csv', l)), 'file'), tr_lock('release', lk(l)); continue; end
     try
     t0 = tic;
+    fidn = fopen(fullfile(root, 'logs', sprintf('NOW_w%d.txt', W.id)), 'w');
+    fprintf(fidn, 'worker %d: solving %s, mesh %g nm, lambda %g nm, %d elements (~%.0f GB) since %s, expected ~%.0f min\n', W.id, G.key, h, l, nf, need, ...
+        datestr(now, 'yyyy-mm-dd HH:MM'), tr_timing(root, 'predict', nf) / 60);  fclose(fidn);
     sig = bem \ dip(p, l);
     [tot, rad] = decayrate(dip, sig);
     e = field(gr, sig);  e = e.e;                                  % [npt, 3, npos, ndip]
