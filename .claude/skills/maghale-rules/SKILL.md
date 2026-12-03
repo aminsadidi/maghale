@@ -48,6 +48,8 @@ This file is the project's memory. It holds everything the users and the supervi
 - (2026-11-30) **Write articles in a natural, human style**: plain first-person plural, concrete numbers, varied sentences, modest claims, no buzzwords or AI-typical phrasing.
 - (2026-11-30) State Claude's role honestly: an Acknowledgements line (simulation/analysis code written by Claude, Anthropic, run and checked by the authors) plus a "Declaration of generative AI use" (code and help with drafting). AI is never listed as an author.
 
+- (2026-12-03) Target journal for the single rod + dimer article: **Plasmonics** (Springer, sn-jnl template), chosen with the supervisor; fallback Journal of Optics (IOP); PRA/Optics Express considered for the trimer article. Build: `python isi/analysis/article.py && python isi/paper3/make_article.py && python isi/paper3/plasmonics/make_plasmonics.py`.
+
 ## 4. Defense slides
 
 - Every slide has a number. No Q&A slide.
