@@ -1,0 +1,11 @@
+label: single rod L=255, tip at x=-0
+family: single
+R: 0
+L: 255
+L3: 0
+a: 0
+b: 0
+mirrored: 0
+h: 12
+min_rod_gap_nm: Inf
+rod1: centre -127.500 0.000 0.000  axis 1.00000 0.00000 0.00000  L 255.00  D 60.00

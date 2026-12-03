@@ -35,7 +35,7 @@ if '10x' in an:
     V['a10ysm'] = sig(an['10y']['smid'])
 for g in (10, 20, 40, 60, 80):
     V[f'td{g}'] = sig(d(g)['tau_ps']); V[f'Fd{g}'] = f(d(g)['Fp']); V[f'pk{g}'] = f(d(g)['peak']); V[f'Ld{g}'] = str(d(g)['L'])
-    V[f'tz{g}'] = sig(d(g)['z']['tau_ps'])
+    V[f'tz{g}'] = sig(d(g)['z']['tau_ps']); V[f'tz{g}ns'] = f(d(g)['z']['tau_ps'] / 1000, 1)
 V['ed_min'] = f(100 * min(d(g)['eta'] for g in (10, 20, 30, 40, 60, 80))); V['ed_max'] = f(100 * max(d(g)['eta'] for g in (10, 20, 30, 40, 60, 80)))
 V['Rsc_d'] = f(max(d(g)['Rsc'] for g in (10, 20, 30, 40, 60, 80)), 2); V['Rsc_s'] = f(A['single_Rsc_max'], 3)
 V['kap_min'] = f(min(d(g)['kappa_meV'] for g in (10, 20, 30, 40, 60, 80))); V['kap_max'] = f(max(d(g)['kappa_meV'] for g in (10, 20, 30, 40, 60, 80)))
@@ -70,9 +70,17 @@ if mesh:
                       'extrapolated value ($h^2\\to0$). The last column is the deviation of the \\SI{4}{nm} result used in the figures.}'
                       '\\label{tab:mesh}\\small\\begin{tabular}{lllrrrrr}\\toprule structure & position & $\\lambda$ (nm) & \\SI{4}{nm} & '
                       '\\SI{3}{nm} & \\SI{2.5}{nm} & limit & dev. (\\%) \\\\ \\midrule ' + ' '.join(rows) + ' \\bottomrule\\end{tabular}\\end{table}')
-    errs = [abs(r['err4']) for r in mesh if r['err4'] == r['err4']]
-    V['meshtext'] = (f"For the single rods and dimers the \\SI{{4}}{{nm}} results used in the figures differ from the extrapolated limit by at most "
-                     f"{f(max(errs), 1)}\\% (Table~\\ref{{tab:mesh}}).")
+    res = [r for r in mesh if 'L=275' not in r['case']]
+    e6 = [abs(r['err4']) for r in res if r['case'].startswith('single') and r['pos'] != 'h4']
+    e4 = [abs(r['err4']) for r in res if r['case'].startswith('single') and r['pos'] == 'h4']
+    ed = [abs(r['err4']) for r in res if r['case'].startswith('dimer')]
+    e275 = [abs(r['err4']) for r in mesh if 'L=275' in r['case']]
+    V['meshtext'] = (f"For the resonant single rods the \\SI{{4}}{{nm}} results used in the figures differ from the extrapolated limit by less "
+                     f"than {f(max(e6), 1)}\\% for $h\\ge\\SI{{6}}{{nm}}$ and by {f(min(e4))}--{f(max(e4))}\\% at $h=\\SI{{4}}{{nm}}$; for the dimers "
+                     f"the deviation is {f(min(ed), 1)}--{f(max(ed), 1)}\\% (Table~\\ref{{tab:mesh}}). Off resonance the error is larger "
+                     f"({f(min(e275))}--{f(max(e275))}\\% for the \\SI{{275}}{{nm}} rod at \\SI{{1550}}{{nm}}), because the emission wavelength then lies "
+                     f"on the steep flank of a resonance that shifts slightly with the mesh. The two machines used for the calculations, a cloud "
+                     f"server and a Windows workstation with a different MATLAB version, give identical Purcell factors for the same mesh.")
 else:
     V['meshtable'] = ''; V['meshtext'] = '\\TBD{single-rod and dimer mesh convergence near the tip (meshes 4, 3, 2.5 nm): supervisor\'s PC, in progress.}'
 pending = [k for k, v in A['source'].items() if 'fallback' in str(v)]

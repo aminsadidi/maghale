@@ -1,0 +1,11 @@
+label: single rod L=318, tip at x=-0
+family: single
+R: 0
+L: 318
+L3: 0
+a: 0
+b: 0
+mirrored: 0
+h: 4
+min_rod_gap_nm: Inf
+rod1: centre -159.000 0.000 0.000  axis 1.00000 0.00000 0.00000  L 318.00  D 60.00

@@ -1,0 +1,17 @@
+geometry,position,lambda_nm,Fp_h4,Fp_h3,Fp_h2p5,Fp_richardson,change_h4_to_limit_pct,eta_h4,eta_h2p5
+single rod L=255, tip at x=-0,h4,1500,1550,NaN,NaN,NaN,NaN,NaN,NaN
+NaN,single rod L=255, tip at x=-0,h6,1500,1550,NaN,NaN,NaN,NaN,NaN,NaN
+NaN,single rod L=255, tip at x=-0,h10,1500,1550,NaN,NaN,NaN,NaN,NaN,NaN
+NaN,single rod L=255, tip at x=-0,h20,1500,1550,NaN,NaN,NaN,NaN,NaN,NaN
+NaN,single rod L=275, tip at x=-0,h4,1500,1550,NaN,NaN,NaN,NaN,NaN,NaN
+NaN,single rod L=275, tip at x=-0,h6,1500,1550,NaN,NaN,NaN,NaN,NaN,NaN
+NaN,single rod L=275, tip at x=-0,h10,1500,1550,NaN,NaN,NaN,NaN,NaN,NaN
+NaN,single rod L=275, tip at x=-0,h20,1500,1550,NaN,NaN,NaN,NaN,NaN,NaN
+NaN,single rod L=318, tip at x=-0,h4,1500,1550,NaN,NaN,NaN,NaN,NaN,NaN
+NaN,single rod L=318, tip at x=-0,h6,1500,1550,NaN,NaN,NaN,NaN,NaN,NaN
+NaN,single rod L=318, tip at x=-0,h10,1500,1550,NaN,NaN,NaN,NaN,NaN,NaN
+NaN,single rod L=318, tip at x=-0,h20,1500,1550,NaN,NaN,NaN,NaN,NaN,NaN
+NaN,dimer R=10 L=259,c,1550,1030.4,1044.4,NaN,1082.9,-4.85,0.8829,NaN
+dimer R=10 L=259,x5,1550,1065.1,1075.5,NaN,1104.4,-3.55,0.7513,NaN
+dimer R=20 L=272,c,1550,253.04,256.54,NaN,266.24,-4.96,0.8972,NaN
+dimer R=20 L=272,x5,1550,272.23,275.91,NaN,286.08,-4.84,0.8944,NaN

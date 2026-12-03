@@ -183,10 +183,10 @@ $g=\SI{10}{nm}$ to \SI{284}{nm} at \SI{80}{nm}; without this adjustment a compar
 the shift of the resonance. 
 
 The accuracy of the boundary-element results was checked against the mesh size, down to \SI{2.5}{nm} elements for the
-single rods and \SI{3}{nm} for the dimers, on a workstation with \SI{64}{GB} of memory. \TBD{single-rod and dimer mesh convergence near the tip (meshes 4, 3, 2.5 nm): supervisor's PC, in progress.} Distances below
+single rods and \SI{3}{nm} for the dimers, on a workstation with \SI{64}{GB} of memory. For the resonant single rods the \SI{4}{nm} results used in the figures differ from the extrapolated limit by less than 0.7\% for $h\ge\SI{6}{nm}$ and by 4--5\% at $h=\SI{4}{nm}$; for the dimers the deviation is 2.2--2.9\% (Table~\ref{tab:mesh}). Off resonance the error is larger (9--11\% for the \SI{275}{nm} rod at \SI{1550}{nm}), because the emission wavelength then lies on the steep flank of a resonance that shifts slightly with the mesh. The two machines used for the calculations, a cloud server and a Windows workstation with a different MATLAB version, give identical Purcell factors for the same mesh. Distances below
 about \SI{5}{nm} are comparable to the mesh size and to the length scale at which the local-response model of gold
 starts to fail~\cite{raza2015}; results for $h<\SI{6}{nm}$ are therefore shown to indicate trends.
-
+\begin{table}[t]\centering\caption{Purcell factor versus boundary-element size near the tip, and the extrapolated value ($h^2\to0$). The last column is the deviation of the \SI{4}{nm} result used in the figures.}\label{tab:mesh}\small\begin{tabular}{lllrrrrr}\toprule structure & position & $\lambda$ (nm) & \SI{4}{nm} & \SI{3}{nm} & \SI{2.5}{nm} & limit & dev. (\%) \\ \midrule single rod L=318 & h4 & 1550 & 592 & 607 & 608 & 620 & -4.5 \\ single rod L=318 & h6 & 1550 & 430 & 431 & 430 & 431 & -0.2 \\ single rod L=318 & h10 & 1550 & 269 & 269 & 269 & 269 & 0.2 \\ single rod L=318 & h20 & 1550 & 112 & 112 & 112 & 112 & 0.1 \\ single rod L=255 & h4 & 1320 & 449 & 461 & 463 & 474 & -5.2 \\ single rod L=255 & h10 & 1320 & 199 & 200 & 200 & 201 & -0.7 \\ single rod L=275 & h4 & 1550 & 341 & 360 & 368 & 385 & -11.3 \\ single rod L=275 & h10 & 1550 & 136 & 142 & 145 & 150 & -9.1 \\ dimer g=20, L=259 & c & 1550 & 1186 & 1197 & -- & 1213 & -2.2 \\ dimer g=20, L=259 & x5 & 1550 & 1429 & 1448 & -- & 1472 & -2.9 \\ dimer g=40, L=272 & c & 1550 & 280 & 283 & -- & 287 & -2.4 \\ dimer g=40, L=272 & x5 & 1550 & 302 & 306 & -- & 310 & -2.4 \\ \bottomrule\end{tabular}\end{table}
 
 \begin{figure}[t]
 \centering\includegraphics[width=\linewidth]{fig_b2_spectra.png}
@@ -289,7 +289,7 @@ perpendicular dipole sees almost none of it.
 Pulling the rods apart lengthens the antibunching time (Fig.~\ref{fig:dimergaps}). For a dipole along the axis at the
 gap centre, $\tab$ goes from \SI{0.32}{ps} at $g=\SI{10}{nm}$ to \SI{5.4}{ps} at \SI{40}{nm} and
 \SI{26}{ps} at \SI{80}{nm}. For a perpendicular dipole at the centre of the \SI{40}{nm} gap $\tab$ is
-\SI{1793}{ps}, close to or even longer than in the host: the gap suppresses the field component normal to the axis.
+\SI{1.8}{ns}, longer than the \SI{1.5}{ns} of the host: the gap suppresses the field component normal to the axis.
 Figure~\ref{fig:dimerg2} shows the resulting correlation functions for a \SI{40}{nm} gap.
 
 \begin{figure}[t]

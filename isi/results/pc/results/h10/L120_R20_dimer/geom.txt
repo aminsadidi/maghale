@@ -1,0 +1,12 @@
+label: dimer R=20 L=120
+family: dimer
+R: 20
+L: 120
+L3: 0
+a: 0
+b: 0
+mirrored: 0
+h: 10
+min_rod_gap_nm: 40.00
+rod1: centre -80.000 0.000 0.000  axis 1.00000 0.00000 0.00000  L 120.00  D 30.00
+rod2: centre 80.000 0.000 0.000  axis 1.00000 0.00000 0.00000  L 120.00  D 30.00

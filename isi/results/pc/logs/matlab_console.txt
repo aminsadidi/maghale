@@ -1,0 +1,127 @@
+ 
+To get started, type doc.
+For product information, visit www.mathworks.com.
+ 
+[Warning: Function vecnorm has the same name as a MATLAB builtin. We suggest you rename the function to avoid a potential name conflict.] 
+[> In path (line 109)
+  In addpath (line 86)
+  In tr_main (line 22)] 
+[2026-11-30 13:30:35] [w1] ===== ring-trimer campaign, mode ci, worker 1 of 2 (6 threads), MATLAB 9.5.0.944444 (R2018b), 6 cores, 59 GB free =====
+[2026-11-30 13:30:35] [w1] smoke test OK: small dimer Fp = 23.9, eta = 0.57, |K|^2 = 14.0, 1 s
+[2026-11-30 13:30:35] [w1] paper-1 mesh checks: 13 jobs, predicted 0.0 h (refined after the first solves)
+[2026-11-30 13:30:35] [w1] P 1/13: single rod L=255, tip at x=-0, mesh 14 nm
+[2026-11-30 13:30:35] [w1] P 2/13: single rod L=275, tip at x=-0, mesh 14 nm
+[2026-11-30 13:30:35] [w1] P 3/13: single rod L=318, tip at x=-0, mesh 14 nm
+[2026-11-30 13:30:35] [w1] P 4/13: single rod L=255, tip at x=-0, mesh 12 nm
+[2026-11-30 13:30:35] [w1] P 5/13: single rod L=275, tip at x=-0, mesh 12 nm
+[2026-11-30 13:30:42] [w1]   solved L275_R0_single                                               h=12 lambda=1500 faces=480  2 s
+[2026-11-30 13:30:42] [w1] P 6/13: dimer R=10 L=259, mesh 14 nm
+[2026-11-30 13:30:42] [w1] P 7/13: dimer R=20 L=272, mesh 14 nm
+[2026-11-30 13:30:45] [w1] P 8/13: single rod L=318, tip at x=-0, mesh 12 nm
+[2026-11-30 13:30:48] [w1]   solved L318_R0_single                                               h=12 lambda=1500 faces=540  1 s
+[2026-11-30 13:30:48] [w1] P 9/13: dimer R=10 L=259, mesh 12 nm
+[2026-11-30 13:30:51] [w1] P 10/13: dimer R=20 L=272, mesh 12 nm
+[2026-11-30 13:30:57] [w1]   solved L272_R20_dimer                                               h=12 lambda=1550 faces=960  2 s
+[2026-11-30 13:30:57] [w1] P 11/13: single rod L=255, tip at x=-0, mesh 10 nm
+[2026-11-30 13:31:00] [w1]   solved L255_R0_single                                               h=10 lambda=1550 faces=684  2 s
+[2026-11-30 13:31:00] [w1] P 12/13: single rod L=275, tip at x=-0, mesh 10 nm
+[2026-11-30 13:31:04] [w1]   solved L275_R0_single                                               h=10 lambda=1550 faces=720  2 s
+[2026-11-30 13:31:04] [w1] P 13/13: single rod L=318, tip at x=-0, mesh 10 nm
+[2026-11-30 13:31:09] [w1]   solved L318_R0_single                                               h=10 lambda=1550 faces=792  2 s
+[2026-11-30 13:31:09] [w1] paper-1 mesh checks finished: summary/paper1_mesh.csv
+[2026-11-30 13:31:12] [w1]   solved L212_R25_dimer                                               h=14 lambda=1320 faces=650  1 s
+[2026-11-30 13:31:15] [w1]   solved L232_R25_dimer                                               h=14 lambda=1320 faces=702  1 s
+[2026-11-30 13:31:19] [w1]   solved L264_R25_dimer                                               h=14 lambda=1550 faces=754  1 s
+[2026-11-30 13:31:22] [w1]   solved L284_R25_dimer                                               h=14 lambda=1550 faces=780  1 s
+[2026-11-30 13:31:25] [w1]   solved L252_R25_dimer                                               h=14 lambda=1320 faces=728  1 s
+[2026-11-30 13:31:25] [w1] tuning: band 1320 nm, R = 25 (gap 50): best arm length L = 238 nm (Fp = 121)
+[2026-11-30 13:31:29] [w1]   solved L304_R25_dimer                                               h=14 lambda=1550 faces=832  2 s
+[2026-11-30 13:31:33] [w1]   solved L324_R25_dimer                                               h=14 lambda=1550 faces=858  2 s
+[2026-11-30 13:31:33] [w1] tuning: band 1550 nm, R = 25 (gap 50): best arm length L = 300 nm (Fp = 179)
+[2026-11-30 13:31:33] [w1] stage A: 18 geometries (0 duplicates merged), predicted 0.0 h
+[2026-11-30 13:31:36] [w1]   solved L238_R25_dimer                                               h=14 lambda=1320 faces=702  1 s
+>>> A 1/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:31:40] [w1]   solved L300_R25_dimer                                               h=14 lambda=1550 faces=832  2 s
+>>> A 2/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> A 3/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:31:49] [w1]   solved L238_R25_c0_144_a90_L3_238                                   h=14 lambda=1320 faces=1053  3 s
+>>> A 4/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> A 5/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:31:58] [w1]   solved L238_R25_c30_159_a90_L3_238                                  h=14 lambda=1320 faces=1053  3 s
+>>> A 6/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> A 7/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:32:08] [w1]   solved L238_R25_c0_160_a0_L3_258                                    h=14 lambda=1320 faces=1079  3 s
+>>> A 8/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> A 9/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:32:18] [w1]   solved L238_R25_c0_185_a90_L3_320                                   h=14 lambda=1550 faces=1131  3 s
+>>> A 10/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> A 11/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:32:28] [w1]   solved L300_R25_c0_154_a90_L3_258                                   h=14 lambda=1320 faces=1209  4 s
+>>> A 12/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> A 13/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:32:39] [w1]   solved L300_R25_c0_175_a90_L3_300                                   h=14 lambda=1550 faces=1248  4 s
+>>> A 14/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> A 15/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:32:51] [w1]   solved L300_R25_c30_190_a90_L3_300                                  h=14 lambda=1550 faces=1248  4 s
+>>> A 16/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> A 17/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:33:02] [w1]   solved L300_R25_c0_160_a0_L3_320                                    h=14 lambda=1550 faces=1261  4 s
+>>> A 18/18 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:33:02] [w1] stage B: 4 geometries (0 duplicates merged), predicted 0.0 h
+[2026-11-30 13:33:07] [w1]   solved L238_R25_c18p8_142p8_a82p5_L3_238                            h=14 lambda=1320 faces=1053  2 s
+>>> B 1/4 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:33:12] [w1]   solved L238_R25_c15_159_a90_L3_238                                  h=14 lambda=1320 faces=1053  2 s
+>>> B 2/4 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:33:18] [w1]   solved L300_R25_c22p8_173p5_a82p5_L3_300                            h=14 lambda=1550 faces=1248  3 s
+>>> B 3/4 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:33:25] [w1]   solved L300_R25_c15_190_a90_L3_300                                  h=14 lambda=1550 faces=1248  3 s
+>>> B 4/4 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:33:25] [w1] stage B2: 24 geometries (0 duplicates merged), predicted 0.0 h
+[2026-11-30 13:33:30] [w1]   solved L218_R25_c0_154_a90_L3_218                                   h=14 lambda=1320 faces=1014  2 s
+>>> B2 1/24 | elapsed 0.0 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:33:35] [w1]   solved L228_R25_c0_159_a90_L3_228                                   h=14 lambda=1320 faces=1014  3 s
+>>> B2 2/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> B2 3/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:33:44] [w1]   solved L228_R25_c0_154_a90_L3_228                                   h=14 lambda=1320 faces=1014  3 s
+>>> B2 4/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> B2 5/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:33:52] [w1]   solved L228_R25_c15_154_a90_L3_228                                  h=14 lambda=1320 faces=1014  3 s
+>>> B2 6/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> B2 7/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:34:02] [w1]   solved L248_R25_c0_164_a90_L3_248                                   h=14 lambda=1320 faces=1092  3 s
+>>> B2 8/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> B2 9/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:34:11] [w1]   solved L258_R25_c0_174_a90_L3_258                                   h=14 lambda=1320 faces=1131  3 s
+>>> B2 10/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> B2 11/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:34:21] [w1]   solved L258_R25_c15_169_a90_L3_258                                  h=14 lambda=1320 faces=1131  3 s
+>>> B2 12/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> B2 13/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:34:32] [w1]   solved L280_R25_c0_180_a90_L3_280                                   h=14 lambda=1550 faces=1170  3 s
+>>> B2 14/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> B2 15/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:34:42] [w1]   solved L290_R25_c0_190_a90_L3_290                                   h=14 lambda=1550 faces=1209  4 s
+>>> B2 16/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> B2 17/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:34:53] [w1]   solved L290_R25_c15_185_a90_L3_290                                  h=14 lambda=1550 faces=1209  4 s
+>>> B2 18/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> B2 19/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:35:04] [w1]   solved L310_R25_c0_195_a90_L3_310                                   h=14 lambda=1550 faces=1248  4 s
+>>> B2 20/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> B2 21/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:35:16] [w1]   solved L320_R25_c0_205_a90_L3_320                                   h=14 lambda=1550 faces=1287  4 s
+>>> B2 22/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+>>> B2 23/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:35:27] [w1]   solved L320_R25_c15_200_a90_L3_320                                  h=14 lambda=1550 faces=1287  4 s
+>>> B2 24/24 | elapsed 0.1 h | this stage still about 0.0 h (estimate from the measured speed of this PC)
+[2026-11-30 13:35:27] [w1] stage C: spectra of the best 1 geometries (predicted 0.0 h, 1.9 h of the budget left)
+[2026-11-30 13:35:27] [w1]   #1 ring R=25 phi=90 rtip=20 L=238 L3=238  (band 1320, score 0.098)
+[2026-11-30 13:35:32] [w1]   solved L238_R25_c0_164_a90_L3_238                                   h=14 lambda=1450 faces=1053  2 s
+[2026-11-30 13:35:35] [w1]   solved L238_R25_c0_164_a90_L3_238                                   h=14 lambda=1500 faces=1053  2 s
+[2026-11-30 13:35:37] [w1]   solved L238_R25_c0_164_a90_L3_238                                   h=14 lambda=1550 faces=1053  2 s
+[2026-11-30 13:35:39] [w1]   solved L238_R25_c0_164_a90_L3_238                                   h=14 lambda=1600 faces=1053  2 s
+[2026-11-30 13:35:42] [w1]   solved L238_R25_c0_164_a90_L3_238                                   h=14 lambda=1650 faces=1053  2 s
+>>> C 1/1 | elapsed 0.1 h
+[2026-11-30 13:35:48] [w1]   solved L238_R25_c0_164_a90_L3_238                                   h=12 lambda=1320 faces=1305  3 s
+[2026-11-30 13:35:57] [w1]   solved L300_R25_c0_195_a90_L3_300                                   h=12 lambda=1550 faces=1530  5 s
+[2026-11-30 13:36:08] [w1] ===== finished in 0.1 h =====
