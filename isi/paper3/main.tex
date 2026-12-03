@@ -33,8 +33,8 @@ dyadic Green function of each structure is computed with the retarded boundary-e
 the Lamb shift and the enhancement of the pump field are obtained without fitting. Under weak continuous driving the
 second-order correlation function has the form $g^{(2)}(\tau)=1-\exp(-\tau/\tab)$, and we follow the antibunching time
 $\tab$ as the emitter distance, its position around the rod and in the gap, the dipole orientation and the rod length
-change. Next to a single rod $\tab$ falls from \SI{84}{ps} to \SI{4.4}{ps} when the emitter approaches the tip
-from \SI{40}{nm} to \SI{4}{nm}; in a \SI{10}{nm} gap it reaches \SI{0.37}{ps}, against \SI{1.5}{ns} in the host
+change. Next to a single rod $\tab$ falls from \SI{46}{ps} to \SI{2.5}{ps} when the emitter approaches the tip
+from \SI{40}{nm} to \SI{4}{nm}; in a \SI{10}{nm} gap it reaches \SI{0.32}{ps}, against \SI{1.5}{ns} in the host
 medium. The antibunching time is longest at the centre of the gap, rises as the rods are pulled apart, and is two to
 three orders of magnitude longer for a dipole perpendicular to the rod axis. The system stays in the weak-coupling
 regime down to a \SI{10}{nm} gap. We also solve the master equation beyond the adiabatic limit, include the timing
@@ -145,8 +145,8 @@ Equations~(\ref{eq:Gamma}) and~(\ref{eq:g2}) link the geometry to the antibunchi
 Purcell factor at the emission wavelength. We take $\Gamma_0^{-1}=\SI{1.5}{ns}$ at \SI{1550}{nm}, scaled as
 $\omega^3$ with frequency, a weak pump $\Omega=0.1\,\Gamma_0$ and $\Delta=0$. Near the rods $\Gamma_T\gg\Gamma_0$, so
 that $A/\Gamma_T<10^{-3}$ for a dipole along the rod axis and $\tab$ is in practice $1/\Gamma_T$. As an example, an
-emitter \SI{10}{nm} from the tip of the \SI{275}{nm} rod has $\Fp=136$, $\hbar\Gamma_T=\SI{60}{\micro eV}$
-and $\tab=\SI{11}{ps}$, compared with \SI{1.5}{ns} in the host.
+emitter \SI{10}{nm} from the tip of the \SI{318}{nm} rod has $\Fp=268$, $\hbar\Gamma_T=\SI{118}{\micro eV}$
+and $\tab=\SI{5.6}{ps}$, compared with \SI{1.5}{ns} in the host.
 
 Equation~(\ref{eq:rho}) is exact only when the coherence decays much faster than the population. To see when this
 matters we also solve Eq.~(\ref{eq:master}) numerically, with an additional pure-dephasing term
@@ -177,10 +177,10 @@ which solves Maxwell's equations for the full three-dimensional geometry. Gold i
 and Christy~\cite{johnson}. The rod surfaces were meshed with boundary elements of \SI{4}{nm}, and the wavelength was
 varied from 1100 to \SI{1900}{nm} in steps of \SI{20}{nm}. For each wavelength and emitter position, dipoles along
 $x$, $y$ and $z$ were computed; the decay rate, the radiated power, the Lamb shift and the angular distribution of the
-emission come from the same solution. The single rod is \SI{275}{nm} long, whose resonance lies near \SI{1400}{nm}. For the dimers the arm length
-was adjusted for each gap so that the bonding mode stays close to \SI{1550}{nm}, from \SI{275}{nm} at
-$g=\SI{10}{nm}$ to \SI{275}{nm} at \SI{80}{nm}; without this adjustment a comparison of gaps would mostly reflect
-the shift of the resonance. \TBD{Some figures still use fallback data: single, dimer, position. They will be replaced automatically.}
+emission come from the same solution. The single rod is \SI{318}{nm} long, resonant at \SI{1550}{nm}. For the dimers the arm length
+was adjusted for each gap so that the bonding mode stays close to \SI{1550}{nm}, from \SI{247}{nm} at
+$g=\SI{10}{nm}$ to \SI{284}{nm} at \SI{80}{nm}; without this adjustment a comparison of gaps would mostly reflect
+the shift of the resonance. 
 
 The accuracy of the boundary-element results was checked against the mesh size, down to \SI{2.5}{nm} elements for the
 single rods and \SI{3}{nm} for the dimers, on a workstation with \SI{64}{GB} of memory. \TBD{single-rod and dimer mesh convergence near the tip (meshes 4, 3, 2.5 nm): supervisor's PC, in progress.} Distances below
@@ -190,7 +190,7 @@ starts to fail~\cite{raza2015}; results for $h<\SI{6}{nm}$ are therefore shown t
 
 \begin{figure}[t]
 \centering\includegraphics[width=\linewidth]{fig_b2_spectra.png}
-\caption{Purcell factor of a dipole along the rod axis, Eq.~(\ref{eq:Gamma}). (a) Single rod (\SI{275}{nm}), emitter
+\caption{Purcell factor of a dipole along the rod axis, Eq.~(\ref{eq:Gamma}). (a) Single rod (\SI{318}{nm}), emitter
 at distance $h$ from the tip. (b) Dimers at the gap centre; the arm length of each dimer is given in the legend. The
 dotted line marks \SI{1550}{nm}.}
 \label{fig:spectra}
@@ -200,30 +200,30 @@ dotted line marks \SI{1550}{nm}.}
 \section{Emitter near a single nanorod}
 
 Figure~\ref{fig:spectra}a shows the spectrum of the Purcell factor that enters Eq.~(\ref{eq:Gamma}). The longitudinal
-dipolar mode of the rod peaks near \SI{1397}{nm} for every distance. At the smallest distances a flat background
+dipolar mode of the rod peaks near \SI{1557}{nm} for every distance. At the smallest distances a flat background
 appears at long wavelengths; it comes from the direct transfer of energy into the metal surface and has nothing to do
 with the resonance.
 
 \begin{figure}[t]
 \centering\includegraphics[width=\linewidth]{fig_b3_single.png}
 \caption{Antibunching time of an emitter on the axis of a single nanorod versus its distance $h$ from the tip.
-(a) Rod of \SI{275}{nm}, emission at 1450 (solid), 1550 (dashed) and \SI{1650}{nm} (dotted).
+(a) Rod of \SI{318}{nm}, emission at 1450 (solid), 1550 (dashed) and \SI{1650}{nm} (dotted).
 (b) Emission at \SI{1550}{nm} for several rod lengths; the resonance wavelength of each rod is given in brackets.}
 \label{fig:single}
 \end{figure}
 
-The antibunching time follows directly (Fig.~\ref{fig:single}a). At \SI{1550}{nm} it is \SI{84}{ps} for
-$h=\SI{40}{nm}$, \SI{26}{ps} for \SI{20}{nm}, \SI{11}{ps} for \SI{10}{nm} and \SI{4.4}{ps} for
-\SI{4}{nm}. Even at \SI{40}{nm} it is 18 times shorter than in the host, because the rod is resonant near the
-emission wavelength. At $h=\SI{10}{nm}$ the emission wavelengths of 1450 and \SI{1650}{nm} give \SI{6.1}{ps} and
-\SI{18}{ps}.
+The antibunching time follows directly (Fig.~\ref{fig:single}a). At \SI{1550}{nm} it is \SI{46}{ps} for
+$h=\SI{40}{nm}$, \SI{13}{ps} for \SI{20}{nm}, \SI{5.6}{ps} for \SI{10}{nm} and \SI{2.5}{ps} for
+\SI{4}{nm}. Even at \SI{40}{nm} it is 32 times shorter than in the host, because the rod is resonant near the
+emission wavelength. At $h=\SI{10}{nm}$ the emission wavelengths of 1450 and \SI{1650}{nm} give \SI{7.0}{ps} and
+\SI{8.3}{ps}.
 
-The rod length acts through the resonance (Fig.~\ref{fig:single}b). For rods of 215, 245, 275, 305, 335~nm, whose resonances lie at
-1162, 1282, 1397, 1509, 1619~nm, an emitter \SI{10}{nm} from the tip has $\tab$ = 32, 20, 11, 6.2, 6.2~ps. The shortest value, \SI{6.2}{ps},
-is found for the \SI{335}{nm} rod, whose resonance is closest to the emission wavelength. The corresponding
+The rod length acts through the resonance (Fig.~\ref{fig:single}b). For rods of 215, 245, 275, 305, 318, 335~nm, whose resonances lie at
+1162, 1282, 1397, 1509, 1557, 1619~nm, an emitter \SI{10}{nm} from the tip has $\tab$ = 32, 20, 11, 6.2, 5.6, 6.2~ps. The shortest value, \SI{5.6}{ps},
+is found for the \SI{318}{nm} rod, whose resonance is closest to the emission wavelength. The corresponding
 $g^{(2)}(\tau)$ curves (Fig.~\ref{fig:single_g2}) all start at zero, and the width of the dip is $\tab$.
 
-\TBD{O-band rod (L = 255 nm): results pending.}
+A rod of \SI{255}{nm} places the resonance at \SI{1321}{nm}, in the telecom O band. For an emitter at \SI{1320}{nm} on its axis, $\tab$ is \SI{39}{ps} at $h=\SI{40}{nm}$, \SI{4.7}{ps} at \SI{10}{nm} and \SI{2.1}{ps} at \SI{4}{nm}, with radiative efficiencies of 80\% at \SI{10}{nm}, so that the same design works in both telecom windows.
 
 \begin{figure}[t]
 \centering\includegraphics[width=\linewidth]{fig_b4_single_g2.png}
@@ -235,10 +235,10 @@ $g^{(2)}(\tau)$ curves (Fig.~\ref{fig:single_g2}) all start at zero, and the wid
 The position of the emitter around the rod matters as much as its distance. In Fig.~\ref{fig:angle} the emitter is kept
 at a fixed distance $s$ from the gold surface and moved from the axis ($0^\circ$) around the hemispherical cap to its
 side ($90^\circ$) and then along the body of the rod. For a dipole along the rod axis and $s=\SI{10}{nm}$, $\tab$ grows
-from \SI{11}{ps} on the axis to \SI{23}{ps} at $45^\circ$ and \SI{340}{ps} at $90^\circ$. A dipole
+from \SI{5.6}{ps} on the axis to \SI{12}{ps} at $45^\circ$ and \SI{265}{ps} at $90^\circ$. A dipole
 along $y$ behaves in the opposite way: it is hardly enhanced on the axis (\SI{545}{ps}) but reaches
-\SI{18}{ps} between $60^\circ$ and $90^\circ$, where it points along the local normal of the cap, and returns to
-\SI{142}{ps} beside the middle of the rod. What couples the emitter to the rod is the component of the dipole
+\SI{8.5}{ps} between $60^\circ$ and $90^\circ$, where it points along the local normal of the cap, and returns to
+\SI{139}{ps} beside the middle of the rod. What couples the emitter to the rod is the component of the dipole
 normal to the gold surface near the tip; along the body of the rod the coupling is weak for every orientation, and the
 radiative efficiency drops there as well.
 
@@ -252,7 +252,7 @@ and $z$. (b) Radiative efficiency $\eta=T/\Fp$.}
 \end{figure}
 
 Orientation along the axis also keeps the emission radiative. On the axis at $h=\SI{4}{nm}$ the radiative efficiency
-of the $x$ dipole is still 58\%, whereas a perpendicular dipole at the same place has $\Fp=46$ but
+of the $x$ dipole is still 67\%, whereas a perpendicular dipole at the same place has $\Fp=46$ but
 $\eta=0.2$\%. Its antibunching time is short only because the energy is absorbed in the metal, the non-radiative
 channel that limits $\tab$ at small distances in the spherical case as well~\cite{harouni2017,anger}.
 
@@ -260,8 +260,8 @@ channel that limits $\tab$ at small distances in the spherical case as well~\cit
 \section{Emitter between two nanorods}
 
 Adding a second rod tip to tip creates a bonding mode with a field concentrated in the gap. With the arm lengths
-adjusted, its resonance stays between \SI{1512}{nm} ($g=\SI{80}{nm}$) and \SI{1681}{nm} ($g=\SI{10}{nm}$)
-(Fig.~\ref{fig:spectra}b), and the Purcell factor at the gap centre reaches 4090 at \SI{1550}{nm} for the smallest
+adjusted, its resonance stays between \SI{1549}{nm} ($g=\SI{80}{nm}$) and \SI{1552}{nm} ($g=\SI{10}{nm}$)
+(Fig.~\ref{fig:spectra}b), and the Purcell factor at the gap centre reaches 4650 at \SI{1550}{nm} for the smallest
 gap.
 
 \begin{figure}[t]
@@ -275,7 +275,7 @@ is the distance from the gap centre; the end points are \SI{3}{nm} from the tips
 Figure~\ref{fig:dimerpos} shows how $\tab$ depends on the position of the emitter inside the gap. The curve is
 symmetric about the centre, where $\tab$ has its maximum, and decreases towards either tip. This is the behaviour found
 for a quantum dot between two spheres~\cite{harouni2017}. The orientation dependence is also the same but much stronger:
-at the centre of the \SI{20}{nm} gap and \SI{1550}{nm}, $\tab$ is \SI{1.2}{ps} for a dipole along the axis and
+at the centre of the \SI{20}{nm} gap and \SI{1550}{nm}, $\tab$ is \SI{1.3}{ps} for a dipole along the axis and
 \SI{341}{ps} for a perpendicular one. The field of the bonding mode in the gap points along the axis, and a
 perpendicular dipole sees almost none of it.
 
@@ -287,8 +287,8 @@ perpendicular dipole sees almost none of it.
 \end{figure}
 
 Pulling the rods apart lengthens the antibunching time (Fig.~\ref{fig:dimergaps}). For a dipole along the axis at the
-gap centre, $\tab$ goes from \SI{0.37}{ps} at $g=\SI{10}{nm}$ to \SI{5.3}{ps} at \SI{40}{nm} and
-\SI{28}{ps} at \SI{80}{nm}. For a perpendicular dipole at the centre of the \SI{40}{nm} gap $\tab$ is
+gap centre, $\tab$ goes from \SI{0.32}{ps} at $g=\SI{10}{nm}$ to \SI{5.4}{ps} at \SI{40}{nm} and
+\SI{26}{ps} at \SI{80}{nm}. For a perpendicular dipole at the centre of the \SI{40}{nm} gap $\tab$ is
 \SI{1793}{ps}, close to or even longer than in the host: the gap suppresses the field component normal to the axis.
 Figure~\ref{fig:dimerg2} shows the resulting correlation functions for a \SI{40}{nm} gap.
 
@@ -300,8 +300,8 @@ perpendicular to it (b), at 1450 (solid), 1550 (dashed) and \SI{1650}{nm} (dotte
 \end{figure}
 
 When the emitter sits at the same distance from the nearest tip, the dimer always gives a shorter antibunching time than
-the single rod (Fig.~\ref{fig:compare}): \SI{1.2}{ps} against \SI{11}{ps} at $h=\SI{10}{nm}$ and
-\SI{5.3}{ps} against \SI{26}{ps} at \SI{20}{nm}. A single rod thus gives the wider antibunching dip, as a
+the single rod (Fig.~\ref{fig:compare}): \SI{1.3}{ps} against \SI{5.6}{ps} at $h=\SI{10}{nm}$ and
+\SI{5.4}{ps} against \SI{13}{ps} at \SI{20}{nm}. A single rod thus gives the wider antibunching dip, as a
 single sphere does compared with a two-sphere cluster~\cite{harouni2017}. The radiative efficiency of the dimers is high,
 84--88\% at \SI{1550}{nm}, because the gap couples the emitter to a bright, strongly radiating mode.
 
@@ -314,21 +314,21 @@ single sphere does compared with a two-sphere cluster~\cite{harouni2017}. The ra
 
 \paragraph{Coupling regime.} Plasmonic cavities are lossy, and it is worth checking whether the coupling ever becomes
 strong. Taking the full width $\kappa$ of the Purcell peak as the linewidth of the mode, the ratio $4\Gamma_T/\kappa$
-(larger than one for strong coupling in a single-mode picture) stays below 0.04 for the dimers and below 0.006
-for the single rod: the modes are 199--\SI{234}{meV} wide, while $\hbar\Gamma_T$ is at most a few meV.
+(larger than one for strong coupling in a single-mode picture) stays below 0.03 for the dimers and below 0.006
+for the single rod: the modes are 210--\SI{253}{meV} wide, while $\hbar\Gamma_T$ is at most a few meV.
 The memory time of the reservoir, $2\hbar/\kappa$ of a few femtoseconds, is also much shorter than the shortest lifetime,
 so the Markov approximation behind Eq.~(\ref{eq:master}) holds. The frequency shift of Eq.~(\ref{eq:shift}) is not small
-at short distances, however: \SI{-6.4}{meV} at the centre of a \SI{10}{nm} gap, or about \SI{12}{nm} in
+at short distances, however: \SI{-6.9}{meV} at the centre of a \SI{10}{nm} gap, or about \SI{13}{nm} in
 wavelength. The emitter has to be chosen, or tuned, so that its shifted line falls at the design wavelength.
 
 % =============================================================================================
 \section{Excitation, detection and pulsed operation}
 
 \paragraph{Pump enhancement.} The antenna also concentrates the pump field (Fig.~\ref{fig:bright}a). By
-Eq.~(\ref{eq:K}), the intensity at the emitter is enhanced 16--201 times near the single rod and
-53--3757 times in the dimer gap, and the pump power needed to saturate the emitter is reduced by the same
+Eq.~(\ref{eq:K}), the intensity at the emitter is enhanced 27--406 times near the single rod and
+58--4194 times in the dimer gap, and the pump power needed to saturate the emitter is reduced by the same
 factor. The fraction of emission events that end as a photon in an objective of numerical aperture 0.9, $\eta$ times
-the collected fraction, is 8--13\% for both antennas (Fig.~\ref{fig:bright}b); it is limited by the
+the collected fraction, is 9--14\% for both antennas (Fig.~\ref{fig:bright}b); it is limited by the
 dipolar radiation pattern rather than by absorption.
 
 \begin{figure}[t]
@@ -363,7 +363,7 @@ with detector jitter of \SI{20}{ps} (circles) and \SI{50}{ps} (squares).}
 
 \paragraph{Pulsed excitation.} Under resonant $\pi$-pulse excitation, $g^{(2)}(0)$ is set by the probability that the
 emitter decays and is re-excited during the same pulse, which grows with the ratio of pulse length to lifetime
-(Fig.~\ref{fig:pulse}a). For the single rod at $h=\SI{10}{nm}$ it is 0.008 for \SI{200}{fs} pulses. For a dimer
+(Fig.~\ref{fig:pulse}a). For the single rod at $h=\SI{10}{nm}$ it is 0.015 for \SI{200}{fs} pulses. For a dimer
 with a \SI{20}{nm} gap it is 0.007 for \SI{20}{fs} pulses, 0.06 for \SI{200}{fs} and 0.26 for
 \SI{1.6}{ps}. The indistinguishability (Fig.~\ref{fig:pulse}b) benefits from the short lifetime, since dephasing has less
 time to act, but falls again for long pulses through re-excitation. The pulse should therefore be about ten times
