@@ -64,6 +64,8 @@ This file is the project's memory. It holds everything the users and the supervi
 - (2026-11-20) Prefer **GitHub Actions** for heavy runs where possible: matrix jobs, a `trigger.txt` push to start them, results committed by the workflow. Use `gh api` REST only.
 - Git: work on the session's branch, no pull requests, commit footer as instructed, never put model identifiers in commits.
 
+- (2026-12-03) Lesson: parallel MATLAB workers on the supervisor's PC stalled for ~2 days (30 % CPU, no progress), most likely because several big BEM solves started at once and Windows swapped. Rule: never start a solve that does not fit in free RAM; big solves one at a time; show what each worker is doing and since when.
+
 ## 6. How to think about modelling (supervisor's approach, chat of 2026-11-22)
 
 - **Model first, compute later.** Finalize the model together with the user and supervisor (Hamiltonian, assumptions, inputs, solution levels) before any computation. Then compute only when told.
