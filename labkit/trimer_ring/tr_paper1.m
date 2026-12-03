@@ -61,7 +61,7 @@ for i = 1:numel(jobs)
             end
             ok = ~isnan(F);  Fr = NaN;
             if sum(ok) >= 2, pp = polyfit(hs(ok) .^ 2, F(ok), 1); Fr = pp(2); end
-            fprintf(fid, '%s,%s,%g,%.5g,%.5g,%.5g,%.5g,%.2f,%.4f,%.4f\n', G.label, Cp.plab{ip}, l, F, Fr, 100 * (F(1) - Fr) / Fr, E(1), E(3));
+            fprintf(fid, '"%s",%s,%g,%.5g,%.5g,%.5g,%.5g,%.2f,%.4f,%.4f\n', G.label, Cp.plab{ip}, l, F, Fr, 100 * (F(1) - Fr) / Fr, E(1), E(3));
         end
     end
 end
