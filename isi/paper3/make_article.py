@@ -18,7 +18,7 @@ def sig(x):
 
 V = {}
 Ls = A['L_single']; V['Ls'] = str(Ls); V['peakS'] = f(A['single_peak_nm'])
-V['sres'] = ('resonant at \\SI{1550}{nm}' if Ls == 318 else 'whose resonance lies near \\SI{1400}{nm}')
+V['sres'] = ('resonant at \\SI{1550}{nm}' if Ls == 318 else 'with its resonance near \\SI{1400}{nm}')
 for h in (4, 10, 20, 40):
     V[f'ts{h}'] = sig(s(h)['tau_ps']); V[f'Fs{h}'] = f(s(h)['Fp']); V[f'es{h}'] = f(100 * s(h)['eta'])
 V['ratio40'] = f(1500 / s(40)['tau_ps']); V['hG10'] = f(0.6582119569 / 1.5 * s(10)['Fp'])
@@ -36,6 +36,7 @@ if '10x' in an:
 for g in (10, 20, 40, 60, 80):
     V[f'td{g}'] = sig(d(g)['tau_ps']); V[f'Fd{g}'] = f(d(g)['Fp']); V[f'pk{g}'] = f(d(g)['peak']); V[f'Ld{g}'] = str(d(g)['L'])
     V[f'tz{g}'] = sig(d(g)['z']['tau_ps']); V[f'tz{g}ns'] = f(d(g)['z']['tau_ps'] / 1000, 1)
+    V[f'ed{g}'] = f(100 * d(g)['eta'])
 V['ed_min'] = f(100 * min(d(g)['eta'] for g in (10, 20, 30, 40, 60, 80))); V['ed_max'] = f(100 * max(d(g)['eta'] for g in (10, 20, 30, 40, 60, 80)))
 V['Rsc_d'] = f(max(d(g)['Rsc'] for g in (10, 20, 30, 40, 60, 80)), 2); V['Rsc_s'] = f(A['single_Rsc_max'], 3)
 V['kap_min'] = f(min(d(g)['kappa_meV'] for g in (10, 20, 30, 40, 60, 80))); V['kap_max'] = f(max(d(g)['kappa_meV'] for g in (10, 20, 30, 40, 60, 80)))
@@ -55,7 +56,7 @@ if 'o_band' in A:
     V['oband'] = (f"A rod of \\SI{{255}}{{nm}} places the resonance at \\SI{{{f(A['o_band_peak'])}}}{{nm}}, in the telecom O band. For an emitter at "
                   f"\\SI{{1320}}{{nm}} on its axis, $\\tab$ is \\SI{{{sig(o['40']['tau_ps'])}}}{{ps}} at $h=\\SI{{40}}{{nm}}$, \\SI{{{sig(o['10']['tau_ps'])}}}{{ps}} at "
                   f"\\SI{{10}}{{nm}} and \\SI{{{sig(o['4']['tau_ps'])}}}{{ps}} at \\SI{{4}}{{nm}}, with radiative efficiencies of {f(100 * o['10']['eta'])}\\% at "
-                  f"\\SI{{10}}{{nm}}, so that the same design works in both telecom windows.")
+                  f"\\SI{{10}}{{nm}}, so that the same antenna concept applies to both telecom windows.")
 else:
     V['oband'] = '\\TBD{O-band rod (L = 255 nm): results pending.}'
 # mesh table
@@ -66,8 +67,8 @@ if mesh:
         F = {float(k): v for k, v in r['F'].items()}
         cells = ' & '.join(f(F[h]) if h in F else '--' for h in (4.0, 3.0, 2.5))
         rows.append(f"{r['case']} & {r['pos']} & {r['lam']} & {cells} & {f(r['limit'])} & {f(r['err4'], 1)} \\\\")
-    V['meshtable'] = ('\\begin{table}[t]\\centering\\caption{Purcell factor versus boundary-element size near the tip, and the '
-                      'extrapolated value ($h^2\\to0$). The last column is the deviation of the \\SI{4}{nm} result used in the figures.}'
+    V['meshtable'] = ('\\begin{table}[t]\\centering\\caption{Convergence of the Purcell factor with the boundary-element size near the tip. '
+                      'The limit is a Richardson extrapolation in $h_{\\mathrm{el}}^2$; the last column gives the deviation of the \\SI{4}{nm} values used in the figures.}'
                       '\\label{tab:mesh}\\small\\begin{tabular}{lllrrrrr}\\toprule structure & position & $\\lambda$ (nm) & \\SI{4}{nm} & '
                       '\\SI{3}{nm} & \\SI{2.5}{nm} & limit & dev. (\\%) \\\\ \\midrule ' + ' '.join(rows) + ' \\bottomrule\\end{tabular}\\end{table}')
     res = [r for r in mesh if 'L=275' not in r['case']]
@@ -79,8 +80,8 @@ if mesh:
                      f"than {f(max(e6), 1)}\\% for $h\\ge\\SI{{6}}{{nm}}$ and by {f(min(e4))}--{f(max(e4))}\\% at $h=\\SI{{4}}{{nm}}$; for the dimers "
                      f"the deviation is {f(min(ed), 1)}--{f(max(ed), 1)}\\% (Table~\\ref{{tab:mesh}}). Off resonance the error is larger "
                      f"({f(min(e275))}--{f(max(e275))}\\% for the \\SI{{275}}{{nm}} rod at \\SI{{1550}}{{nm}}), because the emission wavelength then lies "
-                     f"on the steep flank of a resonance that shifts slightly with the mesh. The two machines used for the calculations, a cloud "
-                     f"server and a Windows workstation with a different MATLAB version, give identical Purcell factors for the same mesh.")
+                     f"on the steep flank of a resonance that shifts slightly with the mesh. Calculations repeated on two independent MATLAB "
+                     f"installations give identical Purcell factors for the same mesh.")
 else:
     V['meshtable'] = ''; V['meshtext'] = '\\TBD{single-rod and dimer mesh convergence near the tip (meshes 4, 3, 2.5 nm): supervisor\'s PC, in progress.}'
 pending = [k for k, v in A['source'].items() if 'fallback' in str(v)]

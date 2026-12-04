@@ -49,6 +49,7 @@ This file is the project's memory. It holds everything the users and the supervi
 - (2026-11-30) State Claude's role honestly: an Acknowledgements line (simulation/analysis code written by Claude, Anthropic, run and checked by the authors) plus a "Declaration of generative AI use" (code and help with drafting). AI is never listed as an author.
 
 - (2026-12-03) Target journal for the single rod + dimer article: **Plasmonics** (Springer, sn-jnl template), chosen with the supervisor; fallback Journal of Optics (IOP); PRA/Optics Express considered for the trimer article. Build: `python isi/analysis/article.py && python isi/paper3/make_article.py && python isi/paper3/plasmonics/make_plasmonics.py`.
+- (2026-12-04) Never add personal or institutional details the user did not give (street addresses, postcodes, extra affiliations, e-mails, phone numbers): affiliation is only "Department of Physics, Faculty of Science, University of Isfahan, Isfahan, Iran". Write manuscripts at top-journal level: formal, precise, human prose, literature context with verified references, a summary table, a limitations section; no casual phrasing; never overstate a number (check every claim in the abstract against the data).
 
 ## 4. Defense slides
 
@@ -120,3 +121,4 @@ This file is the project's memory. It holds everything the users and the supervi
 - 2026-11-22 Skill created from the full conversation history.
 - 2026-11-22 Supervisor's single rod / dimer / trimer distance study recorded (section 7).
 - 2026-11-22 Added section 6: the supervisor's way of thinking about modelling (from the chat of 2026-11-22); physics decisions moved to section 7.
+- 2026-12-04 Rule: no unrequested addresses/details; first-rate professional manuscript style.
