@@ -68,6 +68,7 @@ This file is the project's memory. It holds everything the users and the supervi
 - Git: work on the session's branch, no pull requests, commit footer as instructed, never put model identifiers in commits.
 
 - (2026-12-03) Lesson: parallel MATLAB workers on the supervisor's PC stalled for ~2 days (30 % CPU, no progress), most likely because several big BEM solves started at once and Windows swapped. Rule: never start a solve that does not fit in free RAM; big solves one at a time; show what each worker is doing and since when.
+- (2026-12-05) PC stall of late Nov: the supervisor's HDD showed no activity, so "swapping" was NOT the proven cause. The last unfinished job was L318 single, mesh 2.5 nm, lambda 1250 (13350 faces, ~30 GB, ~1 h per solve); it is not needed. Never state a cause of a failure without evidence from logs; say what is known and what is not. Paper-1 checks are done: on the PC use option 3 (trimer only), not option 1.
 
 ## 6. How to think about modelling (supervisor's approach, chat of 2026-11-22)
 
@@ -122,3 +123,4 @@ This file is the project's memory. It holds everything the users and the supervi
 - 2026-11-22 Supervisor's single rod / dimer / trimer distance study recorded (section 7).
 - 2026-11-22 Added section 6: the supervisor's way of thinking about modelling (from the chat of 2026-11-22); physics decisions moved to section 7.
 - 2026-12-04 Rule: no unrequested addresses/details; first-rate professional manuscript style.
+- 2026-12-05 PC stall cause unproven (no disk activity); use option 3 for the trimer.
