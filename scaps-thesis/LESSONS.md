@@ -36,3 +36,4 @@
 - [physics] Jminor_left column of the .iv file = electrons lost to the back metal; Cu2O alone ~4e-3 vs Cu2O/NiOx ~6e-8 mA/cm2 at MPP: direct evidence of the NiOx electron block.
 - [tooling] Previous SCAPS work (MAGeI3, FA feasibility test with real outputs) lives on branch claude/gifted-goodall-abcy6l, incl. .claude/skills/scaps-thesis/references.
 - [tooling] INSTALL bat copying into C:\Program Files (x86)\Scaps3306 fails with "Access denied" unless elevated: bat must self-elevate (net session check + Start-Process -Verb RunAs) and exit with an error when the copied-file count is short (2026-12-06, 0 of 412 copied).
+- [tooling] Stopping a SCAPS script and re-executing it starts from run 1. 4_RESUME.bat (resume.ps1) rebuilds CN_resume.script with only runs whose output file is missing; keep it in every package. Amin's PC: ~8.5 s per run.

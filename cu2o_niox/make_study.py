@@ -586,6 +586,12 @@ cd /d "%~dp0"
 powershell -NoProfile -Command "$d = 'C:\Program Files (x86)\Scaps3306'; if (Test-Path scaps_path.txt) { $d = Get-Content scaps_path.txt }; $f = @(Get-ChildItem -Path $d, (Join-Path $env:LOCALAPPDATA 'VirtualStore') -Recurse -Force -Include 'CN_*.iv','CN_*.qe','CN_*.cv','CN_*.eb' -ErrorAction SilentlyContinue | Group-Object Name | ForEach-Object { $_.Group[0] } | Sort-Object LastWriteTime); $n = $f.Count; $t = %NRUN%; Write-Host ('done: ' + $n + ' of ' + $t + '   left: ' + ($t - $n) + '   (' + [math]::Round(100*$n/$t,1) + ' %%)'); if ($n -gt 1) { $s = ($f[-1].LastWriteTime - $f[0].LastWriteTime).TotalSeconds / ($n - 1); $m = [math]::Round($s*($t-$n)/60); Write-Host ('last file: ' + $f[-1].Name + '  at ' + $f[-1].LastWriteTime.ToString('HH:mm')); Write-Host ('average ' + [math]::Round($s,1) + ' s per run  ->  about ' + [math]::Floor($m/60) + ' h ' + ($m %% 60) + ' min left') }"
 pause
 """.replace("%NRUN%", str(len(B.runs)))
+    for name in ("resume.ps1", "4_RESUME.bat"):
+        src = os.path.join(HERE, "resume_tools", name)
+        with open(src, encoding="ascii") as fh:
+            txt = fh.read()
+        with open(os.path.join(PKG, name), "w", newline="", encoding="ascii") as fh:
+            fh.write(txt.replace("\r\n", "\n").replace("\n", "\r\n"))
     for name, txt in (("1_INSTALL.bat", install), ("2_COLLECT.bat", collect), ("3_PROGRESS.bat", progress)):
         with open(os.path.join(PKG, name), "w", newline="", encoding="ascii") as fh:
             fh.write(txt.replace("\n", "\r\n"))
