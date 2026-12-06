@@ -556,10 +556,17 @@ def write(B):
     n_main = sum(r["kind"] != "eb" for r in B.runs)
     install = r"""@echo off
 REM 1) Finds SCAPS, 2) copies the .def files and CN_study.script into the SCAPS folders
+REM Program Files needs admin rights: the bat restarts itself as administrator
+net session >nul 2>&1
+if errorlevel 1 (
+  echo Asking for administrator rights ... click Yes
+  powershell -NoProfile -Command "Start-Process -FilePath '%~f0' -Verb RunAs"
+  exit /b
+)
 cd /d "%~dp0"
 echo Searching for SCAPS (1-3 minutes) ...
-powershell -NoProfile -Command "$p='C:\Program Files (x86)\Scaps3306'; if(Test-Path (Join-Path $p 'scaps3306.exe')){$d=$p}else{$s=Get-ChildItem -Path C:\,D:\ -Filter 'scaps*.exe' -Recurse -ErrorAction SilentlyContinue | Select-Object -First 1; if(-not $s){Write-Host 'SCAPS NOT FOUND'; exit 1}; $d=$s.DirectoryName}; Set-Content -Path scaps_path.txt -Value $d; New-Item -ItemType Directory -Force -Path (Join-Path $d 'script') | Out-Null; New-Item -ItemType Directory -Force -Path (Join-Path $d 'def') | Out-Null; Copy-Item def\CNd_*.def (Join-Path $d 'def') -Force; Copy-Item def\CN_study.script (Join-Path $d 'script') -Force; Copy-Item def\backup\CN_part*.script (Join-Path $d 'script') -Force; $n=(Get-ChildItem (Join-Path $d 'def') -Filter 'CNd_*.def').Count; Write-Host ('Installed into: ' + $d + '   def files: ' + $n + ' (expected %NDEF%)')"
-if errorlevel 1 ( echo [ERROR] & pause & exit /b 1 )
+powershell -NoProfile -Command "$p='C:\Program Files (x86)\Scaps3306'; if(Test-Path (Join-Path $p 'scaps3306.exe')){$d=$p}else{$s=Get-ChildItem -Path C:\,D:\ -Filter 'scaps*.exe' -Recurse -ErrorAction SilentlyContinue | Select-Object -First 1; if(-not $s){Write-Host 'SCAPS NOT FOUND'; exit 1}; $d=$s.DirectoryName}; Set-Content -Path scaps_path.txt -Value $d; New-Item -ItemType Directory -Force -Path (Join-Path $d 'script') | Out-Null; New-Item -ItemType Directory -Force -Path (Join-Path $d 'def') | Out-Null; Copy-Item def\CNd_*.def (Join-Path $d 'def') -Force; Copy-Item def\CN_study.script (Join-Path $d 'script') -Force; Copy-Item def\backup\CN_part*.script (Join-Path $d 'script') -Force; $n=(Get-ChildItem (Join-Path $d 'def') -Filter 'CNd_*.def').Count; Write-Host ('Installed into: ' + $d + '   def files: ' + $n + ' (expected %NDEF%)'); if($n -lt %NDEF%){Write-Host 'NOT ALL FILES COPIED'; exit 1}"
+if errorlevel 1 ( echo [ERROR] install failed - send this window to Claude & pause & exit /b 1 )
 echo.
 echo DONE. Open SCAPS with "Run as administrator" -^> Script set-up -^> CN_study.script -^> Execute script
 echo Set Windows to never sleep before starting (about %HOURS% hours).
