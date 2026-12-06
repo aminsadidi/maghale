@@ -28,3 +28,10 @@
 - [params] Interface densities printed in "cm-3" (Elsayed Sci Rep 2023 T4, Noman RSC Adv 2023 p.1902) are areal: cm-2.
 - [params] NiOx chi 1.46 + Eg 3.8 gives VBM 5.26 eV, matching UPS VB -5.20 to -5.31 eV (Wu Nanomaterials 2024); Cu2O chi 3.2 + Eg 2.17 gives 5.37 eV (Lin Materials 2022 text).
 - [tooling] MDPI table images and PMC reference lists are often unreadable through web fetch; RSC "articlepdf" PDFs and the irb.hr repository PDF of Stanic 2022 were readable with page numbers. Direct curl to publishers is blocked by the proxy.
+
+## 2026-12-06 (Cu2O/NiOx study package)
+- [scaps] SCAPS appends every earlier single-shot block to each saved file (file k holds k blocks): for big scripts put "clear all" + "set errorhandling.overwritefile" before every run, and detect failures by def-name mismatch or a block identical to the previous run (parse_results.py).
+- [scaps] NiOx (chi 1.46, Eg 3.8) touching FAPbI3 (chi 4.0) stops the J-V at 0.76 V at every WF (13-11-2026 test): 2.54 eV CB spike. Keep a VBM-preserving fallback set (Eg 3.49, chi 1.77) and a chi sweep.
+- [scaps] Script commands proven on Amin's SCAPS 3.3.06: set layerN.thickness (um) / .na / .nd / .chi / .epsilon / .defect1.ntotal, action light/dark, iv.*, qe.*, cv.*, workingpoint.temperature/frequency. Contact WF, interface Nit, contact Sn and light intensity are changed through separate .def files (front-contact transmission filter = light intensity).
+- [physics] Jminor_left column of the .iv file = electrons lost to the back metal; Cu2O alone ~4e-3 vs Cu2O/NiOx ~6e-8 mA/cm2 at MPP: direct evidence of the NiOx electron block.
+- [tooling] Previous SCAPS work (MAGeI3, FA feasibility test with real outputs) lives on branch claude/gifted-goodall-abcy6l, incl. .claude/skills/scaps-thesis/references.
