@@ -16,7 +16,7 @@ lk = @(l) fullfile(odir, sprintf('lam_%g.lock', l));
 todo = todo(arrayfun(@(l) ~tr_lock('busy', lk(l)), todo));          % wavelengths another worker is solving right now
 if isempty(todo), return; end
 W = tr_worker();
-nf = tr_faces(G, h);  need = 1.7e-7 * nf ^ 2;                          % GB for the retarded BEM matrices (measured order)
+nf = tr_faces(G, h);  need = 1.7e-7 * (1.25 * nf) ^ 2;   % tr_faces is ~20 % below the real mesh                          % GB for the retarded BEM matrices (measured order)
 if W.n > 1
     % Never start a solve that does not fit in free memory: several big solves at once make Windows swap to disk and
     % the run crawls for days. Big problems (> 25 % of the RAM) also run one at a time (heavy.lock); a worker that

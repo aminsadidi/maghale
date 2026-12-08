@@ -69,6 +69,7 @@ This file is the project's memory. It holds everything the users and the supervi
 
 - (2026-12-03) Lesson: parallel MATLAB workers on the supervisor's PC stalled for ~2 days (30 % CPU, no progress), most likely because several big BEM solves started at once and Windows swapped. Rule: never start a solve that does not fit in free RAM; big solves one at a time; show what each worker is doing and since when.
 - (2026-12-05) PC stall of late Nov: the supervisor's HDD showed no activity, so "swapping" was NOT the proven cause. The last unfinished job was L318 single, mesh 2.5 nm, lambda 1250 (13350 faces, ~30 GB, ~1 h per solve); it is not needed. Never state a cause of a failure without evidence from logs; say what is known and what is not. Paper-1 checks are done: on the PC use option 3 (trimer only), not option 1.
+- (2026-12-08) PC trimer run (option 3, started 12-05) deadlocked on 12-06 03:59: all 4 workers 'waiting for another worker' on L288_R25_c0_179_a90_L3_288 h=5 lambda 1550 whose lock was held by a live MATLAB that was not solving it (8 MATLAB processes running; probably a leftover/hung process). Fixes: locks older than 12 h are stale and their owner is killed; tr_wait logs the lock owner every 30 min; jobs that cannot fit in RAM are skipped (h=3 trimer mesh check needs >100 GB); memory estimate x1.25 (tr_faces is ~20% low). Before restarting a run, always end all MATLAB processes in Task Manager.
 
 ## 6. How to think about modelling (supervisor's approach, chat of 2026-11-22)
 
@@ -124,3 +125,4 @@ This file is the project's memory. It holds everything the users and the supervi
 - 2026-11-22 Added section 6: the supervisor's way of thinking about modelling (from the chat of 2026-11-22); physics decisions moved to section 7.
 - 2026-12-04 Rule: no unrequested addresses/details; first-rate professional manuscript style.
 - 2026-12-05 PC stall cause unproven (no disk activity); use option 3 for the trimer.
+- 2026-12-08 Trimer deadlock on the PC diagnosed and fixed (lock timeout, skip too-big jobs).

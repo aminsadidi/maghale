@@ -33,6 +33,13 @@ end
 fid = fopen(f, 'r');  pid = fscanf(fid, '%d', 1);  fclose(fid);
 if isempty(pid), s = true; return; end
 if pid == feature('getpid'), s = true; return; end                            % our own leftover from an earlier error
+d = dir(f);
+if ~isempty(d) && (now - d(1).datenum) * 24 > 12
+    % No single solve of this campaign takes 12 h: the owner is hung (or an old process from an earlier run).
+    % End it so it frees its memory, and take the job over.
+    if ispc, system(sprintf('taskkill /F /PID %d >nul 2>&1', pid)); else, system(sprintf('kill -9 %d', pid)); end
+    s = true;  return
+end
 if ispc
     [~, out] = system(sprintf('tasklist /FI "PID eq %d" /NH', pid));  s = isempty(strfind(lower(out), 'matlab')); %#ok<STREMP>
 else
