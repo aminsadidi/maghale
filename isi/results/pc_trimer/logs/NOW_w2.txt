@@ -1,0 +1,1 @@
+worker 2: solving L236_R30_c7p5_168_a90_L3_236, mesh 5 nm, lambda 1320 nm, 6498 elements (~11 GB) since 2026-12-08 11:58, expected ~19 min

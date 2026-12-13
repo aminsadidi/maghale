@@ -1,0 +1,1 @@
+worker 1: solving L294_R20_c0_207_a90_L3_294, mesh 4 nm, lambda 1375 nm, 12096 elements (~39 GB) since 2026-12-10 10:35, expected ~101 min

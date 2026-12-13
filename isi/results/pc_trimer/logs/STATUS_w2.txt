@@ -1,0 +1,1 @@
+B 8/24 | elapsed 0.7 h | this stage still about 7.6 h (estimate from the measured speed of this PC)

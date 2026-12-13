@@ -1,0 +1,13 @@
+label: shift R=20 xoff=30 sgap=20 L=284 L3=284
+family: shift
+R: 20
+L: 284
+L3: 284
+a: 30
+b: 20
+mirrored: 0
+h: 5
+min_rod_gap_nm: 22.46
+rod1: centre -162.000 0.000 0.000  axis 1.00000 0.00000 0.00000  L 284.00  D 60.00
+rod2: centre 162.000 0.000 0.000  axis 1.00000 0.00000 0.00000  L 284.00  D 60.00
+rod3: centre 30.000 192.000 0.000  axis 0.00000 1.00000 0.00000  L 284.00  D 60.00

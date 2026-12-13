@@ -1,0 +1,1 @@
+worker 4: solving L229_R20_c0_174p5_a90_L3_229, mesh 4 nm, lambda 1525 nm, 9792 elements (~25 GB) since 2026-12-09 14:42, expected ~58 min

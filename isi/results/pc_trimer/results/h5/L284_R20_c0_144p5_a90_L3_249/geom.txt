@@ -1,0 +1,13 @@
+label: ring R=20 phi=90 rtip=0 L=284 L3=249
+family: ring
+R: 20
+L: 284
+L3: 249
+a: 90
+b: 0
+mirrored: 0
+h: 5
+min_rod_gap_nm: 10.71
+rod1: centre -162.000 0.000 0.000  axis 1.00000 0.00000 0.00000  L 284.00  D 60.00
+rod2: centre 162.000 0.000 0.000  axis 1.00000 0.00000 0.00000  L 284.00  D 60.00
+rod3: centre 0.000 144.500 0.000  axis 0.00000 1.00000 0.00000  L 249.00  D 60.00
