@@ -49,3 +49,13 @@
 - C-V at low WF: reverse-bias branch fails (file starts at +0.05 V). Fully depleted absorber -> flat 1/C^2, no reliable Vbi.
 - 2026-12-13: QE also failed at WF 5.1 for CN defs (empty table, then SCAPS hung) - 3rd time. QE works only with the validation def (no interface-defect blocks). Do not put QE in a long script with these defs.
 - 2026-12-13 final pass: adaptive mesh ('recalculate mesh : 1' in the .def) recovered 41 of 172 points; downward sweep (startv 1.4, stopv 0) works and gives the same PCE (cross-check), Voc can differ on S-shaped curves -> prefer the upward sweep. 'save results.eb' WORKS (dark 0 V, Ev/Ec vs EF). For barrier-limited cells, try adaptive mesh first.
+
+## 2026-12-13 (Cu2O/NiOx chapter 4)
+- [physics] Back-contact FF threshold follows thermionic-emission-diffusion (Crowell-Sze): phi_b,c ~ kT ln(q Nv v_eff / J_mpp), v_eff = vR vD/(vR+vD), vD = mu_p E_m. NiOx (mu 2.8) 0.47 eV, Cu2O (mu 80) 0.52 eV; SCAPS onset 0.45-0.5 eV. Also explains why NA helps a low-mobility contact layer more (tunnelling was off).
+- [physics] Metal-side HTL has two independent roles: hole barrier (VBM - WF) sets FF; its conduction band (electron block) keeps Voc. Contact-limited Voc shows Voc slope ~1 V/eV vs WF and Ea << Eg (Ea ~ phi_b).
+- [physics] A chi sweep with fixed Eg also moves the VBM; explain FF loss by the hole barrier, not by a vanished electron spike (README_results_fa claim for chi 2.1 was wrong).
+- [physics] SCAPS barrier width/field at contact matches w = sqrt(2 eps V_b/(q NA)) within ~10 %: good analytic check for the text.
+- [scaps] The CN scripts never set Rs/Rsh (clear all): do not write "Rs 1 ohm cm2" from the parameter table; state Rs/Rsh not applied.
+- [writing] Persian panel labels: Pillow has raqm here; draw raw text with direction='rtl' and FreeSerif. Pre-reshaping with arabic_reshaper+bidi double-shapes and breaks "الف".
+- [writing] Chapter of ~8500 words + 14 figures + 14 tables = ~32 pages incl. title and refs (user target 30 +-5).
+- [tooling] api.crossref.org blocked from shell and WebFetch; PMC and RSC article HTML via WebFetch work for checking references.
