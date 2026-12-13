@@ -1,0 +1,2845 @@
+// CN rerun: non-converged J-V runs retried with 0.02 V step + missing QE / C-V / bands
+set errorhandling.overwritefile
+// ===== J-V retry: 172 runs
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF400.def
+calculate singleshot
+save results.iv CN_R_WF_C_WF400.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF410.def
+calculate singleshot
+save results.iv CN_R_WF_C_WF410.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF430.def
+calculate singleshot
+save results.iv CN_R_WF_C_WF430.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF400.def
+calculate singleshot
+save results.iv CN_R_WF_NB_WF400.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF410.def
+calculate singleshot
+save results.iv CN_R_WF_NB_WF410.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF420.def
+calculate singleshot
+save results.iv CN_R_WF_NB_WF420.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF430.def
+calculate singleshot
+save results.iv CN_R_WF_NB_WF430.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF400.def
+calculate singleshot
+save results.iv CN_R_WF_CNA_WF400.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF410.def
+calculate singleshot
+save results.iv CN_R_WF_CNA_WF410.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF420.def
+calculate singleshot
+save results.iv CN_R_WF_CNA_WF420.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF440.def
+calculate singleshot
+save results.iv CN_R_WF_CNA_WF440.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF400.def
+calculate singleshot
+save results.iv CN_R_WF_CNB_WF400.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF410.def
+calculate singleshot
+save results.iv CN_R_WF_CNB_WF410.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF420.def
+calculate singleshot
+save results.iv CN_R_WF_CNB_WF420.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF430.def
+calculate singleshot
+save results.iv CN_R_WF_CNB_WF430.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF400.def
+calculate singleshot
+save results.iv CN_R_WF_NCB_WF400.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF410.def
+calculate singleshot
+save results.iv CN_R_WF_NCB_WF410.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF420.def
+calculate singleshot
+save results.iv CN_R_WF_NCB_WF420.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF430.def
+calculate singleshot
+save results.iv CN_R_WF_NCB_WF430.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF420.def
+set layer2.thickness 0.01
+set layer1.thickness 0.09
+calculate singleshot
+save results.iv CN_R_TR_CNA_WF420_C010.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF420.def
+set layer2.thickness 0.025
+set layer1.thickness 0.075
+calculate singleshot
+save results.iv CN_R_TR_CNA_WF420_C025.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF420.def
+set layer2.thickness 0.05
+set layer1.thickness 0.05
+calculate singleshot
+save results.iv CN_R_TR_CNA_WF420_C050.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF420.def
+set layer2.thickness 0.075
+set layer1.thickness 0.025
+calculate singleshot
+save results.iv CN_R_TR_CNA_WF420_C075.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF420.def
+set layer2.thickness 0.09
+set layer1.thickness 0.01
+calculate singleshot
+save results.iv CN_R_TR_CNA_WF420_C090.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF440.def
+set layer2.thickness 0.01
+set layer1.thickness 0.09
+calculate singleshot
+save results.iv CN_R_TR_CNA_WF440_C010.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF440.def
+set layer2.thickness 0.025
+set layer1.thickness 0.075
+calculate singleshot
+save results.iv CN_R_TR_CNA_WF440_C025.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF440.def
+set layer2.thickness 0.05
+set layer1.thickness 0.05
+calculate singleshot
+save results.iv CN_R_TR_CNA_WF440_C050.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF440.def
+set layer2.thickness 0.075
+set layer1.thickness 0.025
+calculate singleshot
+save results.iv CN_R_TR_CNA_WF440_C075.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF440.def
+set layer2.thickness 0.09
+set layer1.thickness 0.01
+calculate singleshot
+save results.iv CN_R_TR_CNA_WF440_C090.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF420.def
+set layer1.thickness 0.01
+set layer2.thickness 0.09
+calculate singleshot
+save results.iv CN_R_TR_NCB_WF420_C010.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF420.def
+set layer1.thickness 0.025
+set layer2.thickness 0.075
+calculate singleshot
+save results.iv CN_R_TR_NCB_WF420_C025.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF420.def
+set layer1.thickness 0.05
+set layer2.thickness 0.05
+calculate singleshot
+save results.iv CN_R_TR_NCB_WF420_C050.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF420.def
+set layer1.thickness 0.075
+set layer2.thickness 0.025
+calculate singleshot
+save results.iv CN_R_TR_NCB_WF420_C075.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF420.def
+set layer1.thickness 0.09
+set layer2.thickness 0.01
+calculate singleshot
+save results.iv CN_R_TR_NCB_WF420_C090.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF440.def
+set layer1.thickness 0.05
+set layer2.thickness 0.05
+calculate singleshot
+save results.iv CN_R_TR_NCB_WF440_C050.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF440.def
+set layer1.thickness 0.075
+set layer2.thickness 0.025
+calculate singleshot
+save results.iv CN_R_TR_NCB_WF440_C075.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF450.def
+set layer1.thickness 0.1
+calculate singleshot
+save results.iv CN_R_TS_C_WF450_d100.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF450.def
+set layer2.na 1E+19
+set layer1.na 1E+15
+calculate singleshot
+save results.iv CN_R_NA_CNA_WF450_C19_N15.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF450.def
+set layer2.na 1E+19
+set layer1.na 1E+18
+calculate singleshot
+save results.iv CN_R_NA_CNA_WF450_C19_N18.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF450.def
+set layer2.na 1E+20
+set layer1.na 1E+15
+calculate singleshot
+save results.iv CN_R_NA_CNA_WF450_C20_N15.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF450.def
+set layer2.na 1E+20
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NA_CNA_WF450_C20_N17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF450.def
+set layer2.na 1E+20
+set layer1.na 1E+18
+calculate singleshot
+save results.iv CN_R_NA_CNA_WF450_C20_N18.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF450.def
+set layer2.na 1E+20
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NA_CNA_WF450_C20_N19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+15
+set layer2.na 1E+20
+calculate singleshot
+save results.iv CN_R_NA_NCB_WF450_C15_N20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+16
+set layer2.na 1E+20
+calculate singleshot
+save results.iv CN_R_NA_NCB_WF450_C16_N20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+17
+set layer2.na 1E+20
+calculate singleshot
+save results.iv CN_R_NA_NCB_WF450_C17_N20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+19
+set layer2.na 1E+16
+calculate singleshot
+save results.iv CN_R_NA_NCB_WF450_C19_N16.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+19
+set layer2.na 1E+20
+calculate singleshot
+save results.iv CN_R_NA_NCB_WF450_C19_N20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+20
+set layer2.na 1E+14
+calculate singleshot
+save results.iv CN_R_NA_NCB_WF450_C20_N14.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+20
+set layer2.na 1E+15
+calculate singleshot
+save results.iv CN_R_NA_NCB_WF450_C20_N15.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+20
+set layer2.na 1E+16
+calculate singleshot
+save results.iv CN_R_NA_NCB_WF450_C20_N16.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+20
+set layer2.na 1E+17
+calculate singleshot
+save results.iv CN_R_NA_NCB_WF450_C20_N17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+20
+set layer2.na 1E+18
+calculate singleshot
+save results.iv CN_R_NA_NCB_WF450_C20_N18.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+20
+set layer2.na 1E+19
+calculate singleshot
+save results.iv CN_R_NA_NCB_WF450_C20_N19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+20
+set layer2.na 1E+20
+calculate singleshot
+save results.iv CN_R_NA_NCB_WF450_C20_N20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF400.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_C_WF400_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF400.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_C_WF400_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF400.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_C_WF400_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF410.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_C_WF410_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF410.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_C_WF410_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF410.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_C_WF410_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF420.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_C_WF420_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF420.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_C_WF420_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF420.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_C_WF420_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF430.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_C_WF430_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF430.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_C_WF430_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF430.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_C_WF430_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF440.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_C_WF440_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF440.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_C_WF440_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF440.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_C_WF440_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF450.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_C_WF450_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF450.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_C_WF450_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF460.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_C_WF460_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF400.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_NB_WF400_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF400.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_NB_WF400_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF410.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_NB_WF410_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF410.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_NB_WF410_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF420.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_NB_WF420_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF420.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_NB_WF420_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF420.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_NB_WF420_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF430.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_NB_WF430_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF430.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_NB_WF430_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF440.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_NB_WF440_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF400.def
+set layer1.na 1E+16
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF400_NA16.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF400.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF400_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF400.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF400_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF400.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF400_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF410.def
+set layer1.na 1E+16
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF410_NA16.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF410.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF410_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF410.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF410_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF410.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF410_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF420.def
+set layer1.na 1E+16
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF420_NA16.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF420.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF420_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF420.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF420_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF420.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF420_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF430.def
+set layer1.na 1E+16
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF430_NA16.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF430.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF430_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF430.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_CNA_WF430_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF400.def
+set layer1.na 1E+16
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF400_NA16.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF400.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF400_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF400.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF400_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF400.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF400_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF410.def
+set layer1.na 1E+16
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF410_NA16.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF410.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF410_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF410.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF410_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF410.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF410_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF420.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF420_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF420.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF420_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF420.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF420_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF430.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF430_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF430.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF430_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF430.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF430_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF440.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF440_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNB_WF440.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_CNB_WF440_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF400.def
+set layer1.na 1E+16
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF400_NA16.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF400.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF400_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF400.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF400_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF400.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF400_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF410.def
+set layer1.na 1E+16
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF410_NA16.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF410.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF410_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF410.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF410_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF410.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF410_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF420.def
+set layer1.na 1E+16
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF420_NA16.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF420.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF420_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF420.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF420_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF420.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF420_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF430.def
+set layer1.na 1E+17
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF430_NA17.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF430.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF430_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF430.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF430_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF440.def
+set layer1.na 1E+19
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF440_NA19.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF440.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF440_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF450_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF460.def
+set layer1.na 1E+20
+calculate singleshot
+save results.iv CN_R_NW_NCB_WF460_NA20.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF450_Sn1.def
+calculate singleshot
+save results.iv CN_R_IF_C_WF450_Snback_1.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF400_abs_htl12.def
+calculate singleshot
+save results.iv CN_R_IFW_CNA_WF400_abs_htl_12.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF410_abs_htl12.def
+calculate singleshot
+save results.iv CN_R_IFW_CNA_WF410_abs_htl_12.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF420_abs_htl12.def
+calculate singleshot
+save results.iv CN_R_IFW_CNA_WF420_abs_htl_12.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF440_abs_htl12.def
+calculate singleshot
+save results.iv CN_R_IFW_CNA_WF440_abs_htl_12.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF400_abs_htl14.def
+calculate singleshot
+save results.iv CN_R_IFW_CNA_WF400_abs_htl_14.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF410_abs_htl14.def
+calculate singleshot
+save results.iv CN_R_IFW_CNA_WF410_abs_htl_14.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF420_abs_htl14.def
+calculate singleshot
+save results.iv CN_R_IFW_CNA_WF420_abs_htl_14.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF430_abs_htl14.def
+calculate singleshot
+save results.iv CN_R_IFW_CNA_WF430_abs_htl_14.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF450_L050.def
+calculate singleshot
+save results.iv CN_R_LI_C_WF450_L050.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_0_WF450.def
+calculate singleshot
+save results.iv CN_R_TT_0_WF450_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_0_WF510.def
+calculate singleshot
+save results.iv CN_R_TT_0_WF510_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF450.def
+calculate singleshot
+save results.iv CN_R_TT_C_WF450_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF510.def
+calculate singleshot
+save results.iv CN_R_TT_C_WF510_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NA_WF450.def
+calculate singleshot
+save results.iv CN_R_TT_NA_WF450_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NA_WF450.def
+calculate singleshot
+save results.iv CN_R_TT_NA_WF450_T300.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NA_WF510.def
+calculate singleshot
+save results.iv CN_R_TT_NA_WF510_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NA_WF510.def
+calculate singleshot
+save results.iv CN_R_TT_NA_WF510_T300.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF450.def
+calculate singleshot
+save results.iv CN_R_TT_NB_WF450_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NB_WF510.def
+calculate singleshot
+save results.iv CN_R_TT_NB_WF510_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF450.def
+calculate singleshot
+save results.iv CN_R_TT_CNA_WF450_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF510.def
+calculate singleshot
+save results.iv CN_R_TT_CNA_WF510_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCA_WF450.def
+calculate singleshot
+save results.iv CN_R_TT_NCA_WF450_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCA_WF450.def
+calculate singleshot
+save results.iv CN_R_TT_NCA_WF450_T300.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCA_WF510.def
+calculate singleshot
+save results.iv CN_R_TT_NCA_WF510_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCA_WF510.def
+calculate singleshot
+save results.iv CN_R_TT_NCA_WF510_T300.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF450.def
+calculate singleshot
+save results.iv CN_R_TT_NCB_WF450_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 280
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCB_WF510.def
+calculate singleshot
+save results.iv CN_R_TT_NCB_WF510_T280.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_C_WF450.def
+set layer2.defect1.ntotal 1E16
+calculate singleshot
+save results.iv CN_R_NT_C_WF450_Nt16.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NA_WF450.def
+set layer1.chi 1.46
+calculate singleshot
+save results.iv CN_R_CHI_NA_WF450_chi146.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NA_WF450.def
+set layer1.chi 1.77
+calculate singleshot
+save results.iv CN_R_CHI_NA_WF450_chi177.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NA_WF450.def
+set layer1.chi 1.9
+calculate singleshot
+save results.iv CN_R_CHI_NA_WF450_chi190.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NA_WF450.def
+set layer1.chi 2.1
+calculate singleshot
+save results.iv CN_R_CHI_NA_WF450_chi210.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NA_WF510.def
+set layer1.chi 1.46
+calculate singleshot
+save results.iv CN_R_CHI_NA_WF510_chi146.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCA_WF450.def
+set layer2.chi 1.46
+calculate singleshot
+save results.iv CN_R_CHI_NCA_WF450_chi146.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCA_WF450.def
+set layer2.chi 1.77
+calculate singleshot
+save results.iv CN_R_CHI_NCA_WF450_chi177.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCA_WF450.def
+set layer2.chi 2.1
+calculate singleshot
+save results.iv CN_R_CHI_NCA_WF450_chi210.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_NCA_WF510.def
+set layer2.chi 1.46
+calculate singleshot
+save results.iv CN_R_CHI_NCA_WF510_chi146.iv
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.4
+action iv.increment 0.02
+action iv.stopaftervoc 1
+load definitionfile CNd_CNA_WF450_NimuP1e-2.def
+calculate singleshot
+save results.iv CN_R_SEN_CNA_WF450_NimuP.iv
+// ===== C-V: 14 runs
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_0_WF450.def
+calculate singleshot
+save results.cv CN_R_CV_0_WF450.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_0_WF510.def
+calculate singleshot
+save results.cv CN_R_CV_0_WF510.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_C_WF450.def
+calculate singleshot
+save results.cv CN_R_CV_C_WF450.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_C_WF510.def
+calculate singleshot
+save results.cv CN_R_CV_C_WF510.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_NA_WF450.def
+calculate singleshot
+save results.cv CN_R_CV_NA_WF450.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_NA_WF510.def
+calculate singleshot
+save results.cv CN_R_CV_NA_WF510.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_NB_WF450.def
+calculate singleshot
+save results.cv CN_R_CV_NB_WF450.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_NB_WF510.def
+calculate singleshot
+save results.cv CN_R_CV_NB_WF510.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_CNA_WF450.def
+calculate singleshot
+save results.cv CN_R_CV_CNA_WF450.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_CNA_WF510.def
+calculate singleshot
+save results.cv CN_R_CV_CNA_WF510.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_NCA_WF450.def
+calculate singleshot
+save results.cv CN_R_CV_NCA_WF450.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_NCA_WF510.def
+calculate singleshot
+save results.cv CN_R_CV_NCA_WF510.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_NCB_WF450.def
+calculate singleshot
+save results.cv CN_R_CV_NCB_WF450.cv
+action workingpoint.frequency 1000000
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+action workingpoint.frequency 1000
+action cv.docv
+action cv.startv -0.5
+action cv.stopv 0.9
+action cv.increment 0.05
+load definitionfile CNd_NCB_WF510.def
+calculate singleshot
+save results.cv CN_R_CV_NCB_WF510.cv
+action workingpoint.frequency 1000000
+// ===== QE: 14 runs
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_C_WF450.def
+calculate singleshot
+save results.qe CN_R_QE_C_WF450.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_C_WF510.def
+calculate singleshot
+save results.qe CN_R_QE_C_WF510.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_NA_WF450.def
+calculate singleshot
+save results.qe CN_R_QE_NA_WF450.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_NA_WF510.def
+calculate singleshot
+save results.qe CN_R_QE_NA_WF510.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_NB_WF450.def
+calculate singleshot
+save results.qe CN_R_QE_NB_WF450.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_NB_WF510.def
+calculate singleshot
+save results.qe CN_R_QE_NB_WF510.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_CNA_WF450.def
+calculate singleshot
+save results.qe CN_R_QE_CNA_WF450.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_CNA_WF510.def
+calculate singleshot
+save results.qe CN_R_QE_CNA_WF510.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_NCA_WF450.def
+calculate singleshot
+save results.qe CN_R_QE_NCA_WF450.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_NCA_WF510.def
+calculate singleshot
+save results.qe CN_R_QE_NCA_WF510.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_NCB_WF450.def
+calculate singleshot
+save results.qe CN_R_QE_NCB_WF450.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_NCB_WF510.def
+calculate singleshot
+save results.qe CN_R_QE_NCB_WF510.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_0_WF450.def
+calculate singleshot
+save results.qe CN_R_QE_0_WF450.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_0_WF510.def
+calculate singleshot
+save results.qe CN_R_QE_0_WF510.qe
+// ===== bands (optional): 10 runs
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+load definitionfile CNd_C_WF450.def
+calculate singleshot
+save results.eb CN_R_EB_C_WF450.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+load definitionfile CNd_C_WF510.def
+calculate singleshot
+save results.eb CN_R_EB_C_WF510.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+load definitionfile CNd_NA_WF450.def
+calculate singleshot
+save results.eb CN_R_EB_NA_WF450.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+load definitionfile CNd_NA_WF510.def
+calculate singleshot
+save results.eb CN_R_EB_NA_WF510.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+load definitionfile CNd_CNA_WF450.def
+calculate singleshot
+save results.eb CN_R_EB_CNA_WF450.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+load definitionfile CNd_CNA_WF510.def
+calculate singleshot
+save results.eb CN_R_EB_CNA_WF510.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+load definitionfile CNd_NCA_WF450.def
+calculate singleshot
+save results.eb CN_R_EB_NCA_WF450.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+load definitionfile CNd_NCA_WF510.def
+calculate singleshot
+save results.eb CN_R_EB_NCA_WF510.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+load definitionfile CNd_NCB_WF450.def
+calculate singleshot
+save results.eb CN_R_EB_NCB_WF450.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+load definitionfile CNd_NCB_WF510.def
+calculate singleshot
+save results.eb CN_R_EB_NCB_WF510.eb
