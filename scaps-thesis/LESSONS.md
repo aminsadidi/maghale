@@ -37,3 +37,10 @@
 - [tooling] Previous SCAPS work (MAGeI3, FA feasibility test with real outputs) lives on branch claude/gifted-goodall-abcy6l, incl. .claude/skills/scaps-thesis/references.
 - [tooling] INSTALL bat copying into C:\Program Files (x86)\Scaps3306 fails with "Access denied" unless elevated: bat must self-elevate (net session check + Start-Process -Verb RunAs) and exit with an error when the copied-file count is short (2026-12-06, 0 of 412 copied).
 - [tooling] Stopping a SCAPS script and re-executing it starts from run 1. 4_RESUME.bat (resume.ps1) rebuilds CN_resume.script with only runs whose output file is missing; keep it in every package. Amin's PC: ~8.5 s per run.
+
+## 2026-12-13 (Cu2O/NiOx results)
+- QE run of the HTL-free structure at low WF hung SCAPS and blocked every later QE/CV/EB run: put QE/CV/EB last in a script, and risky QE last of all.
+- All 280 K runs failed to converge; keep T >= 300 K unless needed.
+- The same .def can fail once and pass once: convergence is fragile; retry failures with iv.increment 0.02 in a separate rerun script.
+- Voc–ln(I) slope below 1 kT/q in barrier-limited (low-WF) cases is not an ideality factor: do not report it.
+- Heatmaps: one colour scale per panel when values differ a lot, otherwise one panel looks uniform.
