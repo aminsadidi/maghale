@@ -59,3 +59,7 @@
 - [writing] Persian panel labels: Pillow has raqm here; draw raw text with direction='rtl' and FreeSerif. Pre-reshaping with arabic_reshaper+bidi double-shapes and breaks "الف".
 - [writing] Chapter of ~8500 words + 14 figures + 14 tables = ~32 pages incl. title and refs (user target 30 +-5).
 - [tooling] api.crossref.org blocked from shell and WebFetch; PMC and RSC article HTML via WebFetch work for checking references.
+
+- 2026-12-13 (ch4 review): the Persian digit converter `_fa_fix` turns "digit/digit" into a decimal ٫ (e.g. 10/90 -> ۱۰٫۹۰, ^{1/2} -> ^{۱٫۲}).
+  In prose never write digit/digit: use ^{0.5}, "a ÷ b", or "Cu₂O 10 و NiOₓ 10 نانومتر". Also "ln10" mixes digits: write ln(10).
+  Scan the built docx for [۰-۹]٫[۰-۹]+٫[۰-۹] before delivery. Check generator for real interface-defect level (Cu2O/NiOx was mid-gap, not 0.6 eV).
