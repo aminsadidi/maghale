@@ -44,3 +44,6 @@
 - The same .def can fail once and pass once: convergence is fragile; retry failures with iv.increment 0.02 in a separate rerun script.
 - Voc–ln(I) slope below 1 kT/q in barrier-limited (low-WF) cases is not an ideality factor: do not report it.
 - Heatmaps: one colour scale per panel when values differ a lot, otherwise one panel looks uniform.
+- 2026-12-13: retrying 165 failed J-V runs with iv.increment 0.02 recovered none: treat them as true non-convergence, do not retry again.
+- QE: works in the validation def but returned an empty table for low-WF (4.5 eV) cells and SCAPS hung on the next run, twice. Put QE of high-WF cells first, low-WF QE at the very end of a separate script.
+- C-V at low WF: reverse-bias branch fails (file starts at +0.05 V). Fully depleted absorber -> flat 1/C^2, no reliable Vbi.

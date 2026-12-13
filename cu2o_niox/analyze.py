@@ -455,6 +455,37 @@ def fig_diagnostics(D, out, T):
     T["Tab12_ideality_activation"] = (h, tab)
 
 
+def fig_cv(rerun, out, T):
+    """dark C-V at 1 kHz (Mott-Schottky); C-V runs only exist in the rerun (first pass never reached them)"""
+    if not rerun:
+        return
+    st = {r["file"]: r["status"] for r in csv.DictReader(open(os.path.join(rerun, "run_status.csv"), encoding="utf-8"))}
+    fig, axs = plt.subplots(1, 2, figsize=(8, 3.4), sharey=True)
+    tab = []
+    for ax, wf in zip(axs, ("450", "510")):
+        for s, n, lab in DISP:
+            tag = s if s in ("0", "C") else s + n
+            name = f"CN_R_CV_{tag}_WF{wf}.cv"
+            p = os.path.join(rerun, "curves", name + ".csv")
+            if st.get(name) != "ok" or not os.path.exists(p):
+                continue
+            a = np.array([[float(x) for x in row] for row in csv.reader(open(p)) if row])
+            m = a[:, 1] > 0                       # negative capacitance (HTL-free, forward bias) has no 1/C^2
+            V, C = a[m, 0], a[m, 1] * 1e-9        # F/cm2
+            ax.plot(V, 1 / C ** 2 / 1e15, marker=MRK[s], ms=3.5, color=COL[s], label=lab)
+            for v, c, w, na in a[:, :5][:, [0, 1, 3, 4]]:
+                tab.append([lab.replace("$_2$", "2").replace("$_x$", "x"), int(wf) / 100, v, c, w, na])
+        ax.set_title(f"WF {int(wf) / 100:.1f} eV, dark, 1 kHz", fontsize=9)
+        ax.set_xlabel("Voltage (V)")
+    axs[0].set_ylabel("1/C$^2$ (10$^{15}$ cm$^4$ F$^{-2}$)")
+    axs[1].legend(fontsize=7, loc="upper left", bbox_to_anchor=(1.01, 1))
+    fig.tight_layout()
+    save(fig, out, "Fig13_Mott_Schottky")
+    h = ["structure", "WF_eV", "V", "C_nF_cm2", "W_um", "Napp_cm3"]
+    wcsv(os.path.join(out, "Tab14_CV.csv"), h, tab)
+    T["Tab14_CV"] = (h, tab)
+
+
 def tables_robustness(D, out, T):
     rows = []
     for st in ("NT", "CHI", "SEN"):
@@ -503,6 +534,7 @@ def main(parsed, out, rerun=None):
     fig_doping(D, out, T)
     fig_interfaces(D, out, T)
     fig_diagnostics(D, out, T)
+    fig_cv(rerun, out, T)
     tables_robustness(D, out, T)
     write_xlsx(T, out)
     print("max |PCE(CN, set A) - PCE(CN, set B)| =", dAB)

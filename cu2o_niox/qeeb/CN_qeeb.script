@@ -1,0 +1,202 @@
+// CN QE + energy bands (QE at low WF last: it returned no data before and SCAPS hung after it)
+set errorhandling.overwritefile
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_CNA_WF510.def
+calculate singleshot
+save results.qe CN_Q_QE_CNA_WF510.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_C_WF510.def
+calculate singleshot
+save results.qe CN_Q_QE_C_WF510.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_NB_WF510.def
+calculate singleshot
+save results.qe CN_Q_QE_NB_WF510.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_NCB_WF510.def
+calculate singleshot
+save results.qe CN_Q_QE_NCB_WF510.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_0_WF510.def
+calculate singleshot
+save results.qe CN_Q_QE_0_WF510.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+load definitionfile CNd_CNA_WF510.def
+calculate singleshot
+save results.eb CN_Q_EB_CNA_WF510.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+load definitionfile CNd_C_WF510.def
+calculate singleshot
+save results.eb CN_Q_EB_C_WF510.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+load definitionfile CNd_NB_WF510.def
+calculate singleshot
+save results.eb CN_Q_EB_NB_WF510.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+load definitionfile CNd_NCB_WF510.def
+calculate singleshot
+save results.eb CN_Q_EB_NCB_WF510.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+load definitionfile CNd_0_WF510.def
+calculate singleshot
+save results.eb CN_Q_EB_0_WF510.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+load definitionfile CNd_CNA_WF450.def
+calculate singleshot
+save results.eb CN_Q_EB_CNA_WF450.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+load definitionfile CNd_C_WF450.def
+calculate singleshot
+save results.eb CN_Q_EB_C_WF450.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+load definitionfile CNd_NB_WF450.def
+calculate singleshot
+save results.eb CN_Q_EB_NB_WF450.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+load definitionfile CNd_NCB_WF450.def
+calculate singleshot
+save results.eb CN_Q_EB_NCB_WF450.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action dark
+action workingpoint.temperature 300
+load definitionfile CNd_0_WF450.def
+calculate singleshot
+save results.eb CN_Q_EB_0_WF450.eb
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_CNA_WF450.def
+calculate singleshot
+save results.qe CN_Q_QE_CNA_WF450.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_C_WF450.def
+calculate singleshot
+save results.qe CN_Q_QE_C_WF450.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_NB_WF450.def
+calculate singleshot
+save results.qe CN_Q_QE_NB_WF450.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_NCB_WF450.def
+calculate singleshot
+save results.qe CN_Q_QE_NCB_WF450.qe
+clear all
+set errorhandling.overwritefile
+clear actions
+action light
+action workingpoint.temperature 300
+action qe.doqe
+action qe.startlambda 300
+action qe.stoplambda 900
+action qe.increment 10
+load definitionfile CNd_0_WF450.def
+calculate singleshot
+save results.qe CN_Q_QE_0_WF450.qe
