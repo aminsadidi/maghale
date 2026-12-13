@@ -47,3 +47,4 @@
 - 2026-12-13: retrying 165 failed J-V runs with iv.increment 0.02 recovered none: treat them as true non-convergence, do not retry again.
 - QE: works in the validation def but returned an empty table for low-WF (4.5 eV) cells and SCAPS hung on the next run, twice. Put QE of high-WF cells first, low-WF QE at the very end of a separate script.
 - C-V at low WF: reverse-bias branch fails (file starts at +0.05 V). Fully depleted absorber -> flat 1/C^2, no reliable Vbi.
+- 2026-12-13: QE also failed at WF 5.1 for CN defs (empty table, then SCAPS hung) - 3rd time. QE works only with the validation def (no interface-defect blocks). Do not put QE in a long script with these defs.

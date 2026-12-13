@@ -1,365 +1,355 @@
 run,tag,kind,file,study,def_file,sets,T,struct,nset,wf,dC,dN,NA_C,NA_N,NA_metal_side,metal_side,interface,Nit,Sn,light,Nt_abs,chi_NiOx,case,variant
-1,QE_CNA_WF510,qe,CN_X_Q_QE_CNA_WF510.qe,QE,CNd_CNA_WF510.def,,300,CN,A,5.1,,,,,,,,,,,,,,Q
-2,QE_C_WF510,qe,CN_X_Q_QE_C_WF510.qe,QE,CNd_C_WF510.def,,300,C,A,5.1,,,,,,,,,,,,,,Q
-3,QE_NB_WF510,qe,CN_X_Q_QE_NB_WF510.qe,QE,CNd_NB_WF510.def,,300,N,B,5.1,,,,,,,,,,,,,,Q
-4,QE_NCB_WF510,qe,CN_X_Q_QE_NCB_WF510.qe,QE,CNd_NCB_WF510.def,,300,NC,B,5.1,,,,,,,,,,,,,,Q
-5,QE_0_WF510,qe,CN_X_Q_QE_0_WF510.qe,QE,CNd_0_WF510.def,,300,0,A,5.1,,,,,,,,,,,,,,Q
-6,WF_C_WF400,iv,CN_X_F_WF_C_WF400.iv,WF,CNm_C_WF400.def,,300,C,A,4.0,,,,,,,,,,,,,,F
-7,WF_C_WF410,iv,CN_X_F_WF_C_WF410.iv,WF,CNm_C_WF410.def,,300,C,A,4.1,,,,,,,,,,,,,,F
-8,WF_C_WF430,iv,CN_X_F_WF_C_WF430.iv,WF,CNm_C_WF430.def,,300,C,A,4.3,,,,,,,,,,,,,,F
-9,WF_NB_WF400,iv,CN_X_F_WF_NB_WF400.iv,WF,CNm_NB_WF400.def,,300,N,B,4.0,,,,,,,,,,,,,,F
-10,WF_NB_WF410,iv,CN_X_F_WF_NB_WF410.iv,WF,CNm_NB_WF410.def,,300,N,B,4.1,,,,,,,,,,,,,,F
-11,WF_NB_WF420,iv,CN_X_F_WF_NB_WF420.iv,WF,CNm_NB_WF420.def,,300,N,B,4.2,,,,,,,,,,,,,,F
-12,WF_NB_WF430,iv,CN_X_F_WF_NB_WF430.iv,WF,CNm_NB_WF430.def,,300,N,B,4.3,,,,,,,,,,,,,,F
-13,WF_CNA_WF400,iv,CN_X_F_WF_CNA_WF400.iv,WF,CNm_CNA_WF400.def,,300,CN,A,4.0,,,,,,,,,,,,,,F
-14,WF_CNA_WF410,iv,CN_X_F_WF_CNA_WF410.iv,WF,CNm_CNA_WF410.def,,300,CN,A,4.1,,,,,,,,,,,,,,F
-15,WF_CNA_WF420,iv,CN_X_F_WF_CNA_WF420.iv,WF,CNm_CNA_WF420.def,,300,CN,A,4.2,,,,,,,,,,,,,,F
-16,WF_CNA_WF440,iv,CN_X_F_WF_CNA_WF440.iv,WF,CNm_CNA_WF440.def,,300,CN,A,4.4,,,,,,,,,,,,,,F
-17,WF_CNB_WF400,iv,CN_X_F_WF_CNB_WF400.iv,WF,CNm_CNB_WF400.def,,300,CN,B,4.0,,,,,,,,,,,,,,F
-18,WF_CNB_WF410,iv,CN_X_F_WF_CNB_WF410.iv,WF,CNm_CNB_WF410.def,,300,CN,B,4.1,,,,,,,,,,,,,,F
-19,WF_CNB_WF420,iv,CN_X_F_WF_CNB_WF420.iv,WF,CNm_CNB_WF420.def,,300,CN,B,4.2,,,,,,,,,,,,,,F
-20,WF_CNB_WF430,iv,CN_X_F_WF_CNB_WF430.iv,WF,CNm_CNB_WF430.def,,300,CN,B,4.3,,,,,,,,,,,,,,F
-21,WF_NCB_WF400,iv,CN_X_F_WF_NCB_WF400.iv,WF,CNm_NCB_WF400.def,,300,NC,B,4.0,,,,,,,,,,,,,,F
-22,WF_NCB_WF410,iv,CN_X_F_WF_NCB_WF410.iv,WF,CNm_NCB_WF410.def,,300,NC,B,4.1,,,,,,,,,,,,,,F
-23,WF_NCB_WF420,iv,CN_X_F_WF_NCB_WF420.iv,WF,CNm_NCB_WF420.def,,300,NC,B,4.2,,,,,,,,,,,,,,F
-24,WF_NCB_WF430,iv,CN_X_F_WF_NCB_WF430.iv,WF,CNm_NCB_WF430.def,,300,NC,B,4.3,,,,,,,,,,,,,,F
-25,TR_CNA_WF420_C010,iv,CN_X_F_TR_CNA_WF420_C010.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.01 ; set layer1.thickness 0.09,300,CN,A,4.2,10,90,,,,,,,,,,,,F
-26,TR_CNA_WF420_C025,iv,CN_X_F_TR_CNA_WF420_C025.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.025 ; set layer1.thickness 0.075,300,CN,A,4.2,25,75,,,,,,,,,,,,F
-27,TR_CNA_WF420_C050,iv,CN_X_F_TR_CNA_WF420_C050.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.05 ; set layer1.thickness 0.05,300,CN,A,4.2,50,50,,,,,,,,,,,,F
-28,TR_CNA_WF420_C075,iv,CN_X_F_TR_CNA_WF420_C075.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.075 ; set layer1.thickness 0.025,300,CN,A,4.2,75,25,,,,,,,,,,,,F
-29,TR_CNA_WF420_C090,iv,CN_X_F_TR_CNA_WF420_C090.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.09 ; set layer1.thickness 0.01,300,CN,A,4.2,90,10,,,,,,,,,,,,F
-30,TR_CNA_WF440_C010,iv,CN_X_F_TR_CNA_WF440_C010.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.01 ; set layer1.thickness 0.09,300,CN,A,4.4,10,90,,,,,,,,,,,,F
-31,TR_CNA_WF440_C025,iv,CN_X_F_TR_CNA_WF440_C025.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.025 ; set layer1.thickness 0.075,300,CN,A,4.4,25,75,,,,,,,,,,,,F
-32,TR_CNA_WF440_C050,iv,CN_X_F_TR_CNA_WF440_C050.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.05 ; set layer1.thickness 0.05,300,CN,A,4.4,50,50,,,,,,,,,,,,F
-33,TR_CNA_WF440_C075,iv,CN_X_F_TR_CNA_WF440_C075.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.075 ; set layer1.thickness 0.025,300,CN,A,4.4,75,25,,,,,,,,,,,,F
-34,TR_CNA_WF440_C090,iv,CN_X_F_TR_CNA_WF440_C090.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.09 ; set layer1.thickness 0.01,300,CN,A,4.4,90,10,,,,,,,,,,,,F
-35,TR_NCB_WF420_C010,iv,CN_X_F_TR_NCB_WF420_C010.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.01 ; set layer2.thickness 0.09,300,NC,B,4.2,10,90,,,,,,,,,,,,F
-36,TR_NCB_WF420_C025,iv,CN_X_F_TR_NCB_WF420_C025.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.025 ; set layer2.thickness 0.075,300,NC,B,4.2,25,75,,,,,,,,,,,,F
-37,TR_NCB_WF420_C050,iv,CN_X_F_TR_NCB_WF420_C050.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.05 ; set layer2.thickness 0.05,300,NC,B,4.2,50,50,,,,,,,,,,,,F
-38,TR_NCB_WF420_C075,iv,CN_X_F_TR_NCB_WF420_C075.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.075 ; set layer2.thickness 0.025,300,NC,B,4.2,75,25,,,,,,,,,,,,F
-39,TR_NCB_WF420_C090,iv,CN_X_F_TR_NCB_WF420_C090.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.09 ; set layer2.thickness 0.01,300,NC,B,4.2,90,10,,,,,,,,,,,,F
-40,TR_NCB_WF440_C050,iv,CN_X_F_TR_NCB_WF440_C050.iv,TR,CNm_NCB_WF440.def,set layer1.thickness 0.05 ; set layer2.thickness 0.05,300,NC,B,4.4,50,50,,,,,,,,,,,,F
-41,TR_NCB_WF440_C075,iv,CN_X_F_TR_NCB_WF440_C075.iv,TR,CNm_NCB_WF440.def,set layer1.thickness 0.075 ; set layer2.thickness 0.025,300,NC,B,4.4,75,25,,,,,,,,,,,,F
-42,TS_C_WF450_d100,iv,CN_X_F_TS_C_WF450_d100.iv,TS,CNm_C_WF450.def,set layer1.thickness 0.1,300,C,A,4.5,100,,,,,,,,,,,,,F
-43,NA_CNA_WF450_C19_N15,iv,CN_X_F_NA_CNA_WF450_C19_N15.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+19 ; set layer1.na 1E+15,300,CN,A,4.5,,,1e+19,1000000000000000.0,,,,,,,,,,F
-44,NA_CNA_WF450_C19_N18,iv,CN_X_F_NA_CNA_WF450_C19_N18.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+19 ; set layer1.na 1E+18,300,CN,A,4.5,,,1e+19,1e+18,,,,,,,,,,F
-45,NA_CNA_WF450_C20_N15,iv,CN_X_F_NA_CNA_WF450_C20_N15.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+15,300,CN,A,4.5,,,1e+20,1000000000000000.0,,,,,,,,,,F
-46,NA_CNA_WF450_C20_N17,iv,CN_X_F_NA_CNA_WF450_C20_N17.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+17,300,CN,A,4.5,,,1e+20,1e+17,,,,,,,,,,F
-47,NA_CNA_WF450_C20_N18,iv,CN_X_F_NA_CNA_WF450_C20_N18.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+18,300,CN,A,4.5,,,1e+20,1e+18,,,,,,,,,,F
-48,NA_CNA_WF450_C20_N19,iv,CN_X_F_NA_CNA_WF450_C20_N19.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+19,300,CN,A,4.5,,,1e+20,1e+19,,,,,,,,,,F
-49,NA_NCB_WF450_C15_N20,iv,CN_X_F_NA_NCB_WF450_C15_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+15 ; set layer2.na 1E+20,300,NC,B,4.5,,,1000000000000000.0,1e+20,,,,,,,,,,F
-50,NA_NCB_WF450_C16_N20,iv,CN_X_F_NA_NCB_WF450_C16_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+16 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+16,1e+20,,,,,,,,,,F
-51,NA_NCB_WF450_C17_N20,iv,CN_X_F_NA_NCB_WF450_C17_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+17 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+17,1e+20,,,,,,,,,,F
-52,NA_NCB_WF450_C19_N16,iv,CN_X_F_NA_NCB_WF450_C19_N16.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+19 ; set layer2.na 1E+16,300,NC,B,4.5,,,1e+19,1e+16,,,,,,,,,,F
-53,NA_NCB_WF450_C19_N20,iv,CN_X_F_NA_NCB_WF450_C19_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+19 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+19,1e+20,,,,,,,,,,F
-54,NA_NCB_WF450_C20_N14,iv,CN_X_F_NA_NCB_WF450_C20_N14.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+14,300,NC,B,4.5,,,1e+20,100000000000000.0,,,,,,,,,,F
-55,NA_NCB_WF450_C20_N15,iv,CN_X_F_NA_NCB_WF450_C20_N15.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+15,300,NC,B,4.5,,,1e+20,1000000000000000.0,,,,,,,,,,F
-56,NA_NCB_WF450_C20_N16,iv,CN_X_F_NA_NCB_WF450_C20_N16.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+16,300,NC,B,4.5,,,1e+20,1e+16,,,,,,,,,,F
-57,NA_NCB_WF450_C20_N17,iv,CN_X_F_NA_NCB_WF450_C20_N17.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+17,300,NC,B,4.5,,,1e+20,1e+17,,,,,,,,,,F
-58,NA_NCB_WF450_C20_N18,iv,CN_X_F_NA_NCB_WF450_C20_N18.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+18,300,NC,B,4.5,,,1e+20,1e+18,,,,,,,,,,F
-59,NA_NCB_WF450_C20_N19,iv,CN_X_F_NA_NCB_WF450_C20_N19.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+19,300,NC,B,4.5,,,1e+20,1e+19,,,,,,,,,,F
-60,NA_NCB_WF450_C20_N20,iv,CN_X_F_NA_NCB_WF450_C20_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+20,1e+20,,,,,,,,,,F
-61,NW_C_WF400_NA17,iv,CN_X_F_NW_C_WF400_NA17.iv,NW,CNm_C_WF400.def,set layer1.na 1E+17,300,C,A,4.0,,,,,1e+17,Cu2O,,,,,,,,F
-62,NW_C_WF400_NA19,iv,CN_X_F_NW_C_WF400_NA19.iv,NW,CNm_C_WF400.def,set layer1.na 1E+19,300,C,A,4.0,,,,,1e+19,Cu2O,,,,,,,,F
-63,NW_C_WF400_NA20,iv,CN_X_F_NW_C_WF400_NA20.iv,NW,CNm_C_WF400.def,set layer1.na 1E+20,300,C,A,4.0,,,,,1e+20,Cu2O,,,,,,,,F
-64,NW_C_WF410_NA17,iv,CN_X_F_NW_C_WF410_NA17.iv,NW,CNm_C_WF410.def,set layer1.na 1E+17,300,C,A,4.1,,,,,1e+17,Cu2O,,,,,,,,F
-65,NW_C_WF410_NA19,iv,CN_X_F_NW_C_WF410_NA19.iv,NW,CNm_C_WF410.def,set layer1.na 1E+19,300,C,A,4.1,,,,,1e+19,Cu2O,,,,,,,,F
-66,NW_C_WF410_NA20,iv,CN_X_F_NW_C_WF410_NA20.iv,NW,CNm_C_WF410.def,set layer1.na 1E+20,300,C,A,4.1,,,,,1e+20,Cu2O,,,,,,,,F
-67,NW_C_WF420_NA17,iv,CN_X_F_NW_C_WF420_NA17.iv,NW,CNm_C_WF420.def,set layer1.na 1E+17,300,C,A,4.2,,,,,1e+17,Cu2O,,,,,,,,F
-68,NW_C_WF420_NA19,iv,CN_X_F_NW_C_WF420_NA19.iv,NW,CNm_C_WF420.def,set layer1.na 1E+19,300,C,A,4.2,,,,,1e+19,Cu2O,,,,,,,,F
-69,NW_C_WF420_NA20,iv,CN_X_F_NW_C_WF420_NA20.iv,NW,CNm_C_WF420.def,set layer1.na 1E+20,300,C,A,4.2,,,,,1e+20,Cu2O,,,,,,,,F
-70,NW_C_WF430_NA17,iv,CN_X_F_NW_C_WF430_NA17.iv,NW,CNm_C_WF430.def,set layer1.na 1E+17,300,C,A,4.3,,,,,1e+17,Cu2O,,,,,,,,F
-71,NW_C_WF430_NA19,iv,CN_X_F_NW_C_WF430_NA19.iv,NW,CNm_C_WF430.def,set layer1.na 1E+19,300,C,A,4.3,,,,,1e+19,Cu2O,,,,,,,,F
-72,NW_C_WF430_NA20,iv,CN_X_F_NW_C_WF430_NA20.iv,NW,CNm_C_WF430.def,set layer1.na 1E+20,300,C,A,4.3,,,,,1e+20,Cu2O,,,,,,,,F
-73,NW_C_WF440_NA17,iv,CN_X_F_NW_C_WF440_NA17.iv,NW,CNm_C_WF440.def,set layer1.na 1E+17,300,C,A,4.4,,,,,1e+17,Cu2O,,,,,,,,F
-74,NW_C_WF440_NA19,iv,CN_X_F_NW_C_WF440_NA19.iv,NW,CNm_C_WF440.def,set layer1.na 1E+19,300,C,A,4.4,,,,,1e+19,Cu2O,,,,,,,,F
-75,NW_C_WF440_NA20,iv,CN_X_F_NW_C_WF440_NA20.iv,NW,CNm_C_WF440.def,set layer1.na 1E+20,300,C,A,4.4,,,,,1e+20,Cu2O,,,,,,,,F
-76,NW_C_WF450_NA19,iv,CN_X_F_NW_C_WF450_NA19.iv,NW,CNm_C_WF450.def,set layer1.na 1E+19,300,C,A,4.5,,,,,1e+19,Cu2O,,,,,,,,F
-77,NW_C_WF450_NA20,iv,CN_X_F_NW_C_WF450_NA20.iv,NW,CNm_C_WF450.def,set layer1.na 1E+20,300,C,A,4.5,,,,,1e+20,Cu2O,,,,,,,,F
-78,NW_C_WF460_NA20,iv,CN_X_F_NW_C_WF460_NA20.iv,NW,CNm_C_WF460.def,set layer1.na 1E+20,300,C,A,4.6,,,,,1e+20,Cu2O,,,,,,,,F
-79,NW_NB_WF400_NA19,iv,CN_X_F_NW_NB_WF400_NA19.iv,NW,CNm_NB_WF400.def,set layer1.na 1E+19,300,N,B,4.0,,,,,1e+19,NiOx,,,,,,,,F
-80,NW_NB_WF400_NA20,iv,CN_X_F_NW_NB_WF400_NA20.iv,NW,CNm_NB_WF400.def,set layer1.na 1E+20,300,N,B,4.0,,,,,1e+20,NiOx,,,,,,,,F
-81,NW_NB_WF410_NA19,iv,CN_X_F_NW_NB_WF410_NA19.iv,NW,CNm_NB_WF410.def,set layer1.na 1E+19,300,N,B,4.1,,,,,1e+19,NiOx,,,,,,,,F
-82,NW_NB_WF410_NA20,iv,CN_X_F_NW_NB_WF410_NA20.iv,NW,CNm_NB_WF410.def,set layer1.na 1E+20,300,N,B,4.1,,,,,1e+20,NiOx,,,,,,,,F
-83,NW_NB_WF420_NA17,iv,CN_X_F_NW_NB_WF420_NA17.iv,NW,CNm_NB_WF420.def,set layer1.na 1E+17,300,N,B,4.2,,,,,1e+17,NiOx,,,,,,,,F
-84,NW_NB_WF420_NA19,iv,CN_X_F_NW_NB_WF420_NA19.iv,NW,CNm_NB_WF420.def,set layer1.na 1E+19,300,N,B,4.2,,,,,1e+19,NiOx,,,,,,,,F
-85,NW_NB_WF420_NA20,iv,CN_X_F_NW_NB_WF420_NA20.iv,NW,CNm_NB_WF420.def,set layer1.na 1E+20,300,N,B,4.2,,,,,1e+20,NiOx,,,,,,,,F
-86,NW_NB_WF430_NA19,iv,CN_X_F_NW_NB_WF430_NA19.iv,NW,CNm_NB_WF430.def,set layer1.na 1E+19,300,N,B,4.3,,,,,1e+19,NiOx,,,,,,,,F
-87,NW_NB_WF430_NA20,iv,CN_X_F_NW_NB_WF430_NA20.iv,NW,CNm_NB_WF430.def,set layer1.na 1E+20,300,N,B,4.3,,,,,1e+20,NiOx,,,,,,,,F
-88,NW_NB_WF440_NA20,iv,CN_X_F_NW_NB_WF440_NA20.iv,NW,CNm_NB_WF440.def,set layer1.na 1E+20,300,N,B,4.4,,,,,1e+20,NiOx,,,,,,,,F
-89,NW_CNA_WF400_NA16,iv,CN_X_F_NW_CNA_WF400_NA16.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+16,300,CN,A,4.0,,,,,1e+16,NiOx,,,,,,,,F
-90,NW_CNA_WF400_NA17,iv,CN_X_F_NW_CNA_WF400_NA17.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+17,300,CN,A,4.0,,,,,1e+17,NiOx,,,,,,,,F
-91,NW_CNA_WF400_NA19,iv,CN_X_F_NW_CNA_WF400_NA19.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+19,300,CN,A,4.0,,,,,1e+19,NiOx,,,,,,,,F
-92,NW_CNA_WF400_NA20,iv,CN_X_F_NW_CNA_WF400_NA20.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+20,300,CN,A,4.0,,,,,1e+20,NiOx,,,,,,,,F
-93,NW_CNA_WF410_NA16,iv,CN_X_F_NW_CNA_WF410_NA16.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+16,300,CN,A,4.1,,,,,1e+16,NiOx,,,,,,,,F
-94,NW_CNA_WF410_NA17,iv,CN_X_F_NW_CNA_WF410_NA17.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+17,300,CN,A,4.1,,,,,1e+17,NiOx,,,,,,,,F
-95,NW_CNA_WF410_NA19,iv,CN_X_F_NW_CNA_WF410_NA19.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+19,300,CN,A,4.1,,,,,1e+19,NiOx,,,,,,,,F
-96,NW_CNA_WF410_NA20,iv,CN_X_F_NW_CNA_WF410_NA20.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+20,300,CN,A,4.1,,,,,1e+20,NiOx,,,,,,,,F
-97,NW_CNA_WF420_NA16,iv,CN_X_F_NW_CNA_WF420_NA16.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+16,300,CN,A,4.2,,,,,1e+16,NiOx,,,,,,,,F
-98,NW_CNA_WF420_NA17,iv,CN_X_F_NW_CNA_WF420_NA17.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+17,300,CN,A,4.2,,,,,1e+17,NiOx,,,,,,,,F
-99,NW_CNA_WF420_NA19,iv,CN_X_F_NW_CNA_WF420_NA19.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+19,300,CN,A,4.2,,,,,1e+19,NiOx,,,,,,,,F
-100,NW_CNA_WF420_NA20,iv,CN_X_F_NW_CNA_WF420_NA20.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+20,300,CN,A,4.2,,,,,1e+20,NiOx,,,,,,,,F
-101,NW_CNA_WF430_NA16,iv,CN_X_F_NW_CNA_WF430_NA16.iv,NW,CNm_CNA_WF430.def,set layer1.na 1E+16,300,CN,A,4.3,,,,,1e+16,NiOx,,,,,,,,F
-102,NW_CNA_WF430_NA17,iv,CN_X_F_NW_CNA_WF430_NA17.iv,NW,CNm_CNA_WF430.def,set layer1.na 1E+17,300,CN,A,4.3,,,,,1e+17,NiOx,,,,,,,,F
-103,NW_CNA_WF430_NA20,iv,CN_X_F_NW_CNA_WF430_NA20.iv,NW,CNm_CNA_WF430.def,set layer1.na 1E+20,300,CN,A,4.3,,,,,1e+20,NiOx,,,,,,,,F
-104,NW_CNB_WF400_NA16,iv,CN_X_F_NW_CNB_WF400_NA16.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+16,300,CN,B,4.0,,,,,1e+16,NiOx,,,,,,,,F
-105,NW_CNB_WF400_NA17,iv,CN_X_F_NW_CNB_WF400_NA17.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+17,300,CN,B,4.0,,,,,1e+17,NiOx,,,,,,,,F
-106,NW_CNB_WF400_NA19,iv,CN_X_F_NW_CNB_WF400_NA19.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+19,300,CN,B,4.0,,,,,1e+19,NiOx,,,,,,,,F
-107,NW_CNB_WF400_NA20,iv,CN_X_F_NW_CNB_WF400_NA20.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+20,300,CN,B,4.0,,,,,1e+20,NiOx,,,,,,,,F
-108,NW_CNB_WF410_NA16,iv,CN_X_F_NW_CNB_WF410_NA16.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+16,300,CN,B,4.1,,,,,1e+16,NiOx,,,,,,,,F
-109,NW_CNB_WF410_NA17,iv,CN_X_F_NW_CNB_WF410_NA17.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+17,300,CN,B,4.1,,,,,1e+17,NiOx,,,,,,,,F
-110,NW_CNB_WF410_NA19,iv,CN_X_F_NW_CNB_WF410_NA19.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+19,300,CN,B,4.1,,,,,1e+19,NiOx,,,,,,,,F
-111,NW_CNB_WF410_NA20,iv,CN_X_F_NW_CNB_WF410_NA20.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+20,300,CN,B,4.1,,,,,1e+20,NiOx,,,,,,,,F
-112,NW_CNB_WF420_NA17,iv,CN_X_F_NW_CNB_WF420_NA17.iv,NW,CNm_CNB_WF420.def,set layer1.na 1E+17,300,CN,B,4.2,,,,,1e+17,NiOx,,,,,,,,F
-113,NW_CNB_WF420_NA19,iv,CN_X_F_NW_CNB_WF420_NA19.iv,NW,CNm_CNB_WF420.def,set layer1.na 1E+19,300,CN,B,4.2,,,,,1e+19,NiOx,,,,,,,,F
-114,NW_CNB_WF420_NA20,iv,CN_X_F_NW_CNB_WF420_NA20.iv,NW,CNm_CNB_WF420.def,set layer1.na 1E+20,300,CN,B,4.2,,,,,1e+20,NiOx,,,,,,,,F
-115,NW_CNB_WF430_NA17,iv,CN_X_F_NW_CNB_WF430_NA17.iv,NW,CNm_CNB_WF430.def,set layer1.na 1E+17,300,CN,B,4.3,,,,,1e+17,NiOx,,,,,,,,F
-116,NW_CNB_WF430_NA19,iv,CN_X_F_NW_CNB_WF430_NA19.iv,NW,CNm_CNB_WF430.def,set layer1.na 1E+19,300,CN,B,4.3,,,,,1e+19,NiOx,,,,,,,,F
-117,NW_CNB_WF430_NA20,iv,CN_X_F_NW_CNB_WF430_NA20.iv,NW,CNm_CNB_WF430.def,set layer1.na 1E+20,300,CN,B,4.3,,,,,1e+20,NiOx,,,,,,,,F
-118,NW_CNB_WF440_NA19,iv,CN_X_F_NW_CNB_WF440_NA19.iv,NW,CNm_CNB_WF440.def,set layer1.na 1E+19,300,CN,B,4.4,,,,,1e+19,NiOx,,,,,,,,F
-119,NW_CNB_WF440_NA20,iv,CN_X_F_NW_CNB_WF440_NA20.iv,NW,CNm_CNB_WF440.def,set layer1.na 1E+20,300,CN,B,4.4,,,,,1e+20,NiOx,,,,,,,,F
-120,NW_NCB_WF400_NA16,iv,CN_X_F_NW_NCB_WF400_NA16.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+16,300,NC,B,4.0,,,,,1e+16,Cu2O,,,,,,,,F
-121,NW_NCB_WF400_NA17,iv,CN_X_F_NW_NCB_WF400_NA17.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+17,300,NC,B,4.0,,,,,1e+17,Cu2O,,,,,,,,F
-122,NW_NCB_WF400_NA19,iv,CN_X_F_NW_NCB_WF400_NA19.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+19,300,NC,B,4.0,,,,,1e+19,Cu2O,,,,,,,,F
-123,NW_NCB_WF400_NA20,iv,CN_X_F_NW_NCB_WF400_NA20.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+20,300,NC,B,4.0,,,,,1e+20,Cu2O,,,,,,,,F
-124,NW_NCB_WF410_NA16,iv,CN_X_F_NW_NCB_WF410_NA16.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+16,300,NC,B,4.1,,,,,1e+16,Cu2O,,,,,,,,F
-125,NW_NCB_WF410_NA17,iv,CN_X_F_NW_NCB_WF410_NA17.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+17,300,NC,B,4.1,,,,,1e+17,Cu2O,,,,,,,,F
-126,NW_NCB_WF410_NA19,iv,CN_X_F_NW_NCB_WF410_NA19.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+19,300,NC,B,4.1,,,,,1e+19,Cu2O,,,,,,,,F
-127,NW_NCB_WF410_NA20,iv,CN_X_F_NW_NCB_WF410_NA20.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+20,300,NC,B,4.1,,,,,1e+20,Cu2O,,,,,,,,F
-128,NW_NCB_WF420_NA16,iv,CN_X_F_NW_NCB_WF420_NA16.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+16,300,NC,B,4.2,,,,,1e+16,Cu2O,,,,,,,,F
-129,NW_NCB_WF420_NA17,iv,CN_X_F_NW_NCB_WF420_NA17.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+17,300,NC,B,4.2,,,,,1e+17,Cu2O,,,,,,,,F
-130,NW_NCB_WF420_NA19,iv,CN_X_F_NW_NCB_WF420_NA19.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+19,300,NC,B,4.2,,,,,1e+19,Cu2O,,,,,,,,F
-131,NW_NCB_WF420_NA20,iv,CN_X_F_NW_NCB_WF420_NA20.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+20,300,NC,B,4.2,,,,,1e+20,Cu2O,,,,,,,,F
-132,NW_NCB_WF430_NA17,iv,CN_X_F_NW_NCB_WF430_NA17.iv,NW,CNm_NCB_WF430.def,set layer1.na 1E+17,300,NC,B,4.3,,,,,1e+17,Cu2O,,,,,,,,F
-133,NW_NCB_WF430_NA19,iv,CN_X_F_NW_NCB_WF430_NA19.iv,NW,CNm_NCB_WF430.def,set layer1.na 1E+19,300,NC,B,4.3,,,,,1e+19,Cu2O,,,,,,,,F
-134,NW_NCB_WF430_NA20,iv,CN_X_F_NW_NCB_WF430_NA20.iv,NW,CNm_NCB_WF430.def,set layer1.na 1E+20,300,NC,B,4.3,,,,,1e+20,Cu2O,,,,,,,,F
-135,NW_NCB_WF440_NA19,iv,CN_X_F_NW_NCB_WF440_NA19.iv,NW,CNm_NCB_WF440.def,set layer1.na 1E+19,300,NC,B,4.4,,,,,1e+19,Cu2O,,,,,,,,F
-136,NW_NCB_WF440_NA20,iv,CN_X_F_NW_NCB_WF440_NA20.iv,NW,CNm_NCB_WF440.def,set layer1.na 1E+20,300,NC,B,4.4,,,,,1e+20,Cu2O,,,,,,,,F
-137,NW_NCB_WF450_NA20,iv,CN_X_F_NW_NCB_WF450_NA20.iv,NW,CNm_NCB_WF450.def,set layer1.na 1E+20,300,NC,B,4.5,,,,,1e+20,Cu2O,,,,,,,,F
-138,NW_NCB_WF460_NA20,iv,CN_X_F_NW_NCB_WF460_NA20.iv,NW,CNm_NCB_WF460.def,set layer1.na 1E+20,300,NC,B,4.6,,,,,1e+20,Cu2O,,,,,,,,F
-139,IF_C_WF450_Snback_1,iv,CN_X_F_IF_C_WF450_Snback_1.iv,IF,CNm_C_WF450_Sn1.def,,300,C,A,4.5,,,,,,,back_Sn,,10.0,,,,,F
-140,IFW_CNA_WF400_abs_htl_12,iv,CN_X_F_IFW_CNA_WF400_abs_htl_12.iv,IFW,CNm_CNA_WF400_abs_htl12.def,,300,CN,A,4.0,,,,,,,abs_htl,1000000000000.0,,,,,,F
-141,IFW_CNA_WF410_abs_htl_12,iv,CN_X_F_IFW_CNA_WF410_abs_htl_12.iv,IFW,CNm_CNA_WF410_abs_htl12.def,,300,CN,A,4.1,,,,,,,abs_htl,1000000000000.0,,,,,,F
-142,IFW_CNA_WF420_abs_htl_12,iv,CN_X_F_IFW_CNA_WF420_abs_htl_12.iv,IFW,CNm_CNA_WF420_abs_htl12.def,,300,CN,A,4.2,,,,,,,abs_htl,1000000000000.0,,,,,,F
-143,IFW_CNA_WF440_abs_htl_12,iv,CN_X_F_IFW_CNA_WF440_abs_htl_12.iv,IFW,CNm_CNA_WF440_abs_htl12.def,,300,CN,A,4.4,,,,,,,abs_htl,1000000000000.0,,,,,,F
-144,IFW_CNA_WF400_abs_htl_14,iv,CN_X_F_IFW_CNA_WF400_abs_htl_14.iv,IFW,CNm_CNA_WF400_abs_htl14.def,,300,CN,A,4.0,,,,,,,abs_htl,100000000000000.0,,,,,,F
-145,IFW_CNA_WF410_abs_htl_14,iv,CN_X_F_IFW_CNA_WF410_abs_htl_14.iv,IFW,CNm_CNA_WF410_abs_htl14.def,,300,CN,A,4.1,,,,,,,abs_htl,100000000000000.0,,,,,,F
-146,IFW_CNA_WF420_abs_htl_14,iv,CN_X_F_IFW_CNA_WF420_abs_htl_14.iv,IFW,CNm_CNA_WF420_abs_htl14.def,,300,CN,A,4.2,,,,,,,abs_htl,100000000000000.0,,,,,,F
-147,IFW_CNA_WF430_abs_htl_14,iv,CN_X_F_IFW_CNA_WF430_abs_htl_14.iv,IFW,CNm_CNA_WF430_abs_htl14.def,,300,CN,A,4.3,,,,,,,abs_htl,100000000000000.0,,,,,,F
-148,LI_C_WF450_L050,iv,CN_X_F_LI_C_WF450_L050.iv,LI,CNm_C_WF450_L050.def,,300,C,A,4.5,,,,,,,,,,0.5,,,,F
-149,TT_0_WF450_T280,iv,CN_X_F_TT_0_WF450_T280.iv,TT,CNm_0_WF450.def,,280,0,A,4.5,,,,,,,,,,,,,,F
-150,TT_0_WF510_T280,iv,CN_X_F_TT_0_WF510_T280.iv,TT,CNm_0_WF510.def,,280,0,A,5.1,,,,,,,,,,,,,,F
-151,TT_C_WF450_T280,iv,CN_X_F_TT_C_WF450_T280.iv,TT,CNm_C_WF450.def,,280,C,A,4.5,,,,,,,,,,,,,,F
-152,TT_C_WF510_T280,iv,CN_X_F_TT_C_WF510_T280.iv,TT,CNm_C_WF510.def,,280,C,A,5.1,,,,,,,,,,,,,,F
-153,TT_NA_WF450_T280,iv,CN_X_F_TT_NA_WF450_T280.iv,TT,CNm_NA_WF450.def,,280,N,A,4.5,,,,,,,,,,,,,,F
-154,TT_NA_WF450_T300,iv,CN_X_F_TT_NA_WF450_T300.iv,TT,CNm_NA_WF450.def,,300,N,A,4.5,,,,,,,,,,,,,,F
-155,TT_NA_WF510_T280,iv,CN_X_F_TT_NA_WF510_T280.iv,TT,CNm_NA_WF510.def,,280,N,A,5.1,,,,,,,,,,,,,,F
-156,TT_NA_WF510_T300,iv,CN_X_F_TT_NA_WF510_T300.iv,TT,CNm_NA_WF510.def,,300,N,A,5.1,,,,,,,,,,,,,,F
-157,TT_NB_WF450_T280,iv,CN_X_F_TT_NB_WF450_T280.iv,TT,CNm_NB_WF450.def,,280,N,B,4.5,,,,,,,,,,,,,,F
-158,TT_NB_WF510_T280,iv,CN_X_F_TT_NB_WF510_T280.iv,TT,CNm_NB_WF510.def,,280,N,B,5.1,,,,,,,,,,,,,,F
-159,TT_CNA_WF450_T280,iv,CN_X_F_TT_CNA_WF450_T280.iv,TT,CNm_CNA_WF450.def,,280,CN,A,4.5,,,,,,,,,,,,,,F
-160,TT_CNA_WF510_T280,iv,CN_X_F_TT_CNA_WF510_T280.iv,TT,CNm_CNA_WF510.def,,280,CN,A,5.1,,,,,,,,,,,,,,F
-161,TT_NCA_WF450_T280,iv,CN_X_F_TT_NCA_WF450_T280.iv,TT,CNm_NCA_WF450.def,,280,NC,A,4.5,,,,,,,,,,,,,,F
-162,TT_NCA_WF450_T300,iv,CN_X_F_TT_NCA_WF450_T300.iv,TT,CNm_NCA_WF450.def,,300,NC,A,4.5,,,,,,,,,,,,,,F
-163,TT_NCA_WF510_T280,iv,CN_X_F_TT_NCA_WF510_T280.iv,TT,CNm_NCA_WF510.def,,280,NC,A,5.1,,,,,,,,,,,,,,F
-164,TT_NCA_WF510_T300,iv,CN_X_F_TT_NCA_WF510_T300.iv,TT,CNm_NCA_WF510.def,,300,NC,A,5.1,,,,,,,,,,,,,,F
-165,TT_NCB_WF450_T280,iv,CN_X_F_TT_NCB_WF450_T280.iv,TT,CNm_NCB_WF450.def,,280,NC,B,4.5,,,,,,,,,,,,,,F
-166,TT_NCB_WF510_T280,iv,CN_X_F_TT_NCB_WF510_T280.iv,TT,CNm_NCB_WF510.def,,280,NC,B,5.1,,,,,,,,,,,,,,F
-167,NT_C_WF450_Nt16,iv,CN_X_F_NT_C_WF450_Nt16.iv,NT,CNm_C_WF450.def,set layer2.defect1.ntotal 1E16,300,C,A,4.5,,,,,,,,,,,1e+16,,,F
-168,CHI_NA_WF450_chi146,iv,CN_X_F_CHI_NA_WF450_chi146.iv,CHI,CNm_NA_WF450.def,set layer1.chi 1.46,300,N,A,4.5,,,,,,,,,,,,1.46,,F
-169,CHI_NA_WF450_chi177,iv,CN_X_F_CHI_NA_WF450_chi177.iv,CHI,CNm_NA_WF450.def,set layer1.chi 1.77,300,N,A,4.5,,,,,,,,,,,,1.77,,F
-170,CHI_NA_WF450_chi190,iv,CN_X_F_CHI_NA_WF450_chi190.iv,CHI,CNm_NA_WF450.def,set layer1.chi 1.9,300,N,A,4.5,,,,,,,,,,,,1.9,,F
-171,CHI_NA_WF450_chi210,iv,CN_X_F_CHI_NA_WF450_chi210.iv,CHI,CNm_NA_WF450.def,set layer1.chi 2.1,300,N,A,4.5,,,,,,,,,,,,2.1,,F
-172,CHI_NA_WF510_chi146,iv,CN_X_F_CHI_NA_WF510_chi146.iv,CHI,CNm_NA_WF510.def,set layer1.chi 1.46,300,N,A,5.1,,,,,,,,,,,,1.46,,F
-173,CHI_NCA_WF450_chi146,iv,CN_X_F_CHI_NCA_WF450_chi146.iv,CHI,CNm_NCA_WF450.def,set layer2.chi 1.46,300,NC,A,4.5,,,,,,,,,,,,1.46,,F
-174,CHI_NCA_WF450_chi177,iv,CN_X_F_CHI_NCA_WF450_chi177.iv,CHI,CNm_NCA_WF450.def,set layer2.chi 1.77,300,NC,A,4.5,,,,,,,,,,,,1.77,,F
-175,CHI_NCA_WF450_chi210,iv,CN_X_F_CHI_NCA_WF450_chi210.iv,CHI,CNm_NCA_WF450.def,set layer2.chi 2.1,300,NC,A,4.5,,,,,,,,,,,,2.1,,F
-176,CHI_NCA_WF510_chi146,iv,CN_X_F_CHI_NCA_WF510_chi146.iv,CHI,CNm_NCA_WF510.def,set layer2.chi 1.46,300,NC,A,5.1,,,,,,,,,,,,1.46,,F
-177,SEN_CNA_WF450_NimuP,iv,CN_X_F_SEN_CNA_WF450_NimuP.iv,SEN,CNm_CNA_WF450_NimuP1e-2.def,,300,CN,A,4.5,,,,,,,,,,,,,NiOx mup 1e-2,F
-178,EB_CNA_WF510,eb,CN_X_B_EB_CNA_WF510.eb,EB,CNd_CNA_WF510.def,,300,CN,A,5.1,,,,,,,,,,,,,,B
-179,EB_C_WF510,eb,CN_X_B_EB_C_WF510.eb,EB,CNd_C_WF510.def,,300,C,A,5.1,,,,,,,,,,,,,,B
-180,EB_NB_WF510,eb,CN_X_B_EB_NB_WF510.eb,EB,CNd_NB_WF510.def,,300,N,B,5.1,,,,,,,,,,,,,,B
-181,EB_NCB_WF510,eb,CN_X_B_EB_NCB_WF510.eb,EB,CNd_NCB_WF510.def,,300,NC,B,5.1,,,,,,,,,,,,,,B
-182,EB_0_WF510,eb,CN_X_B_EB_0_WF510.eb,EB,CNd_0_WF510.def,,300,0,A,5.1,,,,,,,,,,,,,,B
-183,EB_CNA_WF450,eb,CN_X_B_EB_CNA_WF450.eb,EB,CNd_CNA_WF450.def,,300,CN,A,4.5,,,,,,,,,,,,,,B
-184,EB_C_WF450,eb,CN_X_B_EB_C_WF450.eb,EB,CNd_C_WF450.def,,300,C,A,4.5,,,,,,,,,,,,,,B
-185,EB_NB_WF450,eb,CN_X_B_EB_NB_WF450.eb,EB,CNd_NB_WF450.def,,300,N,B,4.5,,,,,,,,,,,,,,B
-186,EB_NCB_WF450,eb,CN_X_B_EB_NCB_WF450.eb,EB,CNd_NCB_WF450.def,,300,NC,B,4.5,,,,,,,,,,,,,,B
-187,EB_0_WF450,eb,CN_X_B_EB_0_WF450.eb,EB,CNd_0_WF450.def,,300,0,A,4.5,,,,,,,,,,,,,,B
-188,WF_C_WF400,iv,CN_X_D_WF_C_WF400.iv,WF,CNm_C_WF400.def,,300,C,A,4.0,,,,,,,,,,,,,,D
-189,WF_C_WF410,iv,CN_X_D_WF_C_WF410.iv,WF,CNm_C_WF410.def,,300,C,A,4.1,,,,,,,,,,,,,,D
-190,WF_C_WF430,iv,CN_X_D_WF_C_WF430.iv,WF,CNm_C_WF430.def,,300,C,A,4.3,,,,,,,,,,,,,,D
-191,WF_NB_WF400,iv,CN_X_D_WF_NB_WF400.iv,WF,CNm_NB_WF400.def,,300,N,B,4.0,,,,,,,,,,,,,,D
-192,WF_NB_WF410,iv,CN_X_D_WF_NB_WF410.iv,WF,CNm_NB_WF410.def,,300,N,B,4.1,,,,,,,,,,,,,,D
-193,WF_NB_WF420,iv,CN_X_D_WF_NB_WF420.iv,WF,CNm_NB_WF420.def,,300,N,B,4.2,,,,,,,,,,,,,,D
-194,WF_NB_WF430,iv,CN_X_D_WF_NB_WF430.iv,WF,CNm_NB_WF430.def,,300,N,B,4.3,,,,,,,,,,,,,,D
-195,WF_CNA_WF400,iv,CN_X_D_WF_CNA_WF400.iv,WF,CNm_CNA_WF400.def,,300,CN,A,4.0,,,,,,,,,,,,,,D
-196,WF_CNA_WF410,iv,CN_X_D_WF_CNA_WF410.iv,WF,CNm_CNA_WF410.def,,300,CN,A,4.1,,,,,,,,,,,,,,D
-197,WF_CNA_WF420,iv,CN_X_D_WF_CNA_WF420.iv,WF,CNm_CNA_WF420.def,,300,CN,A,4.2,,,,,,,,,,,,,,D
-198,WF_CNA_WF440,iv,CN_X_D_WF_CNA_WF440.iv,WF,CNm_CNA_WF440.def,,300,CN,A,4.4,,,,,,,,,,,,,,D
-199,WF_CNB_WF400,iv,CN_X_D_WF_CNB_WF400.iv,WF,CNm_CNB_WF400.def,,300,CN,B,4.0,,,,,,,,,,,,,,D
-200,WF_CNB_WF410,iv,CN_X_D_WF_CNB_WF410.iv,WF,CNm_CNB_WF410.def,,300,CN,B,4.1,,,,,,,,,,,,,,D
-201,WF_CNB_WF420,iv,CN_X_D_WF_CNB_WF420.iv,WF,CNm_CNB_WF420.def,,300,CN,B,4.2,,,,,,,,,,,,,,D
-202,WF_CNB_WF430,iv,CN_X_D_WF_CNB_WF430.iv,WF,CNm_CNB_WF430.def,,300,CN,B,4.3,,,,,,,,,,,,,,D
-203,WF_NCB_WF400,iv,CN_X_D_WF_NCB_WF400.iv,WF,CNm_NCB_WF400.def,,300,NC,B,4.0,,,,,,,,,,,,,,D
-204,WF_NCB_WF410,iv,CN_X_D_WF_NCB_WF410.iv,WF,CNm_NCB_WF410.def,,300,NC,B,4.1,,,,,,,,,,,,,,D
-205,WF_NCB_WF420,iv,CN_X_D_WF_NCB_WF420.iv,WF,CNm_NCB_WF420.def,,300,NC,B,4.2,,,,,,,,,,,,,,D
-206,WF_NCB_WF430,iv,CN_X_D_WF_NCB_WF430.iv,WF,CNm_NCB_WF430.def,,300,NC,B,4.3,,,,,,,,,,,,,,D
-207,TR_CNA_WF420_C010,iv,CN_X_D_TR_CNA_WF420_C010.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.01 ; set layer1.thickness 0.09,300,CN,A,4.2,10,90,,,,,,,,,,,,D
-208,TR_CNA_WF420_C025,iv,CN_X_D_TR_CNA_WF420_C025.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.025 ; set layer1.thickness 0.075,300,CN,A,4.2,25,75,,,,,,,,,,,,D
-209,TR_CNA_WF420_C050,iv,CN_X_D_TR_CNA_WF420_C050.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.05 ; set layer1.thickness 0.05,300,CN,A,4.2,50,50,,,,,,,,,,,,D
-210,TR_CNA_WF420_C075,iv,CN_X_D_TR_CNA_WF420_C075.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.075 ; set layer1.thickness 0.025,300,CN,A,4.2,75,25,,,,,,,,,,,,D
-211,TR_CNA_WF420_C090,iv,CN_X_D_TR_CNA_WF420_C090.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.09 ; set layer1.thickness 0.01,300,CN,A,4.2,90,10,,,,,,,,,,,,D
-212,TR_CNA_WF440_C010,iv,CN_X_D_TR_CNA_WF440_C010.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.01 ; set layer1.thickness 0.09,300,CN,A,4.4,10,90,,,,,,,,,,,,D
-213,TR_CNA_WF440_C025,iv,CN_X_D_TR_CNA_WF440_C025.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.025 ; set layer1.thickness 0.075,300,CN,A,4.4,25,75,,,,,,,,,,,,D
-214,TR_CNA_WF440_C050,iv,CN_X_D_TR_CNA_WF440_C050.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.05 ; set layer1.thickness 0.05,300,CN,A,4.4,50,50,,,,,,,,,,,,D
-215,TR_CNA_WF440_C075,iv,CN_X_D_TR_CNA_WF440_C075.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.075 ; set layer1.thickness 0.025,300,CN,A,4.4,75,25,,,,,,,,,,,,D
-216,TR_CNA_WF440_C090,iv,CN_X_D_TR_CNA_WF440_C090.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.09 ; set layer1.thickness 0.01,300,CN,A,4.4,90,10,,,,,,,,,,,,D
-217,TR_NCB_WF420_C010,iv,CN_X_D_TR_NCB_WF420_C010.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.01 ; set layer2.thickness 0.09,300,NC,B,4.2,10,90,,,,,,,,,,,,D
-218,TR_NCB_WF420_C025,iv,CN_X_D_TR_NCB_WF420_C025.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.025 ; set layer2.thickness 0.075,300,NC,B,4.2,25,75,,,,,,,,,,,,D
-219,TR_NCB_WF420_C050,iv,CN_X_D_TR_NCB_WF420_C050.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.05 ; set layer2.thickness 0.05,300,NC,B,4.2,50,50,,,,,,,,,,,,D
-220,TR_NCB_WF420_C075,iv,CN_X_D_TR_NCB_WF420_C075.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.075 ; set layer2.thickness 0.025,300,NC,B,4.2,75,25,,,,,,,,,,,,D
-221,TR_NCB_WF420_C090,iv,CN_X_D_TR_NCB_WF420_C090.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.09 ; set layer2.thickness 0.01,300,NC,B,4.2,90,10,,,,,,,,,,,,D
-222,TR_NCB_WF440_C050,iv,CN_X_D_TR_NCB_WF440_C050.iv,TR,CNm_NCB_WF440.def,set layer1.thickness 0.05 ; set layer2.thickness 0.05,300,NC,B,4.4,50,50,,,,,,,,,,,,D
-223,TR_NCB_WF440_C075,iv,CN_X_D_TR_NCB_WF440_C075.iv,TR,CNm_NCB_WF440.def,set layer1.thickness 0.075 ; set layer2.thickness 0.025,300,NC,B,4.4,75,25,,,,,,,,,,,,D
-224,TS_C_WF450_d100,iv,CN_X_D_TS_C_WF450_d100.iv,TS,CNm_C_WF450.def,set layer1.thickness 0.1,300,C,A,4.5,100,,,,,,,,,,,,,D
-225,NA_CNA_WF450_C19_N15,iv,CN_X_D_NA_CNA_WF450_C19_N15.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+19 ; set layer1.na 1E+15,300,CN,A,4.5,,,1e+19,1000000000000000.0,,,,,,,,,,D
-226,NA_CNA_WF450_C19_N18,iv,CN_X_D_NA_CNA_WF450_C19_N18.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+19 ; set layer1.na 1E+18,300,CN,A,4.5,,,1e+19,1e+18,,,,,,,,,,D
-227,NA_CNA_WF450_C20_N15,iv,CN_X_D_NA_CNA_WF450_C20_N15.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+15,300,CN,A,4.5,,,1e+20,1000000000000000.0,,,,,,,,,,D
-228,NA_CNA_WF450_C20_N17,iv,CN_X_D_NA_CNA_WF450_C20_N17.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+17,300,CN,A,4.5,,,1e+20,1e+17,,,,,,,,,,D
-229,NA_CNA_WF450_C20_N18,iv,CN_X_D_NA_CNA_WF450_C20_N18.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+18,300,CN,A,4.5,,,1e+20,1e+18,,,,,,,,,,D
-230,NA_CNA_WF450_C20_N19,iv,CN_X_D_NA_CNA_WF450_C20_N19.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+19,300,CN,A,4.5,,,1e+20,1e+19,,,,,,,,,,D
-231,NA_NCB_WF450_C15_N20,iv,CN_X_D_NA_NCB_WF450_C15_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+15 ; set layer2.na 1E+20,300,NC,B,4.5,,,1000000000000000.0,1e+20,,,,,,,,,,D
-232,NA_NCB_WF450_C16_N20,iv,CN_X_D_NA_NCB_WF450_C16_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+16 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+16,1e+20,,,,,,,,,,D
-233,NA_NCB_WF450_C17_N20,iv,CN_X_D_NA_NCB_WF450_C17_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+17 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+17,1e+20,,,,,,,,,,D
-234,NA_NCB_WF450_C19_N16,iv,CN_X_D_NA_NCB_WF450_C19_N16.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+19 ; set layer2.na 1E+16,300,NC,B,4.5,,,1e+19,1e+16,,,,,,,,,,D
-235,NA_NCB_WF450_C19_N20,iv,CN_X_D_NA_NCB_WF450_C19_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+19 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+19,1e+20,,,,,,,,,,D
-236,NA_NCB_WF450_C20_N14,iv,CN_X_D_NA_NCB_WF450_C20_N14.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+14,300,NC,B,4.5,,,1e+20,100000000000000.0,,,,,,,,,,D
-237,NA_NCB_WF450_C20_N15,iv,CN_X_D_NA_NCB_WF450_C20_N15.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+15,300,NC,B,4.5,,,1e+20,1000000000000000.0,,,,,,,,,,D
-238,NA_NCB_WF450_C20_N16,iv,CN_X_D_NA_NCB_WF450_C20_N16.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+16,300,NC,B,4.5,,,1e+20,1e+16,,,,,,,,,,D
-239,NA_NCB_WF450_C20_N17,iv,CN_X_D_NA_NCB_WF450_C20_N17.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+17,300,NC,B,4.5,,,1e+20,1e+17,,,,,,,,,,D
-240,NA_NCB_WF450_C20_N18,iv,CN_X_D_NA_NCB_WF450_C20_N18.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+18,300,NC,B,4.5,,,1e+20,1e+18,,,,,,,,,,D
-241,NA_NCB_WF450_C20_N19,iv,CN_X_D_NA_NCB_WF450_C20_N19.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+19,300,NC,B,4.5,,,1e+20,1e+19,,,,,,,,,,D
-242,NA_NCB_WF450_C20_N20,iv,CN_X_D_NA_NCB_WF450_C20_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+20,1e+20,,,,,,,,,,D
-243,NW_C_WF400_NA17,iv,CN_X_D_NW_C_WF400_NA17.iv,NW,CNm_C_WF400.def,set layer1.na 1E+17,300,C,A,4.0,,,,,1e+17,Cu2O,,,,,,,,D
-244,NW_C_WF400_NA19,iv,CN_X_D_NW_C_WF400_NA19.iv,NW,CNm_C_WF400.def,set layer1.na 1E+19,300,C,A,4.0,,,,,1e+19,Cu2O,,,,,,,,D
-245,NW_C_WF400_NA20,iv,CN_X_D_NW_C_WF400_NA20.iv,NW,CNm_C_WF400.def,set layer1.na 1E+20,300,C,A,4.0,,,,,1e+20,Cu2O,,,,,,,,D
-246,NW_C_WF410_NA17,iv,CN_X_D_NW_C_WF410_NA17.iv,NW,CNm_C_WF410.def,set layer1.na 1E+17,300,C,A,4.1,,,,,1e+17,Cu2O,,,,,,,,D
-247,NW_C_WF410_NA19,iv,CN_X_D_NW_C_WF410_NA19.iv,NW,CNm_C_WF410.def,set layer1.na 1E+19,300,C,A,4.1,,,,,1e+19,Cu2O,,,,,,,,D
-248,NW_C_WF410_NA20,iv,CN_X_D_NW_C_WF410_NA20.iv,NW,CNm_C_WF410.def,set layer1.na 1E+20,300,C,A,4.1,,,,,1e+20,Cu2O,,,,,,,,D
-249,NW_C_WF420_NA17,iv,CN_X_D_NW_C_WF420_NA17.iv,NW,CNm_C_WF420.def,set layer1.na 1E+17,300,C,A,4.2,,,,,1e+17,Cu2O,,,,,,,,D
-250,NW_C_WF420_NA19,iv,CN_X_D_NW_C_WF420_NA19.iv,NW,CNm_C_WF420.def,set layer1.na 1E+19,300,C,A,4.2,,,,,1e+19,Cu2O,,,,,,,,D
-251,NW_C_WF420_NA20,iv,CN_X_D_NW_C_WF420_NA20.iv,NW,CNm_C_WF420.def,set layer1.na 1E+20,300,C,A,4.2,,,,,1e+20,Cu2O,,,,,,,,D
-252,NW_C_WF430_NA17,iv,CN_X_D_NW_C_WF430_NA17.iv,NW,CNm_C_WF430.def,set layer1.na 1E+17,300,C,A,4.3,,,,,1e+17,Cu2O,,,,,,,,D
-253,NW_C_WF430_NA19,iv,CN_X_D_NW_C_WF430_NA19.iv,NW,CNm_C_WF430.def,set layer1.na 1E+19,300,C,A,4.3,,,,,1e+19,Cu2O,,,,,,,,D
-254,NW_C_WF430_NA20,iv,CN_X_D_NW_C_WF430_NA20.iv,NW,CNm_C_WF430.def,set layer1.na 1E+20,300,C,A,4.3,,,,,1e+20,Cu2O,,,,,,,,D
-255,NW_C_WF440_NA17,iv,CN_X_D_NW_C_WF440_NA17.iv,NW,CNm_C_WF440.def,set layer1.na 1E+17,300,C,A,4.4,,,,,1e+17,Cu2O,,,,,,,,D
-256,NW_C_WF440_NA19,iv,CN_X_D_NW_C_WF440_NA19.iv,NW,CNm_C_WF440.def,set layer1.na 1E+19,300,C,A,4.4,,,,,1e+19,Cu2O,,,,,,,,D
-257,NW_C_WF440_NA20,iv,CN_X_D_NW_C_WF440_NA20.iv,NW,CNm_C_WF440.def,set layer1.na 1E+20,300,C,A,4.4,,,,,1e+20,Cu2O,,,,,,,,D
-258,NW_C_WF450_NA19,iv,CN_X_D_NW_C_WF450_NA19.iv,NW,CNm_C_WF450.def,set layer1.na 1E+19,300,C,A,4.5,,,,,1e+19,Cu2O,,,,,,,,D
-259,NW_C_WF450_NA20,iv,CN_X_D_NW_C_WF450_NA20.iv,NW,CNm_C_WF450.def,set layer1.na 1E+20,300,C,A,4.5,,,,,1e+20,Cu2O,,,,,,,,D
-260,NW_C_WF460_NA20,iv,CN_X_D_NW_C_WF460_NA20.iv,NW,CNm_C_WF460.def,set layer1.na 1E+20,300,C,A,4.6,,,,,1e+20,Cu2O,,,,,,,,D
-261,NW_NB_WF400_NA19,iv,CN_X_D_NW_NB_WF400_NA19.iv,NW,CNm_NB_WF400.def,set layer1.na 1E+19,300,N,B,4.0,,,,,1e+19,NiOx,,,,,,,,D
-262,NW_NB_WF400_NA20,iv,CN_X_D_NW_NB_WF400_NA20.iv,NW,CNm_NB_WF400.def,set layer1.na 1E+20,300,N,B,4.0,,,,,1e+20,NiOx,,,,,,,,D
-263,NW_NB_WF410_NA19,iv,CN_X_D_NW_NB_WF410_NA19.iv,NW,CNm_NB_WF410.def,set layer1.na 1E+19,300,N,B,4.1,,,,,1e+19,NiOx,,,,,,,,D
-264,NW_NB_WF410_NA20,iv,CN_X_D_NW_NB_WF410_NA20.iv,NW,CNm_NB_WF410.def,set layer1.na 1E+20,300,N,B,4.1,,,,,1e+20,NiOx,,,,,,,,D
-265,NW_NB_WF420_NA17,iv,CN_X_D_NW_NB_WF420_NA17.iv,NW,CNm_NB_WF420.def,set layer1.na 1E+17,300,N,B,4.2,,,,,1e+17,NiOx,,,,,,,,D
-266,NW_NB_WF420_NA19,iv,CN_X_D_NW_NB_WF420_NA19.iv,NW,CNm_NB_WF420.def,set layer1.na 1E+19,300,N,B,4.2,,,,,1e+19,NiOx,,,,,,,,D
-267,NW_NB_WF420_NA20,iv,CN_X_D_NW_NB_WF420_NA20.iv,NW,CNm_NB_WF420.def,set layer1.na 1E+20,300,N,B,4.2,,,,,1e+20,NiOx,,,,,,,,D
-268,NW_NB_WF430_NA19,iv,CN_X_D_NW_NB_WF430_NA19.iv,NW,CNm_NB_WF430.def,set layer1.na 1E+19,300,N,B,4.3,,,,,1e+19,NiOx,,,,,,,,D
-269,NW_NB_WF430_NA20,iv,CN_X_D_NW_NB_WF430_NA20.iv,NW,CNm_NB_WF430.def,set layer1.na 1E+20,300,N,B,4.3,,,,,1e+20,NiOx,,,,,,,,D
-270,NW_NB_WF440_NA20,iv,CN_X_D_NW_NB_WF440_NA20.iv,NW,CNm_NB_WF440.def,set layer1.na 1E+20,300,N,B,4.4,,,,,1e+20,NiOx,,,,,,,,D
-271,NW_CNA_WF400_NA16,iv,CN_X_D_NW_CNA_WF400_NA16.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+16,300,CN,A,4.0,,,,,1e+16,NiOx,,,,,,,,D
-272,NW_CNA_WF400_NA17,iv,CN_X_D_NW_CNA_WF400_NA17.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+17,300,CN,A,4.0,,,,,1e+17,NiOx,,,,,,,,D
-273,NW_CNA_WF400_NA19,iv,CN_X_D_NW_CNA_WF400_NA19.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+19,300,CN,A,4.0,,,,,1e+19,NiOx,,,,,,,,D
-274,NW_CNA_WF400_NA20,iv,CN_X_D_NW_CNA_WF400_NA20.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+20,300,CN,A,4.0,,,,,1e+20,NiOx,,,,,,,,D
-275,NW_CNA_WF410_NA16,iv,CN_X_D_NW_CNA_WF410_NA16.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+16,300,CN,A,4.1,,,,,1e+16,NiOx,,,,,,,,D
-276,NW_CNA_WF410_NA17,iv,CN_X_D_NW_CNA_WF410_NA17.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+17,300,CN,A,4.1,,,,,1e+17,NiOx,,,,,,,,D
-277,NW_CNA_WF410_NA19,iv,CN_X_D_NW_CNA_WF410_NA19.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+19,300,CN,A,4.1,,,,,1e+19,NiOx,,,,,,,,D
-278,NW_CNA_WF410_NA20,iv,CN_X_D_NW_CNA_WF410_NA20.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+20,300,CN,A,4.1,,,,,1e+20,NiOx,,,,,,,,D
-279,NW_CNA_WF420_NA16,iv,CN_X_D_NW_CNA_WF420_NA16.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+16,300,CN,A,4.2,,,,,1e+16,NiOx,,,,,,,,D
-280,NW_CNA_WF420_NA17,iv,CN_X_D_NW_CNA_WF420_NA17.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+17,300,CN,A,4.2,,,,,1e+17,NiOx,,,,,,,,D
-281,NW_CNA_WF420_NA19,iv,CN_X_D_NW_CNA_WF420_NA19.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+19,300,CN,A,4.2,,,,,1e+19,NiOx,,,,,,,,D
-282,NW_CNA_WF420_NA20,iv,CN_X_D_NW_CNA_WF420_NA20.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+20,300,CN,A,4.2,,,,,1e+20,NiOx,,,,,,,,D
-283,NW_CNA_WF430_NA16,iv,CN_X_D_NW_CNA_WF430_NA16.iv,NW,CNm_CNA_WF430.def,set layer1.na 1E+16,300,CN,A,4.3,,,,,1e+16,NiOx,,,,,,,,D
-284,NW_CNA_WF430_NA17,iv,CN_X_D_NW_CNA_WF430_NA17.iv,NW,CNm_CNA_WF430.def,set layer1.na 1E+17,300,CN,A,4.3,,,,,1e+17,NiOx,,,,,,,,D
-285,NW_CNA_WF430_NA20,iv,CN_X_D_NW_CNA_WF430_NA20.iv,NW,CNm_CNA_WF430.def,set layer1.na 1E+20,300,CN,A,4.3,,,,,1e+20,NiOx,,,,,,,,D
-286,NW_CNB_WF400_NA16,iv,CN_X_D_NW_CNB_WF400_NA16.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+16,300,CN,B,4.0,,,,,1e+16,NiOx,,,,,,,,D
-287,NW_CNB_WF400_NA17,iv,CN_X_D_NW_CNB_WF400_NA17.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+17,300,CN,B,4.0,,,,,1e+17,NiOx,,,,,,,,D
-288,NW_CNB_WF400_NA19,iv,CN_X_D_NW_CNB_WF400_NA19.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+19,300,CN,B,4.0,,,,,1e+19,NiOx,,,,,,,,D
-289,NW_CNB_WF400_NA20,iv,CN_X_D_NW_CNB_WF400_NA20.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+20,300,CN,B,4.0,,,,,1e+20,NiOx,,,,,,,,D
-290,NW_CNB_WF410_NA16,iv,CN_X_D_NW_CNB_WF410_NA16.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+16,300,CN,B,4.1,,,,,1e+16,NiOx,,,,,,,,D
-291,NW_CNB_WF410_NA17,iv,CN_X_D_NW_CNB_WF410_NA17.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+17,300,CN,B,4.1,,,,,1e+17,NiOx,,,,,,,,D
-292,NW_CNB_WF410_NA19,iv,CN_X_D_NW_CNB_WF410_NA19.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+19,300,CN,B,4.1,,,,,1e+19,NiOx,,,,,,,,D
-293,NW_CNB_WF410_NA20,iv,CN_X_D_NW_CNB_WF410_NA20.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+20,300,CN,B,4.1,,,,,1e+20,NiOx,,,,,,,,D
-294,NW_CNB_WF420_NA17,iv,CN_X_D_NW_CNB_WF420_NA17.iv,NW,CNm_CNB_WF420.def,set layer1.na 1E+17,300,CN,B,4.2,,,,,1e+17,NiOx,,,,,,,,D
-295,NW_CNB_WF420_NA19,iv,CN_X_D_NW_CNB_WF420_NA19.iv,NW,CNm_CNB_WF420.def,set layer1.na 1E+19,300,CN,B,4.2,,,,,1e+19,NiOx,,,,,,,,D
-296,NW_CNB_WF420_NA20,iv,CN_X_D_NW_CNB_WF420_NA20.iv,NW,CNm_CNB_WF420.def,set layer1.na 1E+20,300,CN,B,4.2,,,,,1e+20,NiOx,,,,,,,,D
-297,NW_CNB_WF430_NA17,iv,CN_X_D_NW_CNB_WF430_NA17.iv,NW,CNm_CNB_WF430.def,set layer1.na 1E+17,300,CN,B,4.3,,,,,1e+17,NiOx,,,,,,,,D
-298,NW_CNB_WF430_NA19,iv,CN_X_D_NW_CNB_WF430_NA19.iv,NW,CNm_CNB_WF430.def,set layer1.na 1E+19,300,CN,B,4.3,,,,,1e+19,NiOx,,,,,,,,D
-299,NW_CNB_WF430_NA20,iv,CN_X_D_NW_CNB_WF430_NA20.iv,NW,CNm_CNB_WF430.def,set layer1.na 1E+20,300,CN,B,4.3,,,,,1e+20,NiOx,,,,,,,,D
-300,NW_CNB_WF440_NA19,iv,CN_X_D_NW_CNB_WF440_NA19.iv,NW,CNm_CNB_WF440.def,set layer1.na 1E+19,300,CN,B,4.4,,,,,1e+19,NiOx,,,,,,,,D
-301,NW_CNB_WF440_NA20,iv,CN_X_D_NW_CNB_WF440_NA20.iv,NW,CNm_CNB_WF440.def,set layer1.na 1E+20,300,CN,B,4.4,,,,,1e+20,NiOx,,,,,,,,D
-302,NW_NCB_WF400_NA16,iv,CN_X_D_NW_NCB_WF400_NA16.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+16,300,NC,B,4.0,,,,,1e+16,Cu2O,,,,,,,,D
-303,NW_NCB_WF400_NA17,iv,CN_X_D_NW_NCB_WF400_NA17.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+17,300,NC,B,4.0,,,,,1e+17,Cu2O,,,,,,,,D
-304,NW_NCB_WF400_NA19,iv,CN_X_D_NW_NCB_WF400_NA19.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+19,300,NC,B,4.0,,,,,1e+19,Cu2O,,,,,,,,D
-305,NW_NCB_WF400_NA20,iv,CN_X_D_NW_NCB_WF400_NA20.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+20,300,NC,B,4.0,,,,,1e+20,Cu2O,,,,,,,,D
-306,NW_NCB_WF410_NA16,iv,CN_X_D_NW_NCB_WF410_NA16.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+16,300,NC,B,4.1,,,,,1e+16,Cu2O,,,,,,,,D
-307,NW_NCB_WF410_NA17,iv,CN_X_D_NW_NCB_WF410_NA17.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+17,300,NC,B,4.1,,,,,1e+17,Cu2O,,,,,,,,D
-308,NW_NCB_WF410_NA19,iv,CN_X_D_NW_NCB_WF410_NA19.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+19,300,NC,B,4.1,,,,,1e+19,Cu2O,,,,,,,,D
-309,NW_NCB_WF410_NA20,iv,CN_X_D_NW_NCB_WF410_NA20.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+20,300,NC,B,4.1,,,,,1e+20,Cu2O,,,,,,,,D
-310,NW_NCB_WF420_NA16,iv,CN_X_D_NW_NCB_WF420_NA16.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+16,300,NC,B,4.2,,,,,1e+16,Cu2O,,,,,,,,D
-311,NW_NCB_WF420_NA17,iv,CN_X_D_NW_NCB_WF420_NA17.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+17,300,NC,B,4.2,,,,,1e+17,Cu2O,,,,,,,,D
-312,NW_NCB_WF420_NA19,iv,CN_X_D_NW_NCB_WF420_NA19.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+19,300,NC,B,4.2,,,,,1e+19,Cu2O,,,,,,,,D
-313,NW_NCB_WF420_NA20,iv,CN_X_D_NW_NCB_WF420_NA20.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+20,300,NC,B,4.2,,,,,1e+20,Cu2O,,,,,,,,D
-314,NW_NCB_WF430_NA17,iv,CN_X_D_NW_NCB_WF430_NA17.iv,NW,CNm_NCB_WF430.def,set layer1.na 1E+17,300,NC,B,4.3,,,,,1e+17,Cu2O,,,,,,,,D
-315,NW_NCB_WF430_NA19,iv,CN_X_D_NW_NCB_WF430_NA19.iv,NW,CNm_NCB_WF430.def,set layer1.na 1E+19,300,NC,B,4.3,,,,,1e+19,Cu2O,,,,,,,,D
-316,NW_NCB_WF430_NA20,iv,CN_X_D_NW_NCB_WF430_NA20.iv,NW,CNm_NCB_WF430.def,set layer1.na 1E+20,300,NC,B,4.3,,,,,1e+20,Cu2O,,,,,,,,D
-317,NW_NCB_WF440_NA19,iv,CN_X_D_NW_NCB_WF440_NA19.iv,NW,CNm_NCB_WF440.def,set layer1.na 1E+19,300,NC,B,4.4,,,,,1e+19,Cu2O,,,,,,,,D
-318,NW_NCB_WF440_NA20,iv,CN_X_D_NW_NCB_WF440_NA20.iv,NW,CNm_NCB_WF440.def,set layer1.na 1E+20,300,NC,B,4.4,,,,,1e+20,Cu2O,,,,,,,,D
-319,NW_NCB_WF450_NA20,iv,CN_X_D_NW_NCB_WF450_NA20.iv,NW,CNm_NCB_WF450.def,set layer1.na 1E+20,300,NC,B,4.5,,,,,1e+20,Cu2O,,,,,,,,D
-320,NW_NCB_WF460_NA20,iv,CN_X_D_NW_NCB_WF460_NA20.iv,NW,CNm_NCB_WF460.def,set layer1.na 1E+20,300,NC,B,4.6,,,,,1e+20,Cu2O,,,,,,,,D
-321,IF_C_WF450_Snback_1,iv,CN_X_D_IF_C_WF450_Snback_1.iv,IF,CNm_C_WF450_Sn1.def,,300,C,A,4.5,,,,,,,back_Sn,,10.0,,,,,D
-322,IFW_CNA_WF400_abs_htl_12,iv,CN_X_D_IFW_CNA_WF400_abs_htl_12.iv,IFW,CNm_CNA_WF400_abs_htl12.def,,300,CN,A,4.0,,,,,,,abs_htl,1000000000000.0,,,,,,D
-323,IFW_CNA_WF410_abs_htl_12,iv,CN_X_D_IFW_CNA_WF410_abs_htl_12.iv,IFW,CNm_CNA_WF410_abs_htl12.def,,300,CN,A,4.1,,,,,,,abs_htl,1000000000000.0,,,,,,D
-324,IFW_CNA_WF420_abs_htl_12,iv,CN_X_D_IFW_CNA_WF420_abs_htl_12.iv,IFW,CNm_CNA_WF420_abs_htl12.def,,300,CN,A,4.2,,,,,,,abs_htl,1000000000000.0,,,,,,D
-325,IFW_CNA_WF440_abs_htl_12,iv,CN_X_D_IFW_CNA_WF440_abs_htl_12.iv,IFW,CNm_CNA_WF440_abs_htl12.def,,300,CN,A,4.4,,,,,,,abs_htl,1000000000000.0,,,,,,D
-326,IFW_CNA_WF400_abs_htl_14,iv,CN_X_D_IFW_CNA_WF400_abs_htl_14.iv,IFW,CNm_CNA_WF400_abs_htl14.def,,300,CN,A,4.0,,,,,,,abs_htl,100000000000000.0,,,,,,D
-327,IFW_CNA_WF410_abs_htl_14,iv,CN_X_D_IFW_CNA_WF410_abs_htl_14.iv,IFW,CNm_CNA_WF410_abs_htl14.def,,300,CN,A,4.1,,,,,,,abs_htl,100000000000000.0,,,,,,D
-328,IFW_CNA_WF420_abs_htl_14,iv,CN_X_D_IFW_CNA_WF420_abs_htl_14.iv,IFW,CNm_CNA_WF420_abs_htl14.def,,300,CN,A,4.2,,,,,,,abs_htl,100000000000000.0,,,,,,D
-329,IFW_CNA_WF430_abs_htl_14,iv,CN_X_D_IFW_CNA_WF430_abs_htl_14.iv,IFW,CNm_CNA_WF430_abs_htl14.def,,300,CN,A,4.3,,,,,,,abs_htl,100000000000000.0,,,,,,D
-330,LI_C_WF450_L050,iv,CN_X_D_LI_C_WF450_L050.iv,LI,CNm_C_WF450_L050.def,,300,C,A,4.5,,,,,,,,,,0.5,,,,D
-331,TT_0_WF450_T280,iv,CN_X_D_TT_0_WF450_T280.iv,TT,CNm_0_WF450.def,,280,0,A,4.5,,,,,,,,,,,,,,D
-332,TT_0_WF510_T280,iv,CN_X_D_TT_0_WF510_T280.iv,TT,CNm_0_WF510.def,,280,0,A,5.1,,,,,,,,,,,,,,D
-333,TT_C_WF450_T280,iv,CN_X_D_TT_C_WF450_T280.iv,TT,CNm_C_WF450.def,,280,C,A,4.5,,,,,,,,,,,,,,D
-334,TT_C_WF510_T280,iv,CN_X_D_TT_C_WF510_T280.iv,TT,CNm_C_WF510.def,,280,C,A,5.1,,,,,,,,,,,,,,D
-335,TT_NA_WF450_T280,iv,CN_X_D_TT_NA_WF450_T280.iv,TT,CNm_NA_WF450.def,,280,N,A,4.5,,,,,,,,,,,,,,D
-336,TT_NA_WF450_T300,iv,CN_X_D_TT_NA_WF450_T300.iv,TT,CNm_NA_WF450.def,,300,N,A,4.5,,,,,,,,,,,,,,D
-337,TT_NA_WF510_T280,iv,CN_X_D_TT_NA_WF510_T280.iv,TT,CNm_NA_WF510.def,,280,N,A,5.1,,,,,,,,,,,,,,D
-338,TT_NA_WF510_T300,iv,CN_X_D_TT_NA_WF510_T300.iv,TT,CNm_NA_WF510.def,,300,N,A,5.1,,,,,,,,,,,,,,D
-339,TT_NB_WF450_T280,iv,CN_X_D_TT_NB_WF450_T280.iv,TT,CNm_NB_WF450.def,,280,N,B,4.5,,,,,,,,,,,,,,D
-340,TT_NB_WF510_T280,iv,CN_X_D_TT_NB_WF510_T280.iv,TT,CNm_NB_WF510.def,,280,N,B,5.1,,,,,,,,,,,,,,D
-341,TT_CNA_WF450_T280,iv,CN_X_D_TT_CNA_WF450_T280.iv,TT,CNm_CNA_WF450.def,,280,CN,A,4.5,,,,,,,,,,,,,,D
-342,TT_CNA_WF510_T280,iv,CN_X_D_TT_CNA_WF510_T280.iv,TT,CNm_CNA_WF510.def,,280,CN,A,5.1,,,,,,,,,,,,,,D
-343,TT_NCA_WF450_T280,iv,CN_X_D_TT_NCA_WF450_T280.iv,TT,CNm_NCA_WF450.def,,280,NC,A,4.5,,,,,,,,,,,,,,D
-344,TT_NCA_WF450_T300,iv,CN_X_D_TT_NCA_WF450_T300.iv,TT,CNm_NCA_WF450.def,,300,NC,A,4.5,,,,,,,,,,,,,,D
-345,TT_NCA_WF510_T280,iv,CN_X_D_TT_NCA_WF510_T280.iv,TT,CNm_NCA_WF510.def,,280,NC,A,5.1,,,,,,,,,,,,,,D
-346,TT_NCA_WF510_T300,iv,CN_X_D_TT_NCA_WF510_T300.iv,TT,CNm_NCA_WF510.def,,300,NC,A,5.1,,,,,,,,,,,,,,D
-347,TT_NCB_WF450_T280,iv,CN_X_D_TT_NCB_WF450_T280.iv,TT,CNm_NCB_WF450.def,,280,NC,B,4.5,,,,,,,,,,,,,,D
-348,TT_NCB_WF510_T280,iv,CN_X_D_TT_NCB_WF510_T280.iv,TT,CNm_NCB_WF510.def,,280,NC,B,5.1,,,,,,,,,,,,,,D
-349,NT_C_WF450_Nt16,iv,CN_X_D_NT_C_WF450_Nt16.iv,NT,CNm_C_WF450.def,set layer2.defect1.ntotal 1E16,300,C,A,4.5,,,,,,,,,,,1e+16,,,D
-350,CHI_NA_WF450_chi146,iv,CN_X_D_CHI_NA_WF450_chi146.iv,CHI,CNm_NA_WF450.def,set layer1.chi 1.46,300,N,A,4.5,,,,,,,,,,,,1.46,,D
-351,CHI_NA_WF450_chi177,iv,CN_X_D_CHI_NA_WF450_chi177.iv,CHI,CNm_NA_WF450.def,set layer1.chi 1.77,300,N,A,4.5,,,,,,,,,,,,1.77,,D
-352,CHI_NA_WF450_chi190,iv,CN_X_D_CHI_NA_WF450_chi190.iv,CHI,CNm_NA_WF450.def,set layer1.chi 1.9,300,N,A,4.5,,,,,,,,,,,,1.9,,D
-353,CHI_NA_WF450_chi210,iv,CN_X_D_CHI_NA_WF450_chi210.iv,CHI,CNm_NA_WF450.def,set layer1.chi 2.1,300,N,A,4.5,,,,,,,,,,,,2.1,,D
-354,CHI_NA_WF510_chi146,iv,CN_X_D_CHI_NA_WF510_chi146.iv,CHI,CNm_NA_WF510.def,set layer1.chi 1.46,300,N,A,5.1,,,,,,,,,,,,1.46,,D
-355,CHI_NCA_WF450_chi146,iv,CN_X_D_CHI_NCA_WF450_chi146.iv,CHI,CNm_NCA_WF450.def,set layer2.chi 1.46,300,NC,A,4.5,,,,,,,,,,,,1.46,,D
-356,CHI_NCA_WF450_chi177,iv,CN_X_D_CHI_NCA_WF450_chi177.iv,CHI,CNm_NCA_WF450.def,set layer2.chi 1.77,300,NC,A,4.5,,,,,,,,,,,,1.77,,D
-357,CHI_NCA_WF450_chi210,iv,CN_X_D_CHI_NCA_WF450_chi210.iv,CHI,CNm_NCA_WF450.def,set layer2.chi 2.1,300,NC,A,4.5,,,,,,,,,,,,2.1,,D
-358,CHI_NCA_WF510_chi146,iv,CN_X_D_CHI_NCA_WF510_chi146.iv,CHI,CNm_NCA_WF510.def,set layer2.chi 1.46,300,NC,A,5.1,,,,,,,,,,,,1.46,,D
-359,SEN_CNA_WF450_NimuP,iv,CN_X_D_SEN_CNA_WF450_NimuP.iv,SEN,CNm_CNA_WF450_NimuP1e-2.def,,300,CN,A,4.5,,,,,,,,,,,,,NiOx mup 1e-2,D
-360,QE_CNA_WF450,qe,CN_X_Q_QE_CNA_WF450.qe,QE,CNd_CNA_WF450.def,,300,CN,A,4.5,,,,,,,,,,,,,,Q
-361,QE_C_WF450,qe,CN_X_Q_QE_C_WF450.qe,QE,CNd_C_WF450.def,,300,C,A,4.5,,,,,,,,,,,,,,Q
-362,QE_NB_WF450,qe,CN_X_Q_QE_NB_WF450.qe,QE,CNd_NB_WF450.def,,300,N,B,4.5,,,,,,,,,,,,,,Q
-363,QE_NCB_WF450,qe,CN_X_Q_QE_NCB_WF450.qe,QE,CNd_NCB_WF450.def,,300,NC,B,4.5,,,,,,,,,,,,,,Q
-364,QE_0_WF450,qe,CN_X_Q_QE_0_WF450.qe,QE,CNd_0_WF450.def,,300,0,A,4.5,,,,,,,,,,,,,,Q
+1,WF_C_WF400,iv,CN_X_F_WF_C_WF400.iv,WF,CNm_C_WF400.def,,300,C,A,4.0,,,,,,,,,,,,,,F
+2,WF_C_WF410,iv,CN_X_F_WF_C_WF410.iv,WF,CNm_C_WF410.def,,300,C,A,4.1,,,,,,,,,,,,,,F
+3,WF_C_WF430,iv,CN_X_F_WF_C_WF430.iv,WF,CNm_C_WF430.def,,300,C,A,4.3,,,,,,,,,,,,,,F
+4,WF_NB_WF400,iv,CN_X_F_WF_NB_WF400.iv,WF,CNm_NB_WF400.def,,300,N,B,4.0,,,,,,,,,,,,,,F
+5,WF_NB_WF410,iv,CN_X_F_WF_NB_WF410.iv,WF,CNm_NB_WF410.def,,300,N,B,4.1,,,,,,,,,,,,,,F
+6,WF_NB_WF420,iv,CN_X_F_WF_NB_WF420.iv,WF,CNm_NB_WF420.def,,300,N,B,4.2,,,,,,,,,,,,,,F
+7,WF_NB_WF430,iv,CN_X_F_WF_NB_WF430.iv,WF,CNm_NB_WF430.def,,300,N,B,4.3,,,,,,,,,,,,,,F
+8,WF_CNA_WF400,iv,CN_X_F_WF_CNA_WF400.iv,WF,CNm_CNA_WF400.def,,300,CN,A,4.0,,,,,,,,,,,,,,F
+9,WF_CNA_WF410,iv,CN_X_F_WF_CNA_WF410.iv,WF,CNm_CNA_WF410.def,,300,CN,A,4.1,,,,,,,,,,,,,,F
+10,WF_CNA_WF420,iv,CN_X_F_WF_CNA_WF420.iv,WF,CNm_CNA_WF420.def,,300,CN,A,4.2,,,,,,,,,,,,,,F
+11,WF_CNA_WF440,iv,CN_X_F_WF_CNA_WF440.iv,WF,CNm_CNA_WF440.def,,300,CN,A,4.4,,,,,,,,,,,,,,F
+12,WF_CNB_WF400,iv,CN_X_F_WF_CNB_WF400.iv,WF,CNm_CNB_WF400.def,,300,CN,B,4.0,,,,,,,,,,,,,,F
+13,WF_CNB_WF410,iv,CN_X_F_WF_CNB_WF410.iv,WF,CNm_CNB_WF410.def,,300,CN,B,4.1,,,,,,,,,,,,,,F
+14,WF_CNB_WF420,iv,CN_X_F_WF_CNB_WF420.iv,WF,CNm_CNB_WF420.def,,300,CN,B,4.2,,,,,,,,,,,,,,F
+15,WF_CNB_WF430,iv,CN_X_F_WF_CNB_WF430.iv,WF,CNm_CNB_WF430.def,,300,CN,B,4.3,,,,,,,,,,,,,,F
+16,WF_NCB_WF400,iv,CN_X_F_WF_NCB_WF400.iv,WF,CNm_NCB_WF400.def,,300,NC,B,4.0,,,,,,,,,,,,,,F
+17,WF_NCB_WF410,iv,CN_X_F_WF_NCB_WF410.iv,WF,CNm_NCB_WF410.def,,300,NC,B,4.1,,,,,,,,,,,,,,F
+18,WF_NCB_WF420,iv,CN_X_F_WF_NCB_WF420.iv,WF,CNm_NCB_WF420.def,,300,NC,B,4.2,,,,,,,,,,,,,,F
+19,WF_NCB_WF430,iv,CN_X_F_WF_NCB_WF430.iv,WF,CNm_NCB_WF430.def,,300,NC,B,4.3,,,,,,,,,,,,,,F
+20,TR_CNA_WF420_C010,iv,CN_X_F_TR_CNA_WF420_C010.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.01 ; set layer1.thickness 0.09,300,CN,A,4.2,10,90,,,,,,,,,,,,F
+21,TR_CNA_WF420_C025,iv,CN_X_F_TR_CNA_WF420_C025.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.025 ; set layer1.thickness 0.075,300,CN,A,4.2,25,75,,,,,,,,,,,,F
+22,TR_CNA_WF420_C050,iv,CN_X_F_TR_CNA_WF420_C050.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.05 ; set layer1.thickness 0.05,300,CN,A,4.2,50,50,,,,,,,,,,,,F
+23,TR_CNA_WF420_C075,iv,CN_X_F_TR_CNA_WF420_C075.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.075 ; set layer1.thickness 0.025,300,CN,A,4.2,75,25,,,,,,,,,,,,F
+24,TR_CNA_WF420_C090,iv,CN_X_F_TR_CNA_WF420_C090.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.09 ; set layer1.thickness 0.01,300,CN,A,4.2,90,10,,,,,,,,,,,,F
+25,TR_CNA_WF440_C010,iv,CN_X_F_TR_CNA_WF440_C010.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.01 ; set layer1.thickness 0.09,300,CN,A,4.4,10,90,,,,,,,,,,,,F
+26,TR_CNA_WF440_C025,iv,CN_X_F_TR_CNA_WF440_C025.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.025 ; set layer1.thickness 0.075,300,CN,A,4.4,25,75,,,,,,,,,,,,F
+27,TR_CNA_WF440_C050,iv,CN_X_F_TR_CNA_WF440_C050.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.05 ; set layer1.thickness 0.05,300,CN,A,4.4,50,50,,,,,,,,,,,,F
+28,TR_CNA_WF440_C075,iv,CN_X_F_TR_CNA_WF440_C075.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.075 ; set layer1.thickness 0.025,300,CN,A,4.4,75,25,,,,,,,,,,,,F
+29,TR_CNA_WF440_C090,iv,CN_X_F_TR_CNA_WF440_C090.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.09 ; set layer1.thickness 0.01,300,CN,A,4.4,90,10,,,,,,,,,,,,F
+30,TR_NCB_WF420_C010,iv,CN_X_F_TR_NCB_WF420_C010.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.01 ; set layer2.thickness 0.09,300,NC,B,4.2,10,90,,,,,,,,,,,,F
+31,TR_NCB_WF420_C025,iv,CN_X_F_TR_NCB_WF420_C025.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.025 ; set layer2.thickness 0.075,300,NC,B,4.2,25,75,,,,,,,,,,,,F
+32,TR_NCB_WF420_C050,iv,CN_X_F_TR_NCB_WF420_C050.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.05 ; set layer2.thickness 0.05,300,NC,B,4.2,50,50,,,,,,,,,,,,F
+33,TR_NCB_WF420_C075,iv,CN_X_F_TR_NCB_WF420_C075.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.075 ; set layer2.thickness 0.025,300,NC,B,4.2,75,25,,,,,,,,,,,,F
+34,TR_NCB_WF420_C090,iv,CN_X_F_TR_NCB_WF420_C090.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.09 ; set layer2.thickness 0.01,300,NC,B,4.2,90,10,,,,,,,,,,,,F
+35,TR_NCB_WF440_C050,iv,CN_X_F_TR_NCB_WF440_C050.iv,TR,CNm_NCB_WF440.def,set layer1.thickness 0.05 ; set layer2.thickness 0.05,300,NC,B,4.4,50,50,,,,,,,,,,,,F
+36,TR_NCB_WF440_C075,iv,CN_X_F_TR_NCB_WF440_C075.iv,TR,CNm_NCB_WF440.def,set layer1.thickness 0.075 ; set layer2.thickness 0.025,300,NC,B,4.4,75,25,,,,,,,,,,,,F
+37,TS_C_WF450_d100,iv,CN_X_F_TS_C_WF450_d100.iv,TS,CNm_C_WF450.def,set layer1.thickness 0.1,300,C,A,4.5,100,,,,,,,,,,,,,F
+38,NA_CNA_WF450_C19_N15,iv,CN_X_F_NA_CNA_WF450_C19_N15.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+19 ; set layer1.na 1E+15,300,CN,A,4.5,,,1e+19,1000000000000000.0,,,,,,,,,,F
+39,NA_CNA_WF450_C19_N18,iv,CN_X_F_NA_CNA_WF450_C19_N18.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+19 ; set layer1.na 1E+18,300,CN,A,4.5,,,1e+19,1e+18,,,,,,,,,,F
+40,NA_CNA_WF450_C20_N15,iv,CN_X_F_NA_CNA_WF450_C20_N15.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+15,300,CN,A,4.5,,,1e+20,1000000000000000.0,,,,,,,,,,F
+41,NA_CNA_WF450_C20_N17,iv,CN_X_F_NA_CNA_WF450_C20_N17.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+17,300,CN,A,4.5,,,1e+20,1e+17,,,,,,,,,,F
+42,NA_CNA_WF450_C20_N18,iv,CN_X_F_NA_CNA_WF450_C20_N18.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+18,300,CN,A,4.5,,,1e+20,1e+18,,,,,,,,,,F
+43,NA_CNA_WF450_C20_N19,iv,CN_X_F_NA_CNA_WF450_C20_N19.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+19,300,CN,A,4.5,,,1e+20,1e+19,,,,,,,,,,F
+44,NA_NCB_WF450_C15_N20,iv,CN_X_F_NA_NCB_WF450_C15_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+15 ; set layer2.na 1E+20,300,NC,B,4.5,,,1000000000000000.0,1e+20,,,,,,,,,,F
+45,NA_NCB_WF450_C16_N20,iv,CN_X_F_NA_NCB_WF450_C16_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+16 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+16,1e+20,,,,,,,,,,F
+46,NA_NCB_WF450_C17_N20,iv,CN_X_F_NA_NCB_WF450_C17_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+17 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+17,1e+20,,,,,,,,,,F
+47,NA_NCB_WF450_C19_N16,iv,CN_X_F_NA_NCB_WF450_C19_N16.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+19 ; set layer2.na 1E+16,300,NC,B,4.5,,,1e+19,1e+16,,,,,,,,,,F
+48,NA_NCB_WF450_C19_N20,iv,CN_X_F_NA_NCB_WF450_C19_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+19 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+19,1e+20,,,,,,,,,,F
+49,NA_NCB_WF450_C20_N14,iv,CN_X_F_NA_NCB_WF450_C20_N14.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+14,300,NC,B,4.5,,,1e+20,100000000000000.0,,,,,,,,,,F
+50,NA_NCB_WF450_C20_N15,iv,CN_X_F_NA_NCB_WF450_C20_N15.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+15,300,NC,B,4.5,,,1e+20,1000000000000000.0,,,,,,,,,,F
+51,NA_NCB_WF450_C20_N16,iv,CN_X_F_NA_NCB_WF450_C20_N16.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+16,300,NC,B,4.5,,,1e+20,1e+16,,,,,,,,,,F
+52,NA_NCB_WF450_C20_N17,iv,CN_X_F_NA_NCB_WF450_C20_N17.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+17,300,NC,B,4.5,,,1e+20,1e+17,,,,,,,,,,F
+53,NA_NCB_WF450_C20_N18,iv,CN_X_F_NA_NCB_WF450_C20_N18.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+18,300,NC,B,4.5,,,1e+20,1e+18,,,,,,,,,,F
+54,NA_NCB_WF450_C20_N19,iv,CN_X_F_NA_NCB_WF450_C20_N19.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+19,300,NC,B,4.5,,,1e+20,1e+19,,,,,,,,,,F
+55,NA_NCB_WF450_C20_N20,iv,CN_X_F_NA_NCB_WF450_C20_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+20,1e+20,,,,,,,,,,F
+56,NW_C_WF400_NA17,iv,CN_X_F_NW_C_WF400_NA17.iv,NW,CNm_C_WF400.def,set layer1.na 1E+17,300,C,A,4.0,,,,,1e+17,Cu2O,,,,,,,,F
+57,NW_C_WF400_NA19,iv,CN_X_F_NW_C_WF400_NA19.iv,NW,CNm_C_WF400.def,set layer1.na 1E+19,300,C,A,4.0,,,,,1e+19,Cu2O,,,,,,,,F
+58,NW_C_WF400_NA20,iv,CN_X_F_NW_C_WF400_NA20.iv,NW,CNm_C_WF400.def,set layer1.na 1E+20,300,C,A,4.0,,,,,1e+20,Cu2O,,,,,,,,F
+59,NW_C_WF410_NA17,iv,CN_X_F_NW_C_WF410_NA17.iv,NW,CNm_C_WF410.def,set layer1.na 1E+17,300,C,A,4.1,,,,,1e+17,Cu2O,,,,,,,,F
+60,NW_C_WF410_NA19,iv,CN_X_F_NW_C_WF410_NA19.iv,NW,CNm_C_WF410.def,set layer1.na 1E+19,300,C,A,4.1,,,,,1e+19,Cu2O,,,,,,,,F
+61,NW_C_WF410_NA20,iv,CN_X_F_NW_C_WF410_NA20.iv,NW,CNm_C_WF410.def,set layer1.na 1E+20,300,C,A,4.1,,,,,1e+20,Cu2O,,,,,,,,F
+62,NW_C_WF420_NA17,iv,CN_X_F_NW_C_WF420_NA17.iv,NW,CNm_C_WF420.def,set layer1.na 1E+17,300,C,A,4.2,,,,,1e+17,Cu2O,,,,,,,,F
+63,NW_C_WF420_NA19,iv,CN_X_F_NW_C_WF420_NA19.iv,NW,CNm_C_WF420.def,set layer1.na 1E+19,300,C,A,4.2,,,,,1e+19,Cu2O,,,,,,,,F
+64,NW_C_WF420_NA20,iv,CN_X_F_NW_C_WF420_NA20.iv,NW,CNm_C_WF420.def,set layer1.na 1E+20,300,C,A,4.2,,,,,1e+20,Cu2O,,,,,,,,F
+65,NW_C_WF430_NA17,iv,CN_X_F_NW_C_WF430_NA17.iv,NW,CNm_C_WF430.def,set layer1.na 1E+17,300,C,A,4.3,,,,,1e+17,Cu2O,,,,,,,,F
+66,NW_C_WF430_NA19,iv,CN_X_F_NW_C_WF430_NA19.iv,NW,CNm_C_WF430.def,set layer1.na 1E+19,300,C,A,4.3,,,,,1e+19,Cu2O,,,,,,,,F
+67,NW_C_WF430_NA20,iv,CN_X_F_NW_C_WF430_NA20.iv,NW,CNm_C_WF430.def,set layer1.na 1E+20,300,C,A,4.3,,,,,1e+20,Cu2O,,,,,,,,F
+68,NW_C_WF440_NA17,iv,CN_X_F_NW_C_WF440_NA17.iv,NW,CNm_C_WF440.def,set layer1.na 1E+17,300,C,A,4.4,,,,,1e+17,Cu2O,,,,,,,,F
+69,NW_C_WF440_NA19,iv,CN_X_F_NW_C_WF440_NA19.iv,NW,CNm_C_WF440.def,set layer1.na 1E+19,300,C,A,4.4,,,,,1e+19,Cu2O,,,,,,,,F
+70,NW_C_WF440_NA20,iv,CN_X_F_NW_C_WF440_NA20.iv,NW,CNm_C_WF440.def,set layer1.na 1E+20,300,C,A,4.4,,,,,1e+20,Cu2O,,,,,,,,F
+71,NW_C_WF450_NA19,iv,CN_X_F_NW_C_WF450_NA19.iv,NW,CNm_C_WF450.def,set layer1.na 1E+19,300,C,A,4.5,,,,,1e+19,Cu2O,,,,,,,,F
+72,NW_C_WF450_NA20,iv,CN_X_F_NW_C_WF450_NA20.iv,NW,CNm_C_WF450.def,set layer1.na 1E+20,300,C,A,4.5,,,,,1e+20,Cu2O,,,,,,,,F
+73,NW_C_WF460_NA20,iv,CN_X_F_NW_C_WF460_NA20.iv,NW,CNm_C_WF460.def,set layer1.na 1E+20,300,C,A,4.6,,,,,1e+20,Cu2O,,,,,,,,F
+74,NW_NB_WF400_NA19,iv,CN_X_F_NW_NB_WF400_NA19.iv,NW,CNm_NB_WF400.def,set layer1.na 1E+19,300,N,B,4.0,,,,,1e+19,NiOx,,,,,,,,F
+75,NW_NB_WF400_NA20,iv,CN_X_F_NW_NB_WF400_NA20.iv,NW,CNm_NB_WF400.def,set layer1.na 1E+20,300,N,B,4.0,,,,,1e+20,NiOx,,,,,,,,F
+76,NW_NB_WF410_NA19,iv,CN_X_F_NW_NB_WF410_NA19.iv,NW,CNm_NB_WF410.def,set layer1.na 1E+19,300,N,B,4.1,,,,,1e+19,NiOx,,,,,,,,F
+77,NW_NB_WF410_NA20,iv,CN_X_F_NW_NB_WF410_NA20.iv,NW,CNm_NB_WF410.def,set layer1.na 1E+20,300,N,B,4.1,,,,,1e+20,NiOx,,,,,,,,F
+78,NW_NB_WF420_NA17,iv,CN_X_F_NW_NB_WF420_NA17.iv,NW,CNm_NB_WF420.def,set layer1.na 1E+17,300,N,B,4.2,,,,,1e+17,NiOx,,,,,,,,F
+79,NW_NB_WF420_NA19,iv,CN_X_F_NW_NB_WF420_NA19.iv,NW,CNm_NB_WF420.def,set layer1.na 1E+19,300,N,B,4.2,,,,,1e+19,NiOx,,,,,,,,F
+80,NW_NB_WF420_NA20,iv,CN_X_F_NW_NB_WF420_NA20.iv,NW,CNm_NB_WF420.def,set layer1.na 1E+20,300,N,B,4.2,,,,,1e+20,NiOx,,,,,,,,F
+81,NW_NB_WF430_NA19,iv,CN_X_F_NW_NB_WF430_NA19.iv,NW,CNm_NB_WF430.def,set layer1.na 1E+19,300,N,B,4.3,,,,,1e+19,NiOx,,,,,,,,F
+82,NW_NB_WF430_NA20,iv,CN_X_F_NW_NB_WF430_NA20.iv,NW,CNm_NB_WF430.def,set layer1.na 1E+20,300,N,B,4.3,,,,,1e+20,NiOx,,,,,,,,F
+83,NW_NB_WF440_NA20,iv,CN_X_F_NW_NB_WF440_NA20.iv,NW,CNm_NB_WF440.def,set layer1.na 1E+20,300,N,B,4.4,,,,,1e+20,NiOx,,,,,,,,F
+84,NW_CNA_WF400_NA16,iv,CN_X_F_NW_CNA_WF400_NA16.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+16,300,CN,A,4.0,,,,,1e+16,NiOx,,,,,,,,F
+85,NW_CNA_WF400_NA17,iv,CN_X_F_NW_CNA_WF400_NA17.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+17,300,CN,A,4.0,,,,,1e+17,NiOx,,,,,,,,F
+86,NW_CNA_WF400_NA19,iv,CN_X_F_NW_CNA_WF400_NA19.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+19,300,CN,A,4.0,,,,,1e+19,NiOx,,,,,,,,F
+87,NW_CNA_WF400_NA20,iv,CN_X_F_NW_CNA_WF400_NA20.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+20,300,CN,A,4.0,,,,,1e+20,NiOx,,,,,,,,F
+88,NW_CNA_WF410_NA16,iv,CN_X_F_NW_CNA_WF410_NA16.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+16,300,CN,A,4.1,,,,,1e+16,NiOx,,,,,,,,F
+89,NW_CNA_WF410_NA17,iv,CN_X_F_NW_CNA_WF410_NA17.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+17,300,CN,A,4.1,,,,,1e+17,NiOx,,,,,,,,F
+90,NW_CNA_WF410_NA19,iv,CN_X_F_NW_CNA_WF410_NA19.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+19,300,CN,A,4.1,,,,,1e+19,NiOx,,,,,,,,F
+91,NW_CNA_WF410_NA20,iv,CN_X_F_NW_CNA_WF410_NA20.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+20,300,CN,A,4.1,,,,,1e+20,NiOx,,,,,,,,F
+92,NW_CNA_WF420_NA16,iv,CN_X_F_NW_CNA_WF420_NA16.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+16,300,CN,A,4.2,,,,,1e+16,NiOx,,,,,,,,F
+93,NW_CNA_WF420_NA17,iv,CN_X_F_NW_CNA_WF420_NA17.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+17,300,CN,A,4.2,,,,,1e+17,NiOx,,,,,,,,F
+94,NW_CNA_WF420_NA19,iv,CN_X_F_NW_CNA_WF420_NA19.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+19,300,CN,A,4.2,,,,,1e+19,NiOx,,,,,,,,F
+95,NW_CNA_WF420_NA20,iv,CN_X_F_NW_CNA_WF420_NA20.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+20,300,CN,A,4.2,,,,,1e+20,NiOx,,,,,,,,F
+96,NW_CNA_WF430_NA16,iv,CN_X_F_NW_CNA_WF430_NA16.iv,NW,CNm_CNA_WF430.def,set layer1.na 1E+16,300,CN,A,4.3,,,,,1e+16,NiOx,,,,,,,,F
+97,NW_CNA_WF430_NA17,iv,CN_X_F_NW_CNA_WF430_NA17.iv,NW,CNm_CNA_WF430.def,set layer1.na 1E+17,300,CN,A,4.3,,,,,1e+17,NiOx,,,,,,,,F
+98,NW_CNA_WF430_NA20,iv,CN_X_F_NW_CNA_WF430_NA20.iv,NW,CNm_CNA_WF430.def,set layer1.na 1E+20,300,CN,A,4.3,,,,,1e+20,NiOx,,,,,,,,F
+99,NW_CNB_WF400_NA16,iv,CN_X_F_NW_CNB_WF400_NA16.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+16,300,CN,B,4.0,,,,,1e+16,NiOx,,,,,,,,F
+100,NW_CNB_WF400_NA17,iv,CN_X_F_NW_CNB_WF400_NA17.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+17,300,CN,B,4.0,,,,,1e+17,NiOx,,,,,,,,F
+101,NW_CNB_WF400_NA19,iv,CN_X_F_NW_CNB_WF400_NA19.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+19,300,CN,B,4.0,,,,,1e+19,NiOx,,,,,,,,F
+102,NW_CNB_WF400_NA20,iv,CN_X_F_NW_CNB_WF400_NA20.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+20,300,CN,B,4.0,,,,,1e+20,NiOx,,,,,,,,F
+103,NW_CNB_WF410_NA16,iv,CN_X_F_NW_CNB_WF410_NA16.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+16,300,CN,B,4.1,,,,,1e+16,NiOx,,,,,,,,F
+104,NW_CNB_WF410_NA17,iv,CN_X_F_NW_CNB_WF410_NA17.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+17,300,CN,B,4.1,,,,,1e+17,NiOx,,,,,,,,F
+105,NW_CNB_WF410_NA19,iv,CN_X_F_NW_CNB_WF410_NA19.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+19,300,CN,B,4.1,,,,,1e+19,NiOx,,,,,,,,F
+106,NW_CNB_WF410_NA20,iv,CN_X_F_NW_CNB_WF410_NA20.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+20,300,CN,B,4.1,,,,,1e+20,NiOx,,,,,,,,F
+107,NW_CNB_WF420_NA17,iv,CN_X_F_NW_CNB_WF420_NA17.iv,NW,CNm_CNB_WF420.def,set layer1.na 1E+17,300,CN,B,4.2,,,,,1e+17,NiOx,,,,,,,,F
+108,NW_CNB_WF420_NA19,iv,CN_X_F_NW_CNB_WF420_NA19.iv,NW,CNm_CNB_WF420.def,set layer1.na 1E+19,300,CN,B,4.2,,,,,1e+19,NiOx,,,,,,,,F
+109,NW_CNB_WF420_NA20,iv,CN_X_F_NW_CNB_WF420_NA20.iv,NW,CNm_CNB_WF420.def,set layer1.na 1E+20,300,CN,B,4.2,,,,,1e+20,NiOx,,,,,,,,F
+110,NW_CNB_WF430_NA17,iv,CN_X_F_NW_CNB_WF430_NA17.iv,NW,CNm_CNB_WF430.def,set layer1.na 1E+17,300,CN,B,4.3,,,,,1e+17,NiOx,,,,,,,,F
+111,NW_CNB_WF430_NA19,iv,CN_X_F_NW_CNB_WF430_NA19.iv,NW,CNm_CNB_WF430.def,set layer1.na 1E+19,300,CN,B,4.3,,,,,1e+19,NiOx,,,,,,,,F
+112,NW_CNB_WF430_NA20,iv,CN_X_F_NW_CNB_WF430_NA20.iv,NW,CNm_CNB_WF430.def,set layer1.na 1E+20,300,CN,B,4.3,,,,,1e+20,NiOx,,,,,,,,F
+113,NW_CNB_WF440_NA19,iv,CN_X_F_NW_CNB_WF440_NA19.iv,NW,CNm_CNB_WF440.def,set layer1.na 1E+19,300,CN,B,4.4,,,,,1e+19,NiOx,,,,,,,,F
+114,NW_CNB_WF440_NA20,iv,CN_X_F_NW_CNB_WF440_NA20.iv,NW,CNm_CNB_WF440.def,set layer1.na 1E+20,300,CN,B,4.4,,,,,1e+20,NiOx,,,,,,,,F
+115,NW_NCB_WF400_NA16,iv,CN_X_F_NW_NCB_WF400_NA16.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+16,300,NC,B,4.0,,,,,1e+16,Cu2O,,,,,,,,F
+116,NW_NCB_WF400_NA17,iv,CN_X_F_NW_NCB_WF400_NA17.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+17,300,NC,B,4.0,,,,,1e+17,Cu2O,,,,,,,,F
+117,NW_NCB_WF400_NA19,iv,CN_X_F_NW_NCB_WF400_NA19.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+19,300,NC,B,4.0,,,,,1e+19,Cu2O,,,,,,,,F
+118,NW_NCB_WF400_NA20,iv,CN_X_F_NW_NCB_WF400_NA20.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+20,300,NC,B,4.0,,,,,1e+20,Cu2O,,,,,,,,F
+119,NW_NCB_WF410_NA16,iv,CN_X_F_NW_NCB_WF410_NA16.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+16,300,NC,B,4.1,,,,,1e+16,Cu2O,,,,,,,,F
+120,NW_NCB_WF410_NA17,iv,CN_X_F_NW_NCB_WF410_NA17.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+17,300,NC,B,4.1,,,,,1e+17,Cu2O,,,,,,,,F
+121,NW_NCB_WF410_NA19,iv,CN_X_F_NW_NCB_WF410_NA19.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+19,300,NC,B,4.1,,,,,1e+19,Cu2O,,,,,,,,F
+122,NW_NCB_WF410_NA20,iv,CN_X_F_NW_NCB_WF410_NA20.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+20,300,NC,B,4.1,,,,,1e+20,Cu2O,,,,,,,,F
+123,NW_NCB_WF420_NA16,iv,CN_X_F_NW_NCB_WF420_NA16.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+16,300,NC,B,4.2,,,,,1e+16,Cu2O,,,,,,,,F
+124,NW_NCB_WF420_NA17,iv,CN_X_F_NW_NCB_WF420_NA17.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+17,300,NC,B,4.2,,,,,1e+17,Cu2O,,,,,,,,F
+125,NW_NCB_WF420_NA19,iv,CN_X_F_NW_NCB_WF420_NA19.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+19,300,NC,B,4.2,,,,,1e+19,Cu2O,,,,,,,,F
+126,NW_NCB_WF420_NA20,iv,CN_X_F_NW_NCB_WF420_NA20.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+20,300,NC,B,4.2,,,,,1e+20,Cu2O,,,,,,,,F
+127,NW_NCB_WF430_NA17,iv,CN_X_F_NW_NCB_WF430_NA17.iv,NW,CNm_NCB_WF430.def,set layer1.na 1E+17,300,NC,B,4.3,,,,,1e+17,Cu2O,,,,,,,,F
+128,NW_NCB_WF430_NA19,iv,CN_X_F_NW_NCB_WF430_NA19.iv,NW,CNm_NCB_WF430.def,set layer1.na 1E+19,300,NC,B,4.3,,,,,1e+19,Cu2O,,,,,,,,F
+129,NW_NCB_WF430_NA20,iv,CN_X_F_NW_NCB_WF430_NA20.iv,NW,CNm_NCB_WF430.def,set layer1.na 1E+20,300,NC,B,4.3,,,,,1e+20,Cu2O,,,,,,,,F
+130,NW_NCB_WF440_NA19,iv,CN_X_F_NW_NCB_WF440_NA19.iv,NW,CNm_NCB_WF440.def,set layer1.na 1E+19,300,NC,B,4.4,,,,,1e+19,Cu2O,,,,,,,,F
+131,NW_NCB_WF440_NA20,iv,CN_X_F_NW_NCB_WF440_NA20.iv,NW,CNm_NCB_WF440.def,set layer1.na 1E+20,300,NC,B,4.4,,,,,1e+20,Cu2O,,,,,,,,F
+132,NW_NCB_WF450_NA20,iv,CN_X_F_NW_NCB_WF450_NA20.iv,NW,CNm_NCB_WF450.def,set layer1.na 1E+20,300,NC,B,4.5,,,,,1e+20,Cu2O,,,,,,,,F
+133,NW_NCB_WF460_NA20,iv,CN_X_F_NW_NCB_WF460_NA20.iv,NW,CNm_NCB_WF460.def,set layer1.na 1E+20,300,NC,B,4.6,,,,,1e+20,Cu2O,,,,,,,,F
+134,IF_C_WF450_Snback_1,iv,CN_X_F_IF_C_WF450_Snback_1.iv,IF,CNm_C_WF450_Sn1.def,,300,C,A,4.5,,,,,,,back_Sn,,10.0,,,,,F
+135,IFW_CNA_WF400_abs_htl_12,iv,CN_X_F_IFW_CNA_WF400_abs_htl_12.iv,IFW,CNm_CNA_WF400_abs_htl12.def,,300,CN,A,4.0,,,,,,,abs_htl,1000000000000.0,,,,,,F
+136,IFW_CNA_WF410_abs_htl_12,iv,CN_X_F_IFW_CNA_WF410_abs_htl_12.iv,IFW,CNm_CNA_WF410_abs_htl12.def,,300,CN,A,4.1,,,,,,,abs_htl,1000000000000.0,,,,,,F
+137,IFW_CNA_WF420_abs_htl_12,iv,CN_X_F_IFW_CNA_WF420_abs_htl_12.iv,IFW,CNm_CNA_WF420_abs_htl12.def,,300,CN,A,4.2,,,,,,,abs_htl,1000000000000.0,,,,,,F
+138,IFW_CNA_WF440_abs_htl_12,iv,CN_X_F_IFW_CNA_WF440_abs_htl_12.iv,IFW,CNm_CNA_WF440_abs_htl12.def,,300,CN,A,4.4,,,,,,,abs_htl,1000000000000.0,,,,,,F
+139,IFW_CNA_WF400_abs_htl_14,iv,CN_X_F_IFW_CNA_WF400_abs_htl_14.iv,IFW,CNm_CNA_WF400_abs_htl14.def,,300,CN,A,4.0,,,,,,,abs_htl,100000000000000.0,,,,,,F
+140,IFW_CNA_WF410_abs_htl_14,iv,CN_X_F_IFW_CNA_WF410_abs_htl_14.iv,IFW,CNm_CNA_WF410_abs_htl14.def,,300,CN,A,4.1,,,,,,,abs_htl,100000000000000.0,,,,,,F
+141,IFW_CNA_WF420_abs_htl_14,iv,CN_X_F_IFW_CNA_WF420_abs_htl_14.iv,IFW,CNm_CNA_WF420_abs_htl14.def,,300,CN,A,4.2,,,,,,,abs_htl,100000000000000.0,,,,,,F
+142,IFW_CNA_WF430_abs_htl_14,iv,CN_X_F_IFW_CNA_WF430_abs_htl_14.iv,IFW,CNm_CNA_WF430_abs_htl14.def,,300,CN,A,4.3,,,,,,,abs_htl,100000000000000.0,,,,,,F
+143,LI_C_WF450_L050,iv,CN_X_F_LI_C_WF450_L050.iv,LI,CNm_C_WF450_L050.def,,300,C,A,4.5,,,,,,,,,,0.5,,,,F
+144,TT_0_WF450_T280,iv,CN_X_F_TT_0_WF450_T280.iv,TT,CNm_0_WF450.def,,280,0,A,4.5,,,,,,,,,,,,,,F
+145,TT_0_WF510_T280,iv,CN_X_F_TT_0_WF510_T280.iv,TT,CNm_0_WF510.def,,280,0,A,5.1,,,,,,,,,,,,,,F
+146,TT_C_WF450_T280,iv,CN_X_F_TT_C_WF450_T280.iv,TT,CNm_C_WF450.def,,280,C,A,4.5,,,,,,,,,,,,,,F
+147,TT_C_WF510_T280,iv,CN_X_F_TT_C_WF510_T280.iv,TT,CNm_C_WF510.def,,280,C,A,5.1,,,,,,,,,,,,,,F
+148,TT_NA_WF450_T280,iv,CN_X_F_TT_NA_WF450_T280.iv,TT,CNm_NA_WF450.def,,280,N,A,4.5,,,,,,,,,,,,,,F
+149,TT_NA_WF450_T300,iv,CN_X_F_TT_NA_WF450_T300.iv,TT,CNm_NA_WF450.def,,300,N,A,4.5,,,,,,,,,,,,,,F
+150,TT_NA_WF510_T280,iv,CN_X_F_TT_NA_WF510_T280.iv,TT,CNm_NA_WF510.def,,280,N,A,5.1,,,,,,,,,,,,,,F
+151,TT_NA_WF510_T300,iv,CN_X_F_TT_NA_WF510_T300.iv,TT,CNm_NA_WF510.def,,300,N,A,5.1,,,,,,,,,,,,,,F
+152,TT_NB_WF450_T280,iv,CN_X_F_TT_NB_WF450_T280.iv,TT,CNm_NB_WF450.def,,280,N,B,4.5,,,,,,,,,,,,,,F
+153,TT_NB_WF510_T280,iv,CN_X_F_TT_NB_WF510_T280.iv,TT,CNm_NB_WF510.def,,280,N,B,5.1,,,,,,,,,,,,,,F
+154,TT_CNA_WF450_T280,iv,CN_X_F_TT_CNA_WF450_T280.iv,TT,CNm_CNA_WF450.def,,280,CN,A,4.5,,,,,,,,,,,,,,F
+155,TT_CNA_WF510_T280,iv,CN_X_F_TT_CNA_WF510_T280.iv,TT,CNm_CNA_WF510.def,,280,CN,A,5.1,,,,,,,,,,,,,,F
+156,TT_NCA_WF450_T280,iv,CN_X_F_TT_NCA_WF450_T280.iv,TT,CNm_NCA_WF450.def,,280,NC,A,4.5,,,,,,,,,,,,,,F
+157,TT_NCA_WF450_T300,iv,CN_X_F_TT_NCA_WF450_T300.iv,TT,CNm_NCA_WF450.def,,300,NC,A,4.5,,,,,,,,,,,,,,F
+158,TT_NCA_WF510_T280,iv,CN_X_F_TT_NCA_WF510_T280.iv,TT,CNm_NCA_WF510.def,,280,NC,A,5.1,,,,,,,,,,,,,,F
+159,TT_NCA_WF510_T300,iv,CN_X_F_TT_NCA_WF510_T300.iv,TT,CNm_NCA_WF510.def,,300,NC,A,5.1,,,,,,,,,,,,,,F
+160,TT_NCB_WF450_T280,iv,CN_X_F_TT_NCB_WF450_T280.iv,TT,CNm_NCB_WF450.def,,280,NC,B,4.5,,,,,,,,,,,,,,F
+161,TT_NCB_WF510_T280,iv,CN_X_F_TT_NCB_WF510_T280.iv,TT,CNm_NCB_WF510.def,,280,NC,B,5.1,,,,,,,,,,,,,,F
+162,NT_C_WF450_Nt16,iv,CN_X_F_NT_C_WF450_Nt16.iv,NT,CNm_C_WF450.def,set layer2.defect1.ntotal 1E16,300,C,A,4.5,,,,,,,,,,,1e+16,,,F
+163,CHI_NA_WF450_chi146,iv,CN_X_F_CHI_NA_WF450_chi146.iv,CHI,CNm_NA_WF450.def,set layer1.chi 1.46,300,N,A,4.5,,,,,,,,,,,,1.46,,F
+164,CHI_NA_WF450_chi177,iv,CN_X_F_CHI_NA_WF450_chi177.iv,CHI,CNm_NA_WF450.def,set layer1.chi 1.77,300,N,A,4.5,,,,,,,,,,,,1.77,,F
+165,CHI_NA_WF450_chi190,iv,CN_X_F_CHI_NA_WF450_chi190.iv,CHI,CNm_NA_WF450.def,set layer1.chi 1.9,300,N,A,4.5,,,,,,,,,,,,1.9,,F
+166,CHI_NA_WF450_chi210,iv,CN_X_F_CHI_NA_WF450_chi210.iv,CHI,CNm_NA_WF450.def,set layer1.chi 2.1,300,N,A,4.5,,,,,,,,,,,,2.1,,F
+167,CHI_NA_WF510_chi146,iv,CN_X_F_CHI_NA_WF510_chi146.iv,CHI,CNm_NA_WF510.def,set layer1.chi 1.46,300,N,A,5.1,,,,,,,,,,,,1.46,,F
+168,CHI_NCA_WF450_chi146,iv,CN_X_F_CHI_NCA_WF450_chi146.iv,CHI,CNm_NCA_WF450.def,set layer2.chi 1.46,300,NC,A,4.5,,,,,,,,,,,,1.46,,F
+169,CHI_NCA_WF450_chi177,iv,CN_X_F_CHI_NCA_WF450_chi177.iv,CHI,CNm_NCA_WF450.def,set layer2.chi 1.77,300,NC,A,4.5,,,,,,,,,,,,1.77,,F
+170,CHI_NCA_WF450_chi210,iv,CN_X_F_CHI_NCA_WF450_chi210.iv,CHI,CNm_NCA_WF450.def,set layer2.chi 2.1,300,NC,A,4.5,,,,,,,,,,,,2.1,,F
+171,CHI_NCA_WF510_chi146,iv,CN_X_F_CHI_NCA_WF510_chi146.iv,CHI,CNm_NCA_WF510.def,set layer2.chi 1.46,300,NC,A,5.1,,,,,,,,,,,,1.46,,F
+172,SEN_CNA_WF450_NimuP,iv,CN_X_F_SEN_CNA_WF450_NimuP.iv,SEN,CNm_CNA_WF450_NimuP1e-2.def,,300,CN,A,4.5,,,,,,,,,,,,,NiOx mup 1e-2,F
+173,EB_CNA_WF510,eb,CN_X_B_EB_CNA_WF510.eb,EB,CNd_CNA_WF510.def,,300,CN,A,5.1,,,,,,,,,,,,,,B
+174,EB_C_WF510,eb,CN_X_B_EB_C_WF510.eb,EB,CNd_C_WF510.def,,300,C,A,5.1,,,,,,,,,,,,,,B
+175,EB_NB_WF510,eb,CN_X_B_EB_NB_WF510.eb,EB,CNd_NB_WF510.def,,300,N,B,5.1,,,,,,,,,,,,,,B
+176,EB_NCB_WF510,eb,CN_X_B_EB_NCB_WF510.eb,EB,CNd_NCB_WF510.def,,300,NC,B,5.1,,,,,,,,,,,,,,B
+177,EB_0_WF510,eb,CN_X_B_EB_0_WF510.eb,EB,CNd_0_WF510.def,,300,0,A,5.1,,,,,,,,,,,,,,B
+178,EB_CNA_WF450,eb,CN_X_B_EB_CNA_WF450.eb,EB,CNd_CNA_WF450.def,,300,CN,A,4.5,,,,,,,,,,,,,,B
+179,EB_C_WF450,eb,CN_X_B_EB_C_WF450.eb,EB,CNd_C_WF450.def,,300,C,A,4.5,,,,,,,,,,,,,,B
+180,EB_NB_WF450,eb,CN_X_B_EB_NB_WF450.eb,EB,CNd_NB_WF450.def,,300,N,B,4.5,,,,,,,,,,,,,,B
+181,EB_NCB_WF450,eb,CN_X_B_EB_NCB_WF450.eb,EB,CNd_NCB_WF450.def,,300,NC,B,4.5,,,,,,,,,,,,,,B
+182,EB_0_WF450,eb,CN_X_B_EB_0_WF450.eb,EB,CNd_0_WF450.def,,300,0,A,4.5,,,,,,,,,,,,,,B
+183,WF_C_WF400,iv,CN_X_D_WF_C_WF400.iv,WF,CNm_C_WF400.def,,300,C,A,4.0,,,,,,,,,,,,,,D
+184,WF_C_WF410,iv,CN_X_D_WF_C_WF410.iv,WF,CNm_C_WF410.def,,300,C,A,4.1,,,,,,,,,,,,,,D
+185,WF_C_WF430,iv,CN_X_D_WF_C_WF430.iv,WF,CNm_C_WF430.def,,300,C,A,4.3,,,,,,,,,,,,,,D
+186,WF_NB_WF400,iv,CN_X_D_WF_NB_WF400.iv,WF,CNm_NB_WF400.def,,300,N,B,4.0,,,,,,,,,,,,,,D
+187,WF_NB_WF410,iv,CN_X_D_WF_NB_WF410.iv,WF,CNm_NB_WF410.def,,300,N,B,4.1,,,,,,,,,,,,,,D
+188,WF_NB_WF420,iv,CN_X_D_WF_NB_WF420.iv,WF,CNm_NB_WF420.def,,300,N,B,4.2,,,,,,,,,,,,,,D
+189,WF_NB_WF430,iv,CN_X_D_WF_NB_WF430.iv,WF,CNm_NB_WF430.def,,300,N,B,4.3,,,,,,,,,,,,,,D
+190,WF_CNA_WF400,iv,CN_X_D_WF_CNA_WF400.iv,WF,CNm_CNA_WF400.def,,300,CN,A,4.0,,,,,,,,,,,,,,D
+191,WF_CNA_WF410,iv,CN_X_D_WF_CNA_WF410.iv,WF,CNm_CNA_WF410.def,,300,CN,A,4.1,,,,,,,,,,,,,,D
+192,WF_CNA_WF420,iv,CN_X_D_WF_CNA_WF420.iv,WF,CNm_CNA_WF420.def,,300,CN,A,4.2,,,,,,,,,,,,,,D
+193,WF_CNA_WF440,iv,CN_X_D_WF_CNA_WF440.iv,WF,CNm_CNA_WF440.def,,300,CN,A,4.4,,,,,,,,,,,,,,D
+194,WF_CNB_WF400,iv,CN_X_D_WF_CNB_WF400.iv,WF,CNm_CNB_WF400.def,,300,CN,B,4.0,,,,,,,,,,,,,,D
+195,WF_CNB_WF410,iv,CN_X_D_WF_CNB_WF410.iv,WF,CNm_CNB_WF410.def,,300,CN,B,4.1,,,,,,,,,,,,,,D
+196,WF_CNB_WF420,iv,CN_X_D_WF_CNB_WF420.iv,WF,CNm_CNB_WF420.def,,300,CN,B,4.2,,,,,,,,,,,,,,D
+197,WF_CNB_WF430,iv,CN_X_D_WF_CNB_WF430.iv,WF,CNm_CNB_WF430.def,,300,CN,B,4.3,,,,,,,,,,,,,,D
+198,WF_NCB_WF400,iv,CN_X_D_WF_NCB_WF400.iv,WF,CNm_NCB_WF400.def,,300,NC,B,4.0,,,,,,,,,,,,,,D
+199,WF_NCB_WF410,iv,CN_X_D_WF_NCB_WF410.iv,WF,CNm_NCB_WF410.def,,300,NC,B,4.1,,,,,,,,,,,,,,D
+200,WF_NCB_WF420,iv,CN_X_D_WF_NCB_WF420.iv,WF,CNm_NCB_WF420.def,,300,NC,B,4.2,,,,,,,,,,,,,,D
+201,WF_NCB_WF430,iv,CN_X_D_WF_NCB_WF430.iv,WF,CNm_NCB_WF430.def,,300,NC,B,4.3,,,,,,,,,,,,,,D
+202,TR_CNA_WF420_C010,iv,CN_X_D_TR_CNA_WF420_C010.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.01 ; set layer1.thickness 0.09,300,CN,A,4.2,10,90,,,,,,,,,,,,D
+203,TR_CNA_WF420_C025,iv,CN_X_D_TR_CNA_WF420_C025.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.025 ; set layer1.thickness 0.075,300,CN,A,4.2,25,75,,,,,,,,,,,,D
+204,TR_CNA_WF420_C050,iv,CN_X_D_TR_CNA_WF420_C050.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.05 ; set layer1.thickness 0.05,300,CN,A,4.2,50,50,,,,,,,,,,,,D
+205,TR_CNA_WF420_C075,iv,CN_X_D_TR_CNA_WF420_C075.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.075 ; set layer1.thickness 0.025,300,CN,A,4.2,75,25,,,,,,,,,,,,D
+206,TR_CNA_WF420_C090,iv,CN_X_D_TR_CNA_WF420_C090.iv,TR,CNm_CNA_WF420.def,set layer2.thickness 0.09 ; set layer1.thickness 0.01,300,CN,A,4.2,90,10,,,,,,,,,,,,D
+207,TR_CNA_WF440_C010,iv,CN_X_D_TR_CNA_WF440_C010.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.01 ; set layer1.thickness 0.09,300,CN,A,4.4,10,90,,,,,,,,,,,,D
+208,TR_CNA_WF440_C025,iv,CN_X_D_TR_CNA_WF440_C025.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.025 ; set layer1.thickness 0.075,300,CN,A,4.4,25,75,,,,,,,,,,,,D
+209,TR_CNA_WF440_C050,iv,CN_X_D_TR_CNA_WF440_C050.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.05 ; set layer1.thickness 0.05,300,CN,A,4.4,50,50,,,,,,,,,,,,D
+210,TR_CNA_WF440_C075,iv,CN_X_D_TR_CNA_WF440_C075.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.075 ; set layer1.thickness 0.025,300,CN,A,4.4,75,25,,,,,,,,,,,,D
+211,TR_CNA_WF440_C090,iv,CN_X_D_TR_CNA_WF440_C090.iv,TR,CNm_CNA_WF440.def,set layer2.thickness 0.09 ; set layer1.thickness 0.01,300,CN,A,4.4,90,10,,,,,,,,,,,,D
+212,TR_NCB_WF420_C010,iv,CN_X_D_TR_NCB_WF420_C010.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.01 ; set layer2.thickness 0.09,300,NC,B,4.2,10,90,,,,,,,,,,,,D
+213,TR_NCB_WF420_C025,iv,CN_X_D_TR_NCB_WF420_C025.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.025 ; set layer2.thickness 0.075,300,NC,B,4.2,25,75,,,,,,,,,,,,D
+214,TR_NCB_WF420_C050,iv,CN_X_D_TR_NCB_WF420_C050.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.05 ; set layer2.thickness 0.05,300,NC,B,4.2,50,50,,,,,,,,,,,,D
+215,TR_NCB_WF420_C075,iv,CN_X_D_TR_NCB_WF420_C075.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.075 ; set layer2.thickness 0.025,300,NC,B,4.2,75,25,,,,,,,,,,,,D
+216,TR_NCB_WF420_C090,iv,CN_X_D_TR_NCB_WF420_C090.iv,TR,CNm_NCB_WF420.def,set layer1.thickness 0.09 ; set layer2.thickness 0.01,300,NC,B,4.2,90,10,,,,,,,,,,,,D
+217,TR_NCB_WF440_C050,iv,CN_X_D_TR_NCB_WF440_C050.iv,TR,CNm_NCB_WF440.def,set layer1.thickness 0.05 ; set layer2.thickness 0.05,300,NC,B,4.4,50,50,,,,,,,,,,,,D
+218,TR_NCB_WF440_C075,iv,CN_X_D_TR_NCB_WF440_C075.iv,TR,CNm_NCB_WF440.def,set layer1.thickness 0.075 ; set layer2.thickness 0.025,300,NC,B,4.4,75,25,,,,,,,,,,,,D
+219,TS_C_WF450_d100,iv,CN_X_D_TS_C_WF450_d100.iv,TS,CNm_C_WF450.def,set layer1.thickness 0.1,300,C,A,4.5,100,,,,,,,,,,,,,D
+220,NA_CNA_WF450_C19_N15,iv,CN_X_D_NA_CNA_WF450_C19_N15.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+19 ; set layer1.na 1E+15,300,CN,A,4.5,,,1e+19,1000000000000000.0,,,,,,,,,,D
+221,NA_CNA_WF450_C19_N18,iv,CN_X_D_NA_CNA_WF450_C19_N18.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+19 ; set layer1.na 1E+18,300,CN,A,4.5,,,1e+19,1e+18,,,,,,,,,,D
+222,NA_CNA_WF450_C20_N15,iv,CN_X_D_NA_CNA_WF450_C20_N15.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+15,300,CN,A,4.5,,,1e+20,1000000000000000.0,,,,,,,,,,D
+223,NA_CNA_WF450_C20_N17,iv,CN_X_D_NA_CNA_WF450_C20_N17.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+17,300,CN,A,4.5,,,1e+20,1e+17,,,,,,,,,,D
+224,NA_CNA_WF450_C20_N18,iv,CN_X_D_NA_CNA_WF450_C20_N18.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+18,300,CN,A,4.5,,,1e+20,1e+18,,,,,,,,,,D
+225,NA_CNA_WF450_C20_N19,iv,CN_X_D_NA_CNA_WF450_C20_N19.iv,NA,CNm_CNA_WF450.def,set layer2.na 1E+20 ; set layer1.na 1E+19,300,CN,A,4.5,,,1e+20,1e+19,,,,,,,,,,D
+226,NA_NCB_WF450_C15_N20,iv,CN_X_D_NA_NCB_WF450_C15_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+15 ; set layer2.na 1E+20,300,NC,B,4.5,,,1000000000000000.0,1e+20,,,,,,,,,,D
+227,NA_NCB_WF450_C16_N20,iv,CN_X_D_NA_NCB_WF450_C16_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+16 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+16,1e+20,,,,,,,,,,D
+228,NA_NCB_WF450_C17_N20,iv,CN_X_D_NA_NCB_WF450_C17_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+17 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+17,1e+20,,,,,,,,,,D
+229,NA_NCB_WF450_C19_N16,iv,CN_X_D_NA_NCB_WF450_C19_N16.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+19 ; set layer2.na 1E+16,300,NC,B,4.5,,,1e+19,1e+16,,,,,,,,,,D
+230,NA_NCB_WF450_C19_N20,iv,CN_X_D_NA_NCB_WF450_C19_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+19 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+19,1e+20,,,,,,,,,,D
+231,NA_NCB_WF450_C20_N14,iv,CN_X_D_NA_NCB_WF450_C20_N14.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+14,300,NC,B,4.5,,,1e+20,100000000000000.0,,,,,,,,,,D
+232,NA_NCB_WF450_C20_N15,iv,CN_X_D_NA_NCB_WF450_C20_N15.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+15,300,NC,B,4.5,,,1e+20,1000000000000000.0,,,,,,,,,,D
+233,NA_NCB_WF450_C20_N16,iv,CN_X_D_NA_NCB_WF450_C20_N16.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+16,300,NC,B,4.5,,,1e+20,1e+16,,,,,,,,,,D
+234,NA_NCB_WF450_C20_N17,iv,CN_X_D_NA_NCB_WF450_C20_N17.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+17,300,NC,B,4.5,,,1e+20,1e+17,,,,,,,,,,D
+235,NA_NCB_WF450_C20_N18,iv,CN_X_D_NA_NCB_WF450_C20_N18.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+18,300,NC,B,4.5,,,1e+20,1e+18,,,,,,,,,,D
+236,NA_NCB_WF450_C20_N19,iv,CN_X_D_NA_NCB_WF450_C20_N19.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+19,300,NC,B,4.5,,,1e+20,1e+19,,,,,,,,,,D
+237,NA_NCB_WF450_C20_N20,iv,CN_X_D_NA_NCB_WF450_C20_N20.iv,NA,CNm_NCB_WF450.def,set layer1.na 1E+20 ; set layer2.na 1E+20,300,NC,B,4.5,,,1e+20,1e+20,,,,,,,,,,D
+238,NW_C_WF400_NA17,iv,CN_X_D_NW_C_WF400_NA17.iv,NW,CNm_C_WF400.def,set layer1.na 1E+17,300,C,A,4.0,,,,,1e+17,Cu2O,,,,,,,,D
+239,NW_C_WF400_NA19,iv,CN_X_D_NW_C_WF400_NA19.iv,NW,CNm_C_WF400.def,set layer1.na 1E+19,300,C,A,4.0,,,,,1e+19,Cu2O,,,,,,,,D
+240,NW_C_WF400_NA20,iv,CN_X_D_NW_C_WF400_NA20.iv,NW,CNm_C_WF400.def,set layer1.na 1E+20,300,C,A,4.0,,,,,1e+20,Cu2O,,,,,,,,D
+241,NW_C_WF410_NA17,iv,CN_X_D_NW_C_WF410_NA17.iv,NW,CNm_C_WF410.def,set layer1.na 1E+17,300,C,A,4.1,,,,,1e+17,Cu2O,,,,,,,,D
+242,NW_C_WF410_NA19,iv,CN_X_D_NW_C_WF410_NA19.iv,NW,CNm_C_WF410.def,set layer1.na 1E+19,300,C,A,4.1,,,,,1e+19,Cu2O,,,,,,,,D
+243,NW_C_WF410_NA20,iv,CN_X_D_NW_C_WF410_NA20.iv,NW,CNm_C_WF410.def,set layer1.na 1E+20,300,C,A,4.1,,,,,1e+20,Cu2O,,,,,,,,D
+244,NW_C_WF420_NA17,iv,CN_X_D_NW_C_WF420_NA17.iv,NW,CNm_C_WF420.def,set layer1.na 1E+17,300,C,A,4.2,,,,,1e+17,Cu2O,,,,,,,,D
+245,NW_C_WF420_NA19,iv,CN_X_D_NW_C_WF420_NA19.iv,NW,CNm_C_WF420.def,set layer1.na 1E+19,300,C,A,4.2,,,,,1e+19,Cu2O,,,,,,,,D
+246,NW_C_WF420_NA20,iv,CN_X_D_NW_C_WF420_NA20.iv,NW,CNm_C_WF420.def,set layer1.na 1E+20,300,C,A,4.2,,,,,1e+20,Cu2O,,,,,,,,D
+247,NW_C_WF430_NA17,iv,CN_X_D_NW_C_WF430_NA17.iv,NW,CNm_C_WF430.def,set layer1.na 1E+17,300,C,A,4.3,,,,,1e+17,Cu2O,,,,,,,,D
+248,NW_C_WF430_NA19,iv,CN_X_D_NW_C_WF430_NA19.iv,NW,CNm_C_WF430.def,set layer1.na 1E+19,300,C,A,4.3,,,,,1e+19,Cu2O,,,,,,,,D
+249,NW_C_WF430_NA20,iv,CN_X_D_NW_C_WF430_NA20.iv,NW,CNm_C_WF430.def,set layer1.na 1E+20,300,C,A,4.3,,,,,1e+20,Cu2O,,,,,,,,D
+250,NW_C_WF440_NA17,iv,CN_X_D_NW_C_WF440_NA17.iv,NW,CNm_C_WF440.def,set layer1.na 1E+17,300,C,A,4.4,,,,,1e+17,Cu2O,,,,,,,,D
+251,NW_C_WF440_NA19,iv,CN_X_D_NW_C_WF440_NA19.iv,NW,CNm_C_WF440.def,set layer1.na 1E+19,300,C,A,4.4,,,,,1e+19,Cu2O,,,,,,,,D
+252,NW_C_WF440_NA20,iv,CN_X_D_NW_C_WF440_NA20.iv,NW,CNm_C_WF440.def,set layer1.na 1E+20,300,C,A,4.4,,,,,1e+20,Cu2O,,,,,,,,D
+253,NW_C_WF450_NA19,iv,CN_X_D_NW_C_WF450_NA19.iv,NW,CNm_C_WF450.def,set layer1.na 1E+19,300,C,A,4.5,,,,,1e+19,Cu2O,,,,,,,,D
+254,NW_C_WF450_NA20,iv,CN_X_D_NW_C_WF450_NA20.iv,NW,CNm_C_WF450.def,set layer1.na 1E+20,300,C,A,4.5,,,,,1e+20,Cu2O,,,,,,,,D
+255,NW_C_WF460_NA20,iv,CN_X_D_NW_C_WF460_NA20.iv,NW,CNm_C_WF460.def,set layer1.na 1E+20,300,C,A,4.6,,,,,1e+20,Cu2O,,,,,,,,D
+256,NW_NB_WF400_NA19,iv,CN_X_D_NW_NB_WF400_NA19.iv,NW,CNm_NB_WF400.def,set layer1.na 1E+19,300,N,B,4.0,,,,,1e+19,NiOx,,,,,,,,D
+257,NW_NB_WF400_NA20,iv,CN_X_D_NW_NB_WF400_NA20.iv,NW,CNm_NB_WF400.def,set layer1.na 1E+20,300,N,B,4.0,,,,,1e+20,NiOx,,,,,,,,D
+258,NW_NB_WF410_NA19,iv,CN_X_D_NW_NB_WF410_NA19.iv,NW,CNm_NB_WF410.def,set layer1.na 1E+19,300,N,B,4.1,,,,,1e+19,NiOx,,,,,,,,D
+259,NW_NB_WF410_NA20,iv,CN_X_D_NW_NB_WF410_NA20.iv,NW,CNm_NB_WF410.def,set layer1.na 1E+20,300,N,B,4.1,,,,,1e+20,NiOx,,,,,,,,D
+260,NW_NB_WF420_NA17,iv,CN_X_D_NW_NB_WF420_NA17.iv,NW,CNm_NB_WF420.def,set layer1.na 1E+17,300,N,B,4.2,,,,,1e+17,NiOx,,,,,,,,D
+261,NW_NB_WF420_NA19,iv,CN_X_D_NW_NB_WF420_NA19.iv,NW,CNm_NB_WF420.def,set layer1.na 1E+19,300,N,B,4.2,,,,,1e+19,NiOx,,,,,,,,D
+262,NW_NB_WF420_NA20,iv,CN_X_D_NW_NB_WF420_NA20.iv,NW,CNm_NB_WF420.def,set layer1.na 1E+20,300,N,B,4.2,,,,,1e+20,NiOx,,,,,,,,D
+263,NW_NB_WF430_NA19,iv,CN_X_D_NW_NB_WF430_NA19.iv,NW,CNm_NB_WF430.def,set layer1.na 1E+19,300,N,B,4.3,,,,,1e+19,NiOx,,,,,,,,D
+264,NW_NB_WF430_NA20,iv,CN_X_D_NW_NB_WF430_NA20.iv,NW,CNm_NB_WF430.def,set layer1.na 1E+20,300,N,B,4.3,,,,,1e+20,NiOx,,,,,,,,D
+265,NW_NB_WF440_NA20,iv,CN_X_D_NW_NB_WF440_NA20.iv,NW,CNm_NB_WF440.def,set layer1.na 1E+20,300,N,B,4.4,,,,,1e+20,NiOx,,,,,,,,D
+266,NW_CNA_WF400_NA16,iv,CN_X_D_NW_CNA_WF400_NA16.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+16,300,CN,A,4.0,,,,,1e+16,NiOx,,,,,,,,D
+267,NW_CNA_WF400_NA17,iv,CN_X_D_NW_CNA_WF400_NA17.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+17,300,CN,A,4.0,,,,,1e+17,NiOx,,,,,,,,D
+268,NW_CNA_WF400_NA19,iv,CN_X_D_NW_CNA_WF400_NA19.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+19,300,CN,A,4.0,,,,,1e+19,NiOx,,,,,,,,D
+269,NW_CNA_WF400_NA20,iv,CN_X_D_NW_CNA_WF400_NA20.iv,NW,CNm_CNA_WF400.def,set layer1.na 1E+20,300,CN,A,4.0,,,,,1e+20,NiOx,,,,,,,,D
+270,NW_CNA_WF410_NA16,iv,CN_X_D_NW_CNA_WF410_NA16.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+16,300,CN,A,4.1,,,,,1e+16,NiOx,,,,,,,,D
+271,NW_CNA_WF410_NA17,iv,CN_X_D_NW_CNA_WF410_NA17.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+17,300,CN,A,4.1,,,,,1e+17,NiOx,,,,,,,,D
+272,NW_CNA_WF410_NA19,iv,CN_X_D_NW_CNA_WF410_NA19.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+19,300,CN,A,4.1,,,,,1e+19,NiOx,,,,,,,,D
+273,NW_CNA_WF410_NA20,iv,CN_X_D_NW_CNA_WF410_NA20.iv,NW,CNm_CNA_WF410.def,set layer1.na 1E+20,300,CN,A,4.1,,,,,1e+20,NiOx,,,,,,,,D
+274,NW_CNA_WF420_NA16,iv,CN_X_D_NW_CNA_WF420_NA16.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+16,300,CN,A,4.2,,,,,1e+16,NiOx,,,,,,,,D
+275,NW_CNA_WF420_NA17,iv,CN_X_D_NW_CNA_WF420_NA17.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+17,300,CN,A,4.2,,,,,1e+17,NiOx,,,,,,,,D
+276,NW_CNA_WF420_NA19,iv,CN_X_D_NW_CNA_WF420_NA19.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+19,300,CN,A,4.2,,,,,1e+19,NiOx,,,,,,,,D
+277,NW_CNA_WF420_NA20,iv,CN_X_D_NW_CNA_WF420_NA20.iv,NW,CNm_CNA_WF420.def,set layer1.na 1E+20,300,CN,A,4.2,,,,,1e+20,NiOx,,,,,,,,D
+278,NW_CNA_WF430_NA16,iv,CN_X_D_NW_CNA_WF430_NA16.iv,NW,CNm_CNA_WF430.def,set layer1.na 1E+16,300,CN,A,4.3,,,,,1e+16,NiOx,,,,,,,,D
+279,NW_CNA_WF430_NA17,iv,CN_X_D_NW_CNA_WF430_NA17.iv,NW,CNm_CNA_WF430.def,set layer1.na 1E+17,300,CN,A,4.3,,,,,1e+17,NiOx,,,,,,,,D
+280,NW_CNA_WF430_NA20,iv,CN_X_D_NW_CNA_WF430_NA20.iv,NW,CNm_CNA_WF430.def,set layer1.na 1E+20,300,CN,A,4.3,,,,,1e+20,NiOx,,,,,,,,D
+281,NW_CNB_WF400_NA16,iv,CN_X_D_NW_CNB_WF400_NA16.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+16,300,CN,B,4.0,,,,,1e+16,NiOx,,,,,,,,D
+282,NW_CNB_WF400_NA17,iv,CN_X_D_NW_CNB_WF400_NA17.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+17,300,CN,B,4.0,,,,,1e+17,NiOx,,,,,,,,D
+283,NW_CNB_WF400_NA19,iv,CN_X_D_NW_CNB_WF400_NA19.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+19,300,CN,B,4.0,,,,,1e+19,NiOx,,,,,,,,D
+284,NW_CNB_WF400_NA20,iv,CN_X_D_NW_CNB_WF400_NA20.iv,NW,CNm_CNB_WF400.def,set layer1.na 1E+20,300,CN,B,4.0,,,,,1e+20,NiOx,,,,,,,,D
+285,NW_CNB_WF410_NA16,iv,CN_X_D_NW_CNB_WF410_NA16.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+16,300,CN,B,4.1,,,,,1e+16,NiOx,,,,,,,,D
+286,NW_CNB_WF410_NA17,iv,CN_X_D_NW_CNB_WF410_NA17.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+17,300,CN,B,4.1,,,,,1e+17,NiOx,,,,,,,,D
+287,NW_CNB_WF410_NA19,iv,CN_X_D_NW_CNB_WF410_NA19.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+19,300,CN,B,4.1,,,,,1e+19,NiOx,,,,,,,,D
+288,NW_CNB_WF410_NA20,iv,CN_X_D_NW_CNB_WF410_NA20.iv,NW,CNm_CNB_WF410.def,set layer1.na 1E+20,300,CN,B,4.1,,,,,1e+20,NiOx,,,,,,,,D
+289,NW_CNB_WF420_NA17,iv,CN_X_D_NW_CNB_WF420_NA17.iv,NW,CNm_CNB_WF420.def,set layer1.na 1E+17,300,CN,B,4.2,,,,,1e+17,NiOx,,,,,,,,D
+290,NW_CNB_WF420_NA19,iv,CN_X_D_NW_CNB_WF420_NA19.iv,NW,CNm_CNB_WF420.def,set layer1.na 1E+19,300,CN,B,4.2,,,,,1e+19,NiOx,,,,,,,,D
+291,NW_CNB_WF420_NA20,iv,CN_X_D_NW_CNB_WF420_NA20.iv,NW,CNm_CNB_WF420.def,set layer1.na 1E+20,300,CN,B,4.2,,,,,1e+20,NiOx,,,,,,,,D
+292,NW_CNB_WF430_NA17,iv,CN_X_D_NW_CNB_WF430_NA17.iv,NW,CNm_CNB_WF430.def,set layer1.na 1E+17,300,CN,B,4.3,,,,,1e+17,NiOx,,,,,,,,D
+293,NW_CNB_WF430_NA19,iv,CN_X_D_NW_CNB_WF430_NA19.iv,NW,CNm_CNB_WF430.def,set layer1.na 1E+19,300,CN,B,4.3,,,,,1e+19,NiOx,,,,,,,,D
+294,NW_CNB_WF430_NA20,iv,CN_X_D_NW_CNB_WF430_NA20.iv,NW,CNm_CNB_WF430.def,set layer1.na 1E+20,300,CN,B,4.3,,,,,1e+20,NiOx,,,,,,,,D
+295,NW_CNB_WF440_NA19,iv,CN_X_D_NW_CNB_WF440_NA19.iv,NW,CNm_CNB_WF440.def,set layer1.na 1E+19,300,CN,B,4.4,,,,,1e+19,NiOx,,,,,,,,D
+296,NW_CNB_WF440_NA20,iv,CN_X_D_NW_CNB_WF440_NA20.iv,NW,CNm_CNB_WF440.def,set layer1.na 1E+20,300,CN,B,4.4,,,,,1e+20,NiOx,,,,,,,,D
+297,NW_NCB_WF400_NA16,iv,CN_X_D_NW_NCB_WF400_NA16.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+16,300,NC,B,4.0,,,,,1e+16,Cu2O,,,,,,,,D
+298,NW_NCB_WF400_NA17,iv,CN_X_D_NW_NCB_WF400_NA17.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+17,300,NC,B,4.0,,,,,1e+17,Cu2O,,,,,,,,D
+299,NW_NCB_WF400_NA19,iv,CN_X_D_NW_NCB_WF400_NA19.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+19,300,NC,B,4.0,,,,,1e+19,Cu2O,,,,,,,,D
+300,NW_NCB_WF400_NA20,iv,CN_X_D_NW_NCB_WF400_NA20.iv,NW,CNm_NCB_WF400.def,set layer1.na 1E+20,300,NC,B,4.0,,,,,1e+20,Cu2O,,,,,,,,D
+301,NW_NCB_WF410_NA16,iv,CN_X_D_NW_NCB_WF410_NA16.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+16,300,NC,B,4.1,,,,,1e+16,Cu2O,,,,,,,,D
+302,NW_NCB_WF410_NA17,iv,CN_X_D_NW_NCB_WF410_NA17.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+17,300,NC,B,4.1,,,,,1e+17,Cu2O,,,,,,,,D
+303,NW_NCB_WF410_NA19,iv,CN_X_D_NW_NCB_WF410_NA19.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+19,300,NC,B,4.1,,,,,1e+19,Cu2O,,,,,,,,D
+304,NW_NCB_WF410_NA20,iv,CN_X_D_NW_NCB_WF410_NA20.iv,NW,CNm_NCB_WF410.def,set layer1.na 1E+20,300,NC,B,4.1,,,,,1e+20,Cu2O,,,,,,,,D
+305,NW_NCB_WF420_NA16,iv,CN_X_D_NW_NCB_WF420_NA16.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+16,300,NC,B,4.2,,,,,1e+16,Cu2O,,,,,,,,D
+306,NW_NCB_WF420_NA17,iv,CN_X_D_NW_NCB_WF420_NA17.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+17,300,NC,B,4.2,,,,,1e+17,Cu2O,,,,,,,,D
+307,NW_NCB_WF420_NA19,iv,CN_X_D_NW_NCB_WF420_NA19.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+19,300,NC,B,4.2,,,,,1e+19,Cu2O,,,,,,,,D
+308,NW_NCB_WF420_NA20,iv,CN_X_D_NW_NCB_WF420_NA20.iv,NW,CNm_NCB_WF420.def,set layer1.na 1E+20,300,NC,B,4.2,,,,,1e+20,Cu2O,,,,,,,,D
+309,NW_NCB_WF430_NA17,iv,CN_X_D_NW_NCB_WF430_NA17.iv,NW,CNm_NCB_WF430.def,set layer1.na 1E+17,300,NC,B,4.3,,,,,1e+17,Cu2O,,,,,,,,D
+310,NW_NCB_WF430_NA19,iv,CN_X_D_NW_NCB_WF430_NA19.iv,NW,CNm_NCB_WF430.def,set layer1.na 1E+19,300,NC,B,4.3,,,,,1e+19,Cu2O,,,,,,,,D
+311,NW_NCB_WF430_NA20,iv,CN_X_D_NW_NCB_WF430_NA20.iv,NW,CNm_NCB_WF430.def,set layer1.na 1E+20,300,NC,B,4.3,,,,,1e+20,Cu2O,,,,,,,,D
+312,NW_NCB_WF440_NA19,iv,CN_X_D_NW_NCB_WF440_NA19.iv,NW,CNm_NCB_WF440.def,set layer1.na 1E+19,300,NC,B,4.4,,,,,1e+19,Cu2O,,,,,,,,D
+313,NW_NCB_WF440_NA20,iv,CN_X_D_NW_NCB_WF440_NA20.iv,NW,CNm_NCB_WF440.def,set layer1.na 1E+20,300,NC,B,4.4,,,,,1e+20,Cu2O,,,,,,,,D
+314,NW_NCB_WF450_NA20,iv,CN_X_D_NW_NCB_WF450_NA20.iv,NW,CNm_NCB_WF450.def,set layer1.na 1E+20,300,NC,B,4.5,,,,,1e+20,Cu2O,,,,,,,,D
+315,NW_NCB_WF460_NA20,iv,CN_X_D_NW_NCB_WF460_NA20.iv,NW,CNm_NCB_WF460.def,set layer1.na 1E+20,300,NC,B,4.6,,,,,1e+20,Cu2O,,,,,,,,D
+316,IF_C_WF450_Snback_1,iv,CN_X_D_IF_C_WF450_Snback_1.iv,IF,CNm_C_WF450_Sn1.def,,300,C,A,4.5,,,,,,,back_Sn,,10.0,,,,,D
+317,IFW_CNA_WF400_abs_htl_12,iv,CN_X_D_IFW_CNA_WF400_abs_htl_12.iv,IFW,CNm_CNA_WF400_abs_htl12.def,,300,CN,A,4.0,,,,,,,abs_htl,1000000000000.0,,,,,,D
+318,IFW_CNA_WF410_abs_htl_12,iv,CN_X_D_IFW_CNA_WF410_abs_htl_12.iv,IFW,CNm_CNA_WF410_abs_htl12.def,,300,CN,A,4.1,,,,,,,abs_htl,1000000000000.0,,,,,,D
+319,IFW_CNA_WF420_abs_htl_12,iv,CN_X_D_IFW_CNA_WF420_abs_htl_12.iv,IFW,CNm_CNA_WF420_abs_htl12.def,,300,CN,A,4.2,,,,,,,abs_htl,1000000000000.0,,,,,,D
+320,IFW_CNA_WF440_abs_htl_12,iv,CN_X_D_IFW_CNA_WF440_abs_htl_12.iv,IFW,CNm_CNA_WF440_abs_htl12.def,,300,CN,A,4.4,,,,,,,abs_htl,1000000000000.0,,,,,,D
+321,IFW_CNA_WF400_abs_htl_14,iv,CN_X_D_IFW_CNA_WF400_abs_htl_14.iv,IFW,CNm_CNA_WF400_abs_htl14.def,,300,CN,A,4.0,,,,,,,abs_htl,100000000000000.0,,,,,,D
+322,IFW_CNA_WF410_abs_htl_14,iv,CN_X_D_IFW_CNA_WF410_abs_htl_14.iv,IFW,CNm_CNA_WF410_abs_htl14.def,,300,CN,A,4.1,,,,,,,abs_htl,100000000000000.0,,,,,,D
+323,IFW_CNA_WF420_abs_htl_14,iv,CN_X_D_IFW_CNA_WF420_abs_htl_14.iv,IFW,CNm_CNA_WF420_abs_htl14.def,,300,CN,A,4.2,,,,,,,abs_htl,100000000000000.0,,,,,,D
+324,IFW_CNA_WF430_abs_htl_14,iv,CN_X_D_IFW_CNA_WF430_abs_htl_14.iv,IFW,CNm_CNA_WF430_abs_htl14.def,,300,CN,A,4.3,,,,,,,abs_htl,100000000000000.0,,,,,,D
+325,LI_C_WF450_L050,iv,CN_X_D_LI_C_WF450_L050.iv,LI,CNm_C_WF450_L050.def,,300,C,A,4.5,,,,,,,,,,0.5,,,,D
+326,TT_0_WF450_T280,iv,CN_X_D_TT_0_WF450_T280.iv,TT,CNm_0_WF450.def,,280,0,A,4.5,,,,,,,,,,,,,,D
+327,TT_0_WF510_T280,iv,CN_X_D_TT_0_WF510_T280.iv,TT,CNm_0_WF510.def,,280,0,A,5.1,,,,,,,,,,,,,,D
+328,TT_C_WF450_T280,iv,CN_X_D_TT_C_WF450_T280.iv,TT,CNm_C_WF450.def,,280,C,A,4.5,,,,,,,,,,,,,,D
+329,TT_C_WF510_T280,iv,CN_X_D_TT_C_WF510_T280.iv,TT,CNm_C_WF510.def,,280,C,A,5.1,,,,,,,,,,,,,,D
+330,TT_NA_WF450_T280,iv,CN_X_D_TT_NA_WF450_T280.iv,TT,CNm_NA_WF450.def,,280,N,A,4.5,,,,,,,,,,,,,,D
+331,TT_NA_WF450_T300,iv,CN_X_D_TT_NA_WF450_T300.iv,TT,CNm_NA_WF450.def,,300,N,A,4.5,,,,,,,,,,,,,,D
+332,TT_NA_WF510_T280,iv,CN_X_D_TT_NA_WF510_T280.iv,TT,CNm_NA_WF510.def,,280,N,A,5.1,,,,,,,,,,,,,,D
+333,TT_NA_WF510_T300,iv,CN_X_D_TT_NA_WF510_T300.iv,TT,CNm_NA_WF510.def,,300,N,A,5.1,,,,,,,,,,,,,,D
+334,TT_NB_WF450_T280,iv,CN_X_D_TT_NB_WF450_T280.iv,TT,CNm_NB_WF450.def,,280,N,B,4.5,,,,,,,,,,,,,,D
+335,TT_NB_WF510_T280,iv,CN_X_D_TT_NB_WF510_T280.iv,TT,CNm_NB_WF510.def,,280,N,B,5.1,,,,,,,,,,,,,,D
+336,TT_CNA_WF450_T280,iv,CN_X_D_TT_CNA_WF450_T280.iv,TT,CNm_CNA_WF450.def,,280,CN,A,4.5,,,,,,,,,,,,,,D
+337,TT_CNA_WF510_T280,iv,CN_X_D_TT_CNA_WF510_T280.iv,TT,CNm_CNA_WF510.def,,280,CN,A,5.1,,,,,,,,,,,,,,D
+338,TT_NCA_WF450_T280,iv,CN_X_D_TT_NCA_WF450_T280.iv,TT,CNm_NCA_WF450.def,,280,NC,A,4.5,,,,,,,,,,,,,,D
+339,TT_NCA_WF450_T300,iv,CN_X_D_TT_NCA_WF450_T300.iv,TT,CNm_NCA_WF450.def,,300,NC,A,4.5,,,,,,,,,,,,,,D
+340,TT_NCA_WF510_T280,iv,CN_X_D_TT_NCA_WF510_T280.iv,TT,CNm_NCA_WF510.def,,280,NC,A,5.1,,,,,,,,,,,,,,D
+341,TT_NCA_WF510_T300,iv,CN_X_D_TT_NCA_WF510_T300.iv,TT,CNm_NCA_WF510.def,,300,NC,A,5.1,,,,,,,,,,,,,,D
+342,TT_NCB_WF450_T280,iv,CN_X_D_TT_NCB_WF450_T280.iv,TT,CNm_NCB_WF450.def,,280,NC,B,4.5,,,,,,,,,,,,,,D
+343,TT_NCB_WF510_T280,iv,CN_X_D_TT_NCB_WF510_T280.iv,TT,CNm_NCB_WF510.def,,280,NC,B,5.1,,,,,,,,,,,,,,D
+344,NT_C_WF450_Nt16,iv,CN_X_D_NT_C_WF450_Nt16.iv,NT,CNm_C_WF450.def,set layer2.defect1.ntotal 1E16,300,C,A,4.5,,,,,,,,,,,1e+16,,,D
+345,CHI_NA_WF450_chi146,iv,CN_X_D_CHI_NA_WF450_chi146.iv,CHI,CNm_NA_WF450.def,set layer1.chi 1.46,300,N,A,4.5,,,,,,,,,,,,1.46,,D
+346,CHI_NA_WF450_chi177,iv,CN_X_D_CHI_NA_WF450_chi177.iv,CHI,CNm_NA_WF450.def,set layer1.chi 1.77,300,N,A,4.5,,,,,,,,,,,,1.77,,D
+347,CHI_NA_WF450_chi190,iv,CN_X_D_CHI_NA_WF450_chi190.iv,CHI,CNm_NA_WF450.def,set layer1.chi 1.9,300,N,A,4.5,,,,,,,,,,,,1.9,,D
+348,CHI_NA_WF450_chi210,iv,CN_X_D_CHI_NA_WF450_chi210.iv,CHI,CNm_NA_WF450.def,set layer1.chi 2.1,300,N,A,4.5,,,,,,,,,,,,2.1,,D
+349,CHI_NA_WF510_chi146,iv,CN_X_D_CHI_NA_WF510_chi146.iv,CHI,CNm_NA_WF510.def,set layer1.chi 1.46,300,N,A,5.1,,,,,,,,,,,,1.46,,D
+350,CHI_NCA_WF450_chi146,iv,CN_X_D_CHI_NCA_WF450_chi146.iv,CHI,CNm_NCA_WF450.def,set layer2.chi 1.46,300,NC,A,4.5,,,,,,,,,,,,1.46,,D
+351,CHI_NCA_WF450_chi177,iv,CN_X_D_CHI_NCA_WF450_chi177.iv,CHI,CNm_NCA_WF450.def,set layer2.chi 1.77,300,NC,A,4.5,,,,,,,,,,,,1.77,,D
+352,CHI_NCA_WF450_chi210,iv,CN_X_D_CHI_NCA_WF450_chi210.iv,CHI,CNm_NCA_WF450.def,set layer2.chi 2.1,300,NC,A,4.5,,,,,,,,,,,,2.1,,D
+353,CHI_NCA_WF510_chi146,iv,CN_X_D_CHI_NCA_WF510_chi146.iv,CHI,CNm_NCA_WF510.def,set layer2.chi 1.46,300,NC,A,5.1,,,,,,,,,,,,1.46,,D
+354,SEN_CNA_WF450_NimuP,iv,CN_X_D_SEN_CNA_WF450_NimuP.iv,SEN,CNm_CNA_WF450_NimuP1e-2.def,,300,CN,A,4.5,,,,,,,,,,,,,NiOx mup 1e-2,D

@@ -1,10 +1,9 @@
 """
 Last pass, one script (CN_final.script), in this order:
-  1. QE at WF 5.1 (5 structures)
+  (QE dropped: it returned an empty table and SCAPS hung right after it, three times, also at WF 5.1)
   2. J-V retry F: every J-V run still non-converged after the rerun, adaptive mesh + 0.005 V step (0 -> 1.4 V)
   3. energy bands, dark 0 V, WF 5.1 and 4.5 ('save results.eb' is in the script manual but not yet proven here)
   4. J-V retry D: same runs, adaptive mesh, sweep downward 1.4 -> 0 V (start from the forward / Voc side)
-  5. QE at WF 4.5 (it returned no data and SCAPS hung after it twice: last on purpose)
 Solver iteration limits are not script commands in SCAPS 3.3; the mesh switch is in the .def ('recalculate mesh').
 usage: python make_final.py <rerun run_status.csv>   -> final/ ; outputs CN_X_<variant>_<tag>.<kind>
 """
@@ -52,12 +51,11 @@ def main(status_csv):
         nd = "CNm_" + d[4:]
         open(os.path.join(OUT, "def", nd), "w", newline="", encoding="latin-1").write(txt)
         mdefs[d] = nd
-    plan = [("qe", "Q", dict(qbase[f"CNd_{s}_WF510.def"], tag=f"QE_{s}_WF510")) for s in STRUCTS]
-    plan += [("iv", "F", r) for r in retry]
+    # QE removed: with these defs the QE run returns an empty table and SCAPS then hangs (3 times, also at WF 5.1)
+    plan = [("iv", "F", r) for r in retry]
     plan += [("eb", "B", dict(qbase[f"CNd_{s}_WF{wf}.def"], tag=f"EB_{s}_WF{wf}")) for wf in ("510", "450") for s in STRUCTS]
     plan += [("iv", "D", r) for r in retry]
-    plan += [("qe", "Q", dict(qbase[f"CNd_{s}_WF450.def"], tag=f"QE_{s}_WF450")) for s in STRUCTS]
-    L = ["// CN final pass: QE, bands, and last J-V retry with adaptive mesh (F: 0.005 V up, D: from 1.4 V down)",
+    L = ["// CN final pass: bands and last J-V retry with adaptive mesh (F: 0.005 V up, D: from 1.4 V down)",
          "set errorhandling.overwritefile"]
     rows = []
     sec = None
@@ -100,7 +98,7 @@ powershell -NoProfile -Command "$d='C:\Program Files (x86)\Scaps3306'; if(Test-P
 if errorlevel 1 ( echo [ERROR] send this window to Claude & pause & exit /b 1 )
 echo.
 echo DONE. In SCAPS (Run as administrator): Script set-up -^> CN_final.script -^> Execute script   (about %MIN% minutes)
-echo If SCAPS freezes near the end (last QE runs), close it and run 2_COLLECT_FINAL.bat
+echo If SCAPS freezes on one run for more than 5 minutes, close it and run 2_COLLECT_FINAL.bat
 pause
 """.replace("%MIN%", str(minutes)).replace("%NM%", str(n_m))
     collect = r"""@echo off
@@ -112,7 +110,7 @@ pause
     for name, txt in (("1_INSTALL_FINAL.bat", install), ("2_COLLECT_FINAL.bat", collect)):
         with open(os.path.join(OUT, name), "w", newline="", encoding="ascii") as fh:
             fh.write(txt.replace("\n", "\r\n"))
-    print(f"{len(rows)} runs ({len(retry)} J-V x 2, 10 QE, 10 bands), {n_m} adaptive-mesh defs, ~{minutes} min")
+    print(f"{len(rows)} runs ({len(retry)} J-V x 2, 10 bands), {n_m} adaptive-mesh defs, ~{minutes} min")
 
 
 if __name__ == "__main__":
