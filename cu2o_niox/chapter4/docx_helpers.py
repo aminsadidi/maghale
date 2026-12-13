@@ -14,7 +14,7 @@ _LC = (r"A-Za-z0-9\u2080-\u209C\u2070-\u207F\u00B0\u00B1\u00B2\u00B3\u00B9\u03B1
 _LS = _LC.replace("\\u2212", "")
 _LC = _LC + r"\u06F0-\u06F9\u066B"
 LATIN = re.compile(r"\(?[" + _LS + r"]"                          # start: Latin/digit/greek, optional '('
-                   r"(?:[" + _LC + r"\-\+\./\(\)%:=\^_,\*'{}\[\]\u00A0 ]*[" + _LC + r"\)%'\*}\]])?")
+                   r"(?:[" + _LC + r"\-\+\./\(\)%:=\^_,\*'{}\[\]\u00A0\u200E ]*[" + _LC + r"\)%'\*}\]])?")
 
 
 def fa(x, nd=2):
@@ -51,6 +51,9 @@ def _rpr(font_cs="B Nazanin", size=12, bold=False, rtl=True, color=None, italic=
         rPr.append(va)
     if rtl:
         rPr.append(OxmlElement("w:rtl"))
+        lg = OxmlElement("w:lang"); lg.set(qn("w:val"), "en-US"); lg.set(qn("w:bidi"), "fa-IR"); rPr.append(lg)
+    else:   # Latin run: same language for both script slots, so LibreOffice does not break inside "(S"
+        lg = OxmlElement("w:lang"); lg.set(qn("w:val"), "en-US"); lg.set(qn("w:bidi"), "en-US"); rPr.append(lg)
     return rPr
 
 
@@ -59,7 +62,7 @@ def _run(text, **kw):
     r.append(_rpr(**kw))
     t = OxmlElement("w:t")
     t.set(qn("xml:space"), "preserve")
-    t.text = text
+    t.text = text.replace("\u200c", " ")
     r.append(t)
     return r
 
@@ -119,12 +122,97 @@ def add_runs_mixed(p, text, size=12, bold=False, font_cs="B Nazanin", latin_size
     text = _fa_fix(to_fa_numbers(text))
     """Split text into Persian (rtl) and Latin (ltr) runs. ^{..} = superscript,
     _{..} = subscript (Latin only)."""
+    text = text.replace("\u200c", " ")          # Amin: no half-spaces, plain spaces only
+    text = text.replace("،", "\u200F،").replace("؛", "\u200F؛")   # Persian comma keeps RTL order between Latin words
+    # number + Latin unit ("۴٫۵ eV", "۱۰^{۱۸} cm^{−3}") reads as one left-to-right group: LRM before the number
+    text = re.sub(r"(?<![\u06F0-\u06F9\u066B×\u200E])(\u2212?[\u06F0-\u06F9][\u06F0-\u06F9\u066B]*(?:×[\u06F0-\u06F9]+)?(?:\^\{[^}]*\})?[ \u00A0]?(?=[A-Za-zµμΩ°%×]))",
+                  "\u200E\\1", text)
     pos = 0
-    for m in LATIN.finditer(text):
-        if m.start() > pos:
-            _persian(p, text[pos:m.start()], size, bold, font_cs, color)
-        _latin(p, m.group(0), size=size, bold=bold, latin_size=latin_size, color=color)
-        pos = m.end()
+    close_at = set()      # indices of ')' whose '(' was drawn inside a Latin island
+    # (...) groups with Latin inside and no Persian letters are one left-to-right island, brackets included
+    forced = []
+    for mo in re.finditer(r"\(", text):
+        depth, k = 0, mo.start()
+        while k < len(text):
+            depth += (text[k] == "(") - (text[k] == ")")
+            if depth == 0:
+                break
+            k += 1
+        inner = text[mo.start():k + 1]
+        if (k < len(text) and not re.search(r"[\u0621-\u063A\u0641-\u064A\u067E-\u06CC]", inner)
+                and re.search(r"[A-Za-z\u0391-\u03C9]", inner)
+                and not any(f[0] <= mo.start() < f[1] for f in forced)):
+            forced.append((mo.start(), k + 1))
+    lat = []
+    for m in LATIN.finditer(text):          # cut an island at an unbalanced ')' (it closes a Persian bracket)
+        a0, depth = m.start(), 0
+        for k in range(m.start(), m.end()):
+            depth += (text[k] == "(") - (text[k] == ")")
+            if depth < 0:
+                if k > a0:
+                    lat.append((a0, k + 1 if k + 1 == m.end() else k))
+                depth, a0 = 0, None
+                rest = LATIN.match(text, k + 1, m.end())
+                nxt = re.search("[" + _LS + "]", text[k + 1:m.end()])
+                a0 = k + 1 + nxt.start() if nxt else None
+                if a0 is None:
+                    break
+        if a0 is not None and a0 < m.end():
+            lat.append((a0, m.end()))
+    forced = [f for f in forced if not any(l[0] <= f[0] and f[1] <= l[1] and l != f and (l[1] - l[0]) > (f[1] - f[0]) + 1
+                                           for l in lat)]
+    spans = forced + [l for l in lat if not any(f[0] < l[1] and l[0] < f[1] for f in forced)]
+    for a, b in sorted(spans):
+        if a < pos:
+            continue
+        seg = text[a:b]
+        if (a, b) in forced:
+            if a > pos:
+                _persian(p, text[pos:a], size, bold, font_cs, color)
+            draw = seg.replace("\u200E", "")
+            if len(draw) <= 40 and not re.search(r"[\u06F0-\u06F9]", draw):
+                draw = re.sub(r"(?<![\u06F0-\u06F9\u066B]) (?![\u06F0-\u06F9])", "\u00A0", draw)
+            p.append(_run("\u200E", size=size, rtl=False, font_cs="Times New Roman"))
+            _latin(p, draw, size=size, bold=bold, latin_size=latin_size, color=color)
+            p.append(_run("\u200E", size=size, rtl=False, font_cs="Times New Roman"))
+            pos = b
+            continue
+        # an unbalanced trailing ')' belongs to the Persian side (it must mirror with its RTL partner)
+        while seg and seg[-1] in ")]" and seg.count(seg[-1]) > seg.count("(" if seg[-1] == ")" else "["):
+            seg, b = seg[:-1], b - 1
+        seg = seg.rstrip()
+        lead = len(seg) - len(seg.lstrip())
+        seg, a = seg.lstrip(), a + lead
+        b = a + len(seg)
+        if not seg:
+            continue
+        if a > pos:
+            _persian(p, text[pos:a], size, bold, font_cs, color)
+        draw = seg
+        # RTL opening bracket glued to Latin text: draw it as the closing glyph on the right of the island,
+        # so the bracket and the word can never be split across two lines (LibreOffice breaks at script changes)
+        if seg[0] in "([" and seg.count(seg[0]) > seg.count(")" if seg[0] == "(" else "]"):
+            op, cl = seg[0], (")" if seg[0] == "(" else "]")
+            depth, k = 0, a
+            while k < len(text):
+                depth += (text[k] == op) - (text[k] == cl)
+                if depth == 0:
+                    break
+                k += 1
+            if k < len(text):
+                close_at.add(k)
+            draw = seg[1:] + cl
+        if b < len(text) and b in close_at:          # matching RTL closing bracket right after the island
+            draw = ("(" if text[b] == ")" else "[") + draw
+            b += 1
+        if len(draw) <= 32 and draw.count("/") < 3 and not re.search(r"[\u06F0-\u06F9]", draw):
+            draw = re.sub(r"(?<![\u06F0-\u06F9\u066B]) (?![\u06F0-\u06F9])", "\u00A0", draw)   # short formula on one line
+        if draw.count("/") >= 3:
+            draw = draw.replace("/", "/\u200b")
+        p.append(_run("\u200E", size=size, rtl=False, font_cs="Times New Roman"))
+        _latin(p, draw, size=size, bold=bold, latin_size=latin_size, color=color)
+        p.append(_run("\u200E", size=size, rtl=False, font_cs="Times New Roman"))
+        pos = b
     if pos < len(text):
         _persian(p, text[pos:], size, bold, font_cs, color)
 

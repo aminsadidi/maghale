@@ -63,3 +63,10 @@
 - 2026-12-13 (ch4 review): the Persian digit converter `_fa_fix` turns "digit/digit" into a decimal ٫ (e.g. 10/90 -> ۱۰٫۹۰, ^{1/2} -> ^{۱٫۲}).
   In prose never write digit/digit: use ^{0.5}, "a ÷ b", or "Cu₂O 10 و NiOₓ 10 نانومتر". Also "ln10" mixes digits: write ln(10).
   Scan the built docx for [۰-۹]٫[۰-۹]+٫[۰-۹] before delivery. Check generator for real interface-defect level (Cu2O/NiOx was mid-gap, not 0.6 eV).
+
+- 2026-12-13 (ch4 RTL fix): LibreOffice breaks lines right after "(" when the next text is Latin or a number (script/portion
+  change), even with WJ/NBSP; NBSP between a Persian digit and a Latin unit even splits "e|V". Don't fight it: print the PDF
+  from HTML with Chromium (build_ch4_html.py + print_pdf.js, Latin islands as `unicode-bidi:isolate` spans, nowrap if short).
+  Word file: LRM after each Latin island, number+unit grouped with LRM, Persian comma preceded by RLM, all-Latin (...) groups
+  as one LTR island, brackets of mixed Latin/Persian groups drawn inside the island. No B Nazanin here: PDF uses Noto Naskh Arabic.
+  Amin wants no half-spaces (ZWNJ -> space; NBSP in the PDF so "می شود" never splits). Write "C^{−2}", never "1/C²".

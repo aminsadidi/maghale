@@ -144,7 +144,7 @@ def nobreak_hyphens(path):
                 def fix(m):
                     open_tag, txt = m.group(1), m.group(2)
                     new = _re.sub(r"(?<![A-Za-z])(J|C|P|I|n|i|p)-(?=(V|f|i|p|n)(?![A-Za-z]))",
-                                  lambda k: k.group(1) + "</w:t><w:noBreakHyphen/>" + open_tag, txt)
+                                  lambda k: k.group(1) + "\u2011", txt)
                     return open_tag + new + "</w:t>"
                 x = _re.sub(r'(<w:t(?: xml:space="preserve")?>)([^<]*)</w:t>', fix, x)
                 data = x.encode("utf-8")
