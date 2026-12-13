@@ -1,7 +1,7 @@
 """
 Figures and tables for the Cu2O/NiOx thesis from checked SCAPS outputs.
 
-usage: python analyze.py <parsed_dir> <out_dir> [<parsed_rerun_dir>]
+usage: python analyze.py <parsed_dir> <out_dir> [<parsed_rerun_dir> ...]  (applied in order)
   parsed_dir: output of parse_results.py (summary_iv.csv, run_status.csv, curves/)
   parsed_rerun_dir: optional, parse_results.py output for the rerun manifest; a rerun result replaces a run
                     that failed in the first pass (never an ok one). Every figure note says which runs are missing.
@@ -42,11 +42,11 @@ def f(x):
         return None
 
 
-def load(parsed, rerun=None):
+def load(parsed, reruns=()):
     rows = list(csv.DictReader(open(os.path.join(parsed, "summary_iv.csv"), encoding="utf-8")))
     for r in rows:
         r["_curves"] = os.path.join(parsed, "curves")
-    if rerun:
+    for rerun in reruns:
         rr = {r["tag"]: r for r in csv.DictReader(open(os.path.join(rerun, "summary_iv.csv"), encoding="utf-8"))}
         for i, r in enumerate(rows):
             n = rr.get(r["tag"])
@@ -486,6 +486,58 @@ def fig_cv(rerun, out, T):
     T["Tab14_CV"] = (h, tab)
 
 
+def fig_bands(reruns, out, T):
+    """dark equilibrium band diagrams near the back contact (objective 3: barrier height and width)"""
+    found = {}
+    for d in reruns:
+        for name in os.listdir(os.path.join(d, "curves")):
+            if name.startswith("CN_X_B_EB_") and name.endswith(".eb.csv"):
+                found[name[len("CN_X_B_EB_"):-len(".eb.csv")]] = os.path.join(d, "curves", name)
+    if not found:
+        return
+    first = {"CNA": 0.05, "C": 0.1, "NB": 0.1, "NCB": 0.05, "0": 0.55}      # metal-side layer thickness, um
+    show = [("CNA", "CN"), ("C", "C"), ("NB", "N"), ("NCB", "NC"), ("0", "0")]
+    lab = {s: l for s, n, l in DISP}
+    fig, axs = plt.subplots(2, 5, figsize=(13, 5.2), sharey=True, sharex=True)
+    tab = []
+    for i, wf in enumerate(("450", "510")):
+        for j, (tag, s) in enumerate(show):
+            ax = axs[i, j]
+            p = found.get(f"{tag}_WF{wf}")
+            if not p:
+                ax.text(0.5, 0.5, "no data", transform=ax.transAxes, ha="center")
+                continue
+            rr = [row for row in csv.reader(open(p)) if row]
+            a = np.array([[float(x) for x in row] for row in rr if len(row) == len(rr[0])])
+            x, Ec, Ev, E = a[:, 1], a[:, 3], a[:, 6], a[:, 12]
+            m = x <= 0.45
+            ax.plot(x[m] * 1000, Ec[m], color=COL[s], lw=1.6, label="E$_C$")
+            ax.plot(x[m] * 1000, Ev[m], color=COL[s], lw=1.6, ls="--", label="E$_V$")
+            ax.axhline(0, color="#7a7a7a", lw=0.9, ls=":")
+            phib = -Ev[0]
+            k = (x <= first[tag])
+            Ek = np.abs(E[k])
+            w = x[k][np.argmax(Ek < 0.1 * Ek[0])] if E[0] > 0 and (Ek < 0.1 * Ek[0]).any() else None
+            if w is not None:
+                ax.axvspan(0, w * 1000, color="#d9d9d9", alpha=0.5, lw=0)
+            ax.set_title(f"{lab[s]}, WF {int(wf) / 100:.1f} eV", fontsize=8)
+            ax.text(0.97, 0.95, f"$\\varphi_b$ = {phib:.2f} eV\nw = " + (f"{w * 1000:.0f} nm" if w is not None else "n/a"), transform=ax.transAxes,
+                    ha="right", va="top", fontsize=7)
+            tab.append([lab[s].replace("$_2$", "2").replace("$_x$", "x"), int(wf) / 100, round(phib, 3), round(w * 1000, 1) if w is not None else None,
+                        float(E[0]), first[tag] * 1000])
+    for ax in axs[1]:
+        ax.set_xlabel("Distance from back metal (nm)")
+    for ax in axs[:, 0]:
+        ax.set_ylabel("Energy vs E$_F$ (eV)")
+    axs[0, 0].legend(fontsize=7, loc="center right")
+    fig.tight_layout()
+    save(fig, out, "Fig14_band_diagrams_back_contact")
+    h = ["structure", "WF_eV", "hole_barrier_phi_b_eV (E_F - E_V at metal)", "barrier_width_nm (|E| < 10% of contact value)",
+         "E_field_at_contact_V_cm", "metal_side_layer_nm"]
+    wcsv(os.path.join(out, "Tab15_barrier.csv"), h, tab)
+    T["Tab15_barrier"] = (h, tab)
+
+
 def tables_robustness(D, out, T):
     rows = []
     for st in ("NT", "CHI", "SEN"):
@@ -521,9 +573,10 @@ def write_xlsx(T, out):
     wb.save(os.path.join(out, "CN_results_tables.xlsx"))
 
 
-def main(parsed, out, rerun=None):
+def main(parsed, out, *reruns):
     os.makedirs(out, exist_ok=True)
-    D = Data(load(parsed, rerun))
+    rerun = reruns[0] if reruns else None
+    D = Data(load(parsed, reruns))
     T = {}
     status_table(D, out, T)
     fig_validation(D, out, T)
@@ -535,10 +588,11 @@ def main(parsed, out, rerun=None):
     fig_interfaces(D, out, T)
     fig_diagnostics(D, out, T)
     fig_cv(rerun, out, T)
+    fig_bands(reruns, out, T)
     tables_robustness(D, out, T)
     write_xlsx(T, out)
     print("max |PCE(CN, set A) - PCE(CN, set B)| =", dAB)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+    main(*sys.argv[1:])

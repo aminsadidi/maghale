@@ -65,7 +65,7 @@ def parse_iv(block):
 
 def interp(rows, V, col):
     for a, b in zip(rows, rows[1:]):
-        if a[0] <= V <= b[0]:
+        if min(a[0], b[0]) <= V <= max(a[0], b[0]):
             f = 0 if b[0] == a[0] else (V - a[0]) / (b[0] - a[0])
             return a[col] + f * (b[col] - a[col])
     return None

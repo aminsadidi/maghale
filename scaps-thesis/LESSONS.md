@@ -48,3 +48,4 @@
 - QE: works in the validation def but returned an empty table for low-WF (4.5 eV) cells and SCAPS hung on the next run, twice. Put QE of high-WF cells first, low-WF QE at the very end of a separate script.
 - C-V at low WF: reverse-bias branch fails (file starts at +0.05 V). Fully depleted absorber -> flat 1/C^2, no reliable Vbi.
 - 2026-12-13: QE also failed at WF 5.1 for CN defs (empty table, then SCAPS hung) - 3rd time. QE works only with the validation def (no interface-defect blocks). Do not put QE in a long script with these defs.
+- 2026-12-13 final pass: adaptive mesh ('recalculate mesh : 1' in the .def) recovered 41 of 172 points; downward sweep (startv 1.4, stopv 0) works and gives the same PCE (cross-check), Voc can differ on S-shaped curves -> prefer the upward sweep. 'save results.eb' WORKS (dark 0 V, Ev/Ec vs EF). For barrier-limited cells, try adaptive mesh first.
