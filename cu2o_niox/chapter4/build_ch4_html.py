@@ -143,8 +143,8 @@ class HtmlWriter:
 
 CSS = """
 @page { size: 8.5in 11in; margin: 3cm 3cm 3cm 3cm;
-  @bottom-center { content: counter(page, persian); font-family: 'Noto Naskh Arabic'; font-size: 11pt; } }
-@page :first { @bottom-center { content: none; } }
+  @bottom-center { content: counter(page); font-family: 'Liberation Serif'; font-size: 11pt; } }
+html { counter-reset: page PAGE0; }
 html { direction: rtl; }
 body { font-family: 'Noto Naskh Arabic', serif; font-size: 12pt; line-height: 1.75; margin: 0; color: #000;
   text-rendering: geometricPrecision; }
@@ -189,7 +189,8 @@ def main():
     B.build(w, G)
     out = sys.argv[4]
     with open(out, "w", encoding="utf-8") as fh:
-        fh.write('<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><style>' + CSS +
+        css = CSS.replace("PAGE0", str(int(os.environ.get("CH4_FIRST_PAGE", "1")) - 1))
+        fh.write('<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><style>' + css +
                  "</style></head><body>" + "\n".join(w.h) + "</body></html>")
     print("wrote", out, w.fig_n, w.tab_n, w.eq_n, len(B.CITE))
 
