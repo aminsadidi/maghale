@@ -24,6 +24,10 @@ jobs:
         uses: matlab-actions/run-command@v2
         with:
           command: cd('labkit/trimer_ring'); tr_main('ci', 1, 2)
+      - name: tr_main entci (entanglement follow-up, coarse)
+        uses: matlab-actions/run-command@v2
+        with:
+          command: cd('labkit/trimer_ring'); tr_main('entci', 1, 2); d = dir('results_entangle_*.zip'); assert(~isempty(d), 'no results zip')
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -32,3 +36,4 @@ jobs:
             labkit/trimer_ring/logs/
             labkit/trimer_ring/summary/
             labkit/trimer_ring/results/
+            labkit/trimer_ring/entangle/

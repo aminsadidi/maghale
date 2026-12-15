@@ -32,6 +32,10 @@ echo.
 if exist "%~dp0logs\ERROR.txt" (
   echo ===== PROBLEM: see logs\ERROR.txt and send a photo of it =====
 ) else (
-  echo ===== worker 1 FINISHED: the results zip is results_trimer_*.zip in this folder =====
+  if /i "%MODE%"=="entangle" (
+    echo ===== FINISHED. Please send the file results_entangle_*.zip - it is on the Desktop and in this folder =====
+  ) else (
+    echo ===== worker 1 FINISHED: the results zip is results_trimer_*.zip in this folder =====
+  )
 )
 pause

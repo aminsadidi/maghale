@@ -26,6 +26,7 @@ if strcmp(mode, 'all'), C = tr_config('full'); end
 nth = max(1, floor(2 * feature('numcores') / nw));  maxNumCompThreads(nth);   % share the logical processors between the workers
 tr_log(root, sprintf('===== ring-trimer campaign, mode %s, worker %d of %d (%d threads), MATLAB %s, %d cores, %.0f GB free =====', mode, wid, nw, nth, version, feature('numcores'), tr_freemem()));
 T0 = tic;
+if any(strcmp(mode, {'entangle', 'entci'})), entangle(root, mode, W, T0); return; end   % entanglement follow-up (Dec 2026)
 
 % ---------------- stage 0: smoke test
 Cs = C;  Cs.D = 30;  Cs.pos = [0 0 0];  Cs.plab = {'c'};
@@ -251,3 +252,57 @@ else, s = sprintf('%s | elapsed %.1f h | this stage still about %.1f h (estimate
 W = tr_worker();  fid = fopen(fullfile(root, 'logs', sprintf('STATUS_w%d.txt', W.id)), 'w');  fprintf(fid, '%s\n', s);  fclose(fid);
 fprintf('>>> %s\n', s);
 end
+
+% =====================================================================================================================
+function entangle(root, mode, W, T0)
+%  ENTANGLE - follow-up run for the entanglement study (XX-X cascade pairs, December 2026). Its own folder <root>/entangle
+%  (results, logs), so it never mixes with the trimer campaign. Emitter positions: a cross of 25 points around the best
+%  spot (x = 0, y = 5 nm): along y (0..12 nm), and along x and z at y = 5 nm (+-1.5 .. +-6 nm); all come from one BEM solve.
+%    E1  mesh 5 nm: best trimers + reference dimers at the band and the biexciton line (band + 2 nm); arm length L +-8 nm
+%    E2  mesh 5 nm: coarse spectra 1150..1750 nm (step 50) of the two best trimers per band
+%    E3  mesh 4 nm: the two best trimers per band at the band (mesh check of the small polarization-dependent Lamb shift)
+%  At the end worker 1 writes results_entangle_<date>.zip here and on the Desktop.
+eroot = fullfile(root, 'entangle');
+for d = {'logs', 'results'}, if ~exist(fullfile(eroot, d{1}), 'dir'), mkdir(fullfile(eroot, d{1})); end, end
+tf = fullfile(root, 'logs', 'timing.csv');  te = fullfile(eroot, 'logs', 'timing.csv');
+if exist(tf, 'file') && ~exist(te, 'file'), copyfile(tf, te); end                % speed of this PC, for the estimates
+C = tr_config('full');
+ys = 0:1.5:12;  xs = [-6 -4.5 -3 -1.5 1.5 3 4.5 6];
+P = [zeros(numel(ys), 1), ys(:), zeros(numel(ys), 1); xs(:), 5 * ones(numel(xs), 1), zeros(numel(xs), 1); ...
+     zeros(numel(xs), 1), 5 * ones(numel(xs), 1), xs(:)];
+lab = @(v) strrep(strrep(sprintf('%g', v), '.', 'p'), '-', 'm');
+C.pos = P;  C.plab = cell(1, size(P, 1));
+for i = 1:size(P, 1), C.plab{i} = sprintf('x%sy%sz%s', lab(P(i, 1)), lab(P(i, 2)), lab(P(i, 3))); end
+%            family  R    L   L3    phi   rtip  band
+Gs = {{'ring', 20, 284, 284, 90, 0, 1550}, {'ring', 25, 288, 288, 90, 0, 1550}, {'ring', 25, 288, 253, 90, 0, 1550}, ...
+      {'ring', 20, 284, 284, 86.25, 0, 1550}, {'ring', 20, 229, 229, 86.25, 0, 1320}, {'ring', 25, 233, 233, 90, 0, 1320}};
+best = [1 2 5 6];                                  % the two best per band (E2, E3)
+Ds = {{20, 284, 1550}, {25, 288, 1550}, {20, 229, 1320}, {25, 233, 1320}};
+hs = 5;  hf = 4;  dxx = 2;  lspec = 1150:50:1750;
+if strcmp(mode, 'entci')                           % GitHub test: coarse and tiny, same code path
+    hs = 14;  hf = 12;  Gs = Gs(1);  best = 1;  Ds = Ds(1);  lspec = [1450 1550 1650];  C.pos = P([1 4 5], :);  C.plab = C.plab([1 4 5]);
+end
+mk = @(g, dL) tr_geom(g{1}, g{2}, g{3} + dL, g{4}, g{5}, g{6}, C);
+tr_log(eroot, sprintf('===== entanglement run, mode %s, worker %d of %d, %d emitter positions =====', mode, W.id, W.n, size(C.pos, 1)));
+plan = {};
+for i = 1:numel(Gs), g = Gs{i};  plan{end + 1} = {mk(g, 0), [g{7}, g{7} + dxx]}; end                %#ok<AGROW>
+for i = 1:numel(Ds), d = Ds{i};  plan{end + 1} = {tr_geom('dimer', d{1}, d{2}, 0, 0, 0, C), [d{3}, d{3} + dxx]}; end %#ok<AGROW>
+for i = 1:numel(Gs), g = Gs{i};  for dL = [-8 8], plan{end + 1} = {mk(g, dL), g{7}}; end, end    %#ok<AGROW>
+runplan(plan, hs, C, eroot, T0, 'E1');
+plan = {};
+for i = best, plan{end + 1} = {mk(Gs{i}, 0), lspec}; end                                            %#ok<AGROW>
+runplan(plan, hs, C, eroot, T0, 'E2');
+plan = {};
+for i = best, plan{end + 1} = {mk(Gs{i}, 0), Gs{i}{7}}; end                                         %#ok<AGROW>
+runplan(plan, hf, C, eroot, T0, 'E3');
+if W.id > 1, tr_log(eroot, 'worker done (worker 1 packs the results)'); return; end
+z = sprintf('results_entangle_%s.zip', datestr(now, 'yyyymmdd_HHMM'));
+zip(fullfile(root, z), {'results', 'logs'}, eroot);
+try
+    dt = fullfile(getenv('USERPROFILE'), 'Desktop');
+    if exist(dt, 'dir'), copyfile(fullfile(root, z), fullfile(dt, z)); end
+catch
+end
+tr_log(eroot, sprintf('===== entanglement run finished in %.1f h: %s (also on the Desktop) =====', toc(T0) / 3600, z));
+end
+

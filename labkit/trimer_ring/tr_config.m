@@ -40,7 +40,7 @@ C.gold = 'gold.dat';             % Johnson-Christy (MNPBEM table)
 C.p1mesh = [4 3 2.5];            % paper-1 mesh checks (tr_paper1): meshes, single-rod wavelengths, dimer wavelengths
 C.p1lam = [1250 1320 1400 1480 1550 1620 1700];  C.p1lamd = [1450 1550 1650];
 switch mode
-    case {'full', 'all', 'paper1', 'test'}
+    case {'full', 'all', 'paper1', 'test', 'entangle', 'entci'}      % entangle: settings in tr_main/entangle
     case 'ci'                    % very small, coarse run that exercises every code path (GitHub test)
         C.bands = [1320 1550]; C.R = 25; C.phi = [75 90]; C.xoff = [0 30]; C.sgap = 10; C.rtip = 20; C.Ltune = [-10 10];
         C.hscreen = 14; C.hfine = 14; C.hcheck = 12; C.lamspec = [1450 1500 1550 1600 1650]; C.topK = 1; C.budget_h = 2; C.refine = true;

@@ -1,0 +1,18 @@
+﻿راهنمای اجرا (فقط سه قدم)
+
+۱. فایل lab_trimer_ring.zip را در درایو C:\ باز کنید (Extract to C:\). اگر پرسید فایل‌ها جایگزین شوند، «Yes to all» را بزنید.
+
+۲. در پوشه‌ی C:\trimer_ring روی فایل RUN_ENTANGLE.bat دوبار کلیک کنید.
+   - یک پنجره‌ی سیاه باز می‌شود و چند پنجره‌ی MATLAB به‌صورت کوچک‌شده اجرا می‌شوند. هیچ‌کدام را نبندید.
+   - لطفاً کامپیوتر به حالت Sleep نرود. زمان تقریبی: حدود یک روز.
+
+۳. وقتی در پنجره‌ی سیاه نوشته شد FINISHED، فایل results_entangle_*.zip روی Desktop ساخته شده است. همان یک فایل را بفرستید.
+
+اگر کامپیوتر خاموش یا ری‌استارت شد: دوباره روی RUN_ENTANGLE.bat دوبار کلیک کنید. کارهای تمام‌شده دوباره حساب نمی‌شوند.
+اگر پنجره نوشت PROBLEM: از پنجره یک عکس بفرستید.
+
+-----
+Instructions (3 steps)
+1. Extract lab_trimer_ring.zip to C:\ (replace all files).
+2. Double-click C:\trimer_ring\RUN_ENTANGLE.bat. Do not close the windows; keep the PC awake (about one day).
+3. When the black window says FINISHED, send the file results_entangle_*.zip from the Desktop.

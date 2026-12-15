@@ -5,7 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); KIT = os.path.dirname(HERE); 
 mnp = sys.argv[1]; out = os.path.join(ROOT, 'lab_trimer_ring.zip'); n = 0
 with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
     for d, ds, fs in os.walk(KIT):
-        ds[:] = [x for x in ds if x not in ('results', 'summary', 'logs', 'MNPBEM17', '__pycache__')]
+        ds[:] = [x for x in ds if x not in ('results', 'summary', 'logs', 'entangle', 'MNPBEM17', '__pycache__')]
         for f in fs:
             if f.endswith('.zip'): continue
             p = os.path.join(d, f); z.write(p, os.path.join('trimer_ring', os.path.relpath(p, KIT))); n += 1
