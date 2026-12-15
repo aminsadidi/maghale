@@ -1,0 +1,6 @@
+@echo off
+REM Writes CN_revision_resume.script with only the runs that have no output yet (after a SCAPS freeze)
+cd /d "%~dp0"
+powershell -NoProfile -Command "$d='C:\Program Files (x86)\Scaps3306'; if(Test-Path scaps_path.txt){$d=(Get-Content scaps_path.txt | Select-Object -First 1).Trim()}; $have=@{}; Get-ChildItem -Path $d, (Join-Path $env:LOCALAPPDATA 'VirtualStore') -Recurse -Force -Include 'CN_Z_*' -ErrorAction SilentlyContinue | ForEach-Object { $have[$_.Name]=1 }; $L=Get-Content (Join-Path $d 'script\CN_revision.script'); $out=New-Object System.Collections.Generic.List[string]; $out.Add('set errorhandling.overwritefile'); $blk=@(); $skip=$true; foreach($x in $L){ if($x -eq 'clear all'){ $blk=@($x) } elseif($blk.Count -gt 0){ $blk+=$x; if($x -like 'save results.iv *'){ $nm=$x.Substring(16).Trim(); if(-not $have.ContainsKey($nm)){ if($skip){ $skip=$false } else { foreach($y in $blk){$out.Add($y)} } }; $blk=@() } } }; Set-Content -Path (Join-Path $d 'script\CN_revision_resume.script') -Value $out -Encoding ASCII; Write-Host ('runs left (the one that froze is skipped): ' + (($out | Where-Object { $_ -eq 'calculate singleshot' }).Count))"
+echo In SCAPS: Script set-up -^> CN_revision_resume.script -^> Execute script
+pause
