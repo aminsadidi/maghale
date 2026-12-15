@@ -22,4 +22,5 @@ REFS = {
  "sajid": "S. Sajid, S. Alzahmi, I. Ben Salem, I.M. Obaidat, Guidelines for fabricating highly efficient perovskite solar cells with Cu₂O as the hole transport material, Nanomaterials 12 (2022) 3315.",
  "jeong": "J. Jeong et al., Pseudo-halide anion engineering for α-FAPbI₃ perovskite solar cells, Nature 592 (2021) 381–385.",
  "zuo": "C. Zuo, L. Ding, Solution-processed Cu₂O and CuO as hole transport materials for efficient perovskite solar cells, Small 11 (2015) 5528–5532.",
+ "han": "Q. Han, S.-H. Bae, P. Sun, Y.-T. Hsieh, Y. Yang, Y.S. Rim, H. Zhao, Q. Chen, W. Shi, G. Li, Y. Yang, Single crystal formamidinium lead iodide (FAPbI₃): insight into the structural, optical, and electrical properties, Advanced Materials 28 (2016) 2253–2258.",
 }
