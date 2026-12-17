@@ -70,3 +70,7 @@
   Word file: LRM after each Latin island, number+unit grouped with LRM, Persian comma preceded by RLM, all-Latin (...) groups
   as one LTR island, brackets of mixed Latin/Persian groups drawn inside the island. No B Nazanin here: PDF uses Noto Naskh Arabic.
   Amin wants no half-spaces (ZWNJ -> space; NBSP in the PDF so "می شود" never splits). Write "C^{−2}", never "1/C²".
+- 2026-12-17 (Cu2O/NiOx revision): SCAPS 3.3.06 stops (no output, script dies) at the FIRST run with "Tunneling to contact: 1" + "Intraband tunneling : 1" - twice. Put tunnelling runs LAST in any script; report as limitation if they fail.
+- Cu2O/NiOx interface defect (any Nit 1e10-1e14, Et 0.1-1.9 eV, sigma 1e-19-1e-15) changes PCE <= 0.008 %: no electrons behind the Cu2O CB barrier.
+- Bilayer advantage at low WF needs NiOx mu_p >~1 and NiOx VBM shallower than Cu2O: chi(NiOx) -0.2 eV at WF 4.5 = base at WF 4.7 exactly (phi_b = Ev - Phi_m check).
+- Reviewer-proof chapter: give before/after table, change list with pages, not-fixable list; MC (Latin hypercube, same samples for all structures) is cheap in SCAPS via one .def per sample.
