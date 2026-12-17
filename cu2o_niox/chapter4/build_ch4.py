@@ -50,6 +50,10 @@ TM = rd("Tab05_thickness_maps.csv")
 NAM = rd("Tab08_doping_maps.csv")
 NITW = rd("Tab11_Nit_x_WF.csv")
 OPT = rd("Tab16_optics.csv")
+ABT = rd("Tab17_NiOx_setA.csv")
+IFX = rd("Tab18_CuNi_interface.csv")
+SENS = rd("Tab19_sensitivity.csv")
+MCS = rd("Tab21_montecarlo_summary.csv")
 
 LAB = {"CN": "Cu₂O/NiOₓ", "C": "Cu₂O", "N": "NiOₓ", "NC": "NiOₓ/Cu₂O", "0": "بدون HTL"}
 SET = {"CN": "A", "C": "A", "N": "B", "NC": "B", "0": "A"}

@@ -18,6 +18,7 @@ SPEC = {
  "Fig10_interface_defects": ([0.505, 1.0], [[0.19, 0.52, 0.85]] * 2),
  "Fig12_ideality_and_temperature": ([0.83, 1.0], [[0.29, 0.78], []]),
  "Fig13_Mott_Schottky": ([1.0], [[0.26, 0.64]]),
+ "Fig15_uncertainty": ([1.0], [[0.29, 0.70]]),
  "Fig14_band_diagrams_back_contact": ([0.47, 1.0], [[0.136, 0.329, 0.521, 0.714, 0.906]] * 2),
 }
 im = Image.open(f"{SRC}/{sys.argv[3]}.png").convert("RGB")
