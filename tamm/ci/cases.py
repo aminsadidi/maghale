@@ -99,6 +99,38 @@ def cases():
         for seed in (1, 2):
             add(f'CV_base_r{res}_s{seed}_x', **dict(fv, P=0.4, res=res, seed=seed))
             add(f'CV_g207_40_r{res}_s{seed}_x', **dict(fv, P=0.4, res=res, seed=seed, stack=[[2.07, 0.040]] + DBR))
+    # ---- round 9 (Dec 2026, after the comments of G. M. Paterno and A. Rossini). (a) DBR with the SEM thicknesses 110 / 90 nm and the
+    # porosity that then fits Fig. 1 (44 % SiO2, 38 % TiO2; Bruggeman; their own TMM uses 43 %): optically equivalent for the bare DBR
+    # (rms 3.1 % vs 2.8 %) but with large pores. (b) Filling of the pores of the top layers under the silver (AgCl from the converted silver,
+    # dried buffer salt n = 1.5) instead of an extra interlayer. (c) Amorphised silver (lower plasma frequency, higher damping), uniform
+    # thinning of the islands, dried PBS residue in the voids and on top (spectra were taken dry without washing). (d) Combinations.
+    # Indices at 620 nm from tmm.porous (Bruggeman, pore content mixed first).
+    nT = dict(air=1.6822, agcl50=1.8878, agcl100=2.1098, salt=1.8856, water=1.8179)
+    nS = dict(air=1.2504, agcl100=1.7169, water=1.4024)
+    def dbrH(t1='air', s1='air', pairs_water=0):
+        L = []
+        for k in range(5):
+            ti = 'water' if k < pairs_water else (t1 if k == 0 else 'air'); si = 'water' if k < pairs_water else (s1 if k == 0 else 'air')
+            L += [[nT[ti], 0.090], [nS[si], 0.110]]
+        return L
+    hv = dict(film='islands', P=0.8, res=200, inc='bottom', pol='x', nsub=1.52, nb=1.6822)
+    amo1 = dict(wp_scale=0.9, dg_extra=0.3 / 1.23984); amo2 = dict(wp_scale=0.8, dg_extra=0.6 / 1.23984)
+    resid = dict(top_layer=dict(n=1.5, t=0.065), zref=0.12)
+    mods9 = (('base', dict(stack=dbrH())),
+             ('fT50agcl', dict(stack=dbrH('agcl50'))), ('fT100agcl', dict(stack=dbrH('agcl100'))),
+             ('fTS100agcl', dict(stack=dbrH('agcl100', 'agcl100'))), ('fT100salt', dict(stack=dbrH('salt'))),
+             ('f2pw', dict(stack=dbrH(pairs_water=2))),
+             ('amo1', dict(stack=dbrH(), **amo1)), ('amo2', dict(stack=dbrH(), **amo2)),
+             ('t80', dict(stack=dbrH(), t_scale=0.8)), ('t60', dict(stack=dbrH(), t_scale=0.6)),
+             ('resid', dict(stack=dbrH(), **resid)),
+             ('fT100agcl_amo1', dict(stack=dbrH('agcl100'), **amo1)), ('fT100agcl_v21', dict(stack=dbrH('agcl100'), void=0.21)))
+    for seed in (1, 2):
+        for tag, k in mods9:
+            add(f'H_{tag}_s{seed}_x', **dict(hv, seed=seed, **k))
+    gl = dict(film='islands', P=0.8, res=200, pol='x', nb=1.52, inc='bottom')          # Ag on glass (Fig. S3c,d) for the new silver changes
+    for seed in (1, 2):
+        for tag, k in (('amo1', amo1), ('amo2', amo2), ('t80', dict(t_scale=0.8)), ('t60', dict(t_scale=0.6)), ('resid', resid)):
+            add(f'HG_{tag}_s{seed}_x', **dict(gl, seed=seed, **k))
     return C
 
 

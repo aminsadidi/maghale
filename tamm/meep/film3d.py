@@ -21,7 +21,7 @@ FCEN, DF = 0.5 * (FMIN + FMAX), 1.15 * (FMAX - FMIN)
 
 
 def ag_medium(P):
-    s = [mp.DrudeSusceptibility(frequency=P['fD'], gamma=P['gD'] + P.get('dg_extra', 0.0), sigma=P['sD'])]
+    s = [mp.DrudeSusceptibility(frequency=P['fD'], gamma=P['gD'] + P.get('dg_extra', 0.0), sigma=P['sD'] * P.get('wp_scale', 1.0) ** 2)]
     s += [mp.LorentzianSusceptibility(frequency=f0, gamma=g, sigma=sg) for sg, f0, g in P['L']]
     return mp.Medium(epsilon=P['eps_inf'], E_susceptibilities=s)
 
@@ -31,6 +31,7 @@ def run(case):
                   pad=0.35, sphere=None, t_scale=1.0, tol=1e-6, tmax=200), **case)
     agP = json.load(open(os.path.join(HERE, '..', 'results', 'ag_ld.json')))['params']
     if c.get('dg_extra'): agP = dict(agP, dg_extra=c['dg_extra'])
+    if c.get('wp_scale'): agP = dict(agP, wp_scale=c['wp_scale'])       # amorphised / disordered silver: lower free-electron density
     Ag = ag_medium(agP)
     res, P, dpml, pad, zref = c['res'], c['P'], c['dpml'], c['pad'], c['zref']
     stack = c['stack']                                       # list of [n, d] from the film downwards; substrate n = c['nsub']
@@ -53,6 +54,9 @@ def run(case):
             g.append(mp.Block(size=mp.Vector3(mp.inf, mp.inf, d), center=mp.Vector3(0, 0, Z(z - d / 2)), material=mp.Medium(index=n))); z -= d
         if c['n_top'] != 1.0:
             g.append(mp.Block(size=mp.Vector3(mp.inf, mp.inf, zhi), center=mp.Vector3(0, 0, Z(zhi / 2)), material=mp.Medium(index=c['n_top'])))
+        if c.get('top_layer'):                                   # dried buffer residue: fills the voids of the film and covers it (t above z = 0)
+            tl = c['top_layer']
+            g.append(mp.Block(size=mp.Vector3(mp.inf, mp.inf, tl['t']), center=mp.Vector3(0, 0, Z(tl['t'] / 2)), material=mp.Medium(index=tl['n'])))
         if c['film'] == 'none':
             pass
         elif c['film'] == 'flat':
