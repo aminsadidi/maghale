@@ -41,7 +41,7 @@ def main():
     for tag, lab, c in TAGS:
         name = (lambda s: f'K_{tag[2:]}_s{s}_x') if tag.startswith('K:') else (lambda s: f'H_{tag}_s{s}_x')
         rs = {s: D.load(name(s)) for s in (1, 2, 3)}; rs = {s: r for s, r in rs.items() if r}
-        if rs: spec[tag] = np.mean([r[0] for r in rs.values()], 0)
+        if rs: spec[tag] = np.mean([r[0] for s, r in rs.items() if s in (1, 2)], 0)       # same two realisations for every case; seed 3 only in the paired changes
         res[tag] = dict(label=lab, seeds=sorted(rs), runs=rs)
     if 'base' not in spec: sys.exit('base runs missing')
     lb, Rb = M.dip(lam, spec['base'], LO, HI)
@@ -58,6 +58,7 @@ def main():
                 paired.append((l1 - l0, 100 * (r1 - r0)))
         v = dict(label=lab, dip=float(l), Rdip=float(R), dlam=float(l - lb), dR=float(100 * (R - Rb)),
                  rise=float(100 * (np.interp(lb, lam, spec[tag]) - Rb)), paired=paired,
+                 paired_mean=[float(np.mean([a for a, b in paired])), float(np.mean([b for a, b in paired]))] if paired else None,
                  blue_side=float(100 * np.mean((spec[tag] - spec['base'])[(lam >= 550) & (lam <= lb - 15)])))
         out['levels'][tag] = v
         print(f"{lab:44s} dip {l:6.1f} nm  dlam {v['dlam']:+6.1f}  dR {v['dR']:+5.1f} %  rise at old dip {v['rise']:+5.1f} %  "
