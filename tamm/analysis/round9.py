@@ -17,7 +17,11 @@ TAGS = [('base', 'as deposited (SEM DBR)', 'k'),
         ('amo1', 'amorphised Ag (wp x0.9, +0.3 eV)', '#9a3412'), ('amo2', 'amorphised Ag (wp x0.8, +0.6 eV)', '#d9480f'),
         ('t80', 'islands thinned to 80 %', '#1f4e9c'), ('t60', 'islands thinned to 60 %', '#6b8fd0'),
         ('resid', 'dried PBS residue (n 1.5, voids + 65 nm)', '#7a8191'),
-        ('fT100agcl_amo1', 'top TiO2 AgCl + amorphised Ag', '#6f2dbd'), ('fT100agcl_v21', 'top TiO2 AgCl + voids 21 %', '#a855f7')]
+        ('fT100agcl_amo1', 'top TiO2 AgCl + amorphised Ag', '#6f2dbd'), ('fT100agcl_v21', 'top TiO2 AgCl + voids 21 %', '#a855f7'),
+        # round 10 (K_ runs)
+        ('K:fT100_ig20', 'top TiO2 AgCl + AgCl interlayer 20 nm', '#14532d'), ('K:fTS100_ig10', 'top TiO2+SiO2 AgCl + interlayer 10 nm', '#166534'),
+        ('K:fT100_t80', 'top TiO2 AgCl + islands 80 %', '#0e7490'), ('K:fTS100_t80', 'top TiO2+SiO2 AgCl + islands 80 %', '#155e75'),
+        ('K:fTS100_amo1', 'top TiO2+SiO2 AgCl + amorphised Ag', '#7e22ce'), ('K:fT100_ig20_amo1', 'top TiO2 AgCl + interlayer 20 nm + amorphised', '#581c87')]
 LO, HI = 590, 845
 
 
@@ -35,7 +39,8 @@ def main():
     meas = measured()
     spec, res = {}, {}
     for tag, lab, c in TAGS:
-        rs = {s: D.load(f'H_{tag}_s{s}_x') for s in (1, 2)}; rs = {s: r for s, r in rs.items() if r}
+        name = (lambda s: f'K_{tag[2:]}_s{s}_x') if tag.startswith('K:') else (lambda s: f'H_{tag}_s{s}_x')
+        rs = {s: D.load(name(s)) for s in (1, 2, 3)}; rs = {s: r for s, r in rs.items() if r}
         if rs: spec[tag] = np.mean([r[0] for r in rs.values()], 0)
         res[tag] = dict(label=lab, seeds=sorted(rs), runs=rs)
     if 'base' not in spec: sys.exit('base runs missing')
@@ -77,10 +82,10 @@ def main():
     # ---- figures
     fig, ax = plt.subplots(1, 2, figsize=(13.5, 4.8), sharey=True)
     for tag, lab, c in TAGS:
-        if tag in spec and (tag == 'base' or tag.startswith(('fT', 'f2'))):
+        if tag in spec and (tag == 'base' or tag.startswith(('fT', 'f2')) or tag.startswith('K:')) and '_amo' not in tag and '_v21' not in tag and '_t80' not in tag:
             ax[0].plot(lam, 100 * spec[tag], c=c, lw=2.4 if tag == 'base' else 1.6, label=lab)
     for tag, lab, c in TAGS:
-        if tag in spec and (tag == 'base' or not tag.startswith(('fT', 'f2')) or '_' in tag):
+        if tag in spec and (tag == 'base' or not tag.startswith(('fT', 'f2', 'K:')) or '_amo' in tag or '_v21' in tag or '_t80' in tag):
             ax[1].plot(lam, 100 * spec[tag], c=c, lw=2.4 if tag == 'base' else 1.6, ls='-' if ('_' in tag or tag == 'base') else '--', label=lab)
     for a, t in zip(ax, ('(a) pore filling of the layers under the silver', '(b) silver changes, residue and combinations')):
         a.set_xlim(540, 850); a.set_ylim(0, 100); a.set_xlabel('wavelength (nm)'); a.set_title(t, loc='left', fontsize=10.5); a.legend(fontsize=7.5)
@@ -89,8 +94,8 @@ def main():
     fig, ax = plt.subplots(figsize=(7.6, 5.0))
     for tag, lab, c in TAGS[1:]:
         if tag in out['levels']:
-            v = out['levels'][tag]; ax.plot(v['dlam'], v['rise'], 'o' if not tag.startswith('f') else 's', c=c, ms=8)
-            ax.annotate(tag, (v['dlam'], v['rise']), (4, 4), textcoords='offset points', fontsize=8)
+            v = out['levels'][tag]; ax.plot(v['dlam'], v['rise'], 'D' if tag.startswith('K:') else ('o' if not tag.startswith('f') else 's'), c=c, ms=8)
+            ax.annotate(tag.replace('K:', ''), (v['dlam'], v['rise']), (4, 4), textcoords='offset points', fontsize=8)
     for k, m in meas.items():
         ax.plot(m['dlam'], m['rise'], '*', ms=16, c='#9a3412' if 'VLP' in k else '#4a5263'); ax.annotate('measured ' + k, (m['dlam'], m['rise']), (6, -16 if 'VLP' in k else 8), textcoords='offset points', fontsize=8.5, weight='bold')
     ax.axhline(0, c='0.6', lw=0.8); ax.axvline(0, c='0.6', lw=0.8)
