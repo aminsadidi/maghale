@@ -131,6 +131,19 @@ def cases():
     for seed in (1, 2):
         for tag, k in (('amo1', amo1), ('amo2', amo2), ('t80', dict(t_scale=0.8)), ('t60', dict(t_scale=0.6)), ('resid', resid)):
             add(f'HG_{tag}_s{seed}_x', **dict(gl, seed=seed, **k))
+    # ---- round 10: the pore filling of round 9 gives about half of the measured shift with the right rise at the old dip. Combinations
+    # that add optical path (thin AgCl interlayer on top of the filled pores) and that thin or amorphise the remaining silver (these
+    # reproduce the Ag-on-glass controls), and a third realisation of the main round-9 cases.
+    for seed in (1, 2):
+        for tag, k in (('fT100_ig20', dict(stack=[[2.07, 0.020]] + dbrH('agcl100'))),
+                       ('fTS100_ig10', dict(stack=[[2.07, 0.010]] + dbrH('agcl100', 'agcl100'))),
+                       ('fT100_t80', dict(stack=dbrH('agcl100'), t_scale=0.8)), ('fTS100_t80', dict(stack=dbrH('agcl100', 'agcl100'), t_scale=0.8)),
+                       ('fTS100_amo1', dict(stack=dbrH('agcl100', 'agcl100'), **amo1)),
+                       ('fT100_ig20_amo1', dict(stack=[[2.07, 0.020]] + dbrH('agcl100'), **amo1))):
+            add(f'K_{tag}_s{seed}_x', **dict(hv, seed=seed, **k))
+    for tag, k in mods9:
+        if tag in ('base', 'fT100agcl', 'fTS100agcl'):
+            add(f'H_{tag}_s3_x', **dict(hv, seed=3, **k))
     return C
 
 
