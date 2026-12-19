@@ -92,7 +92,7 @@ def main():
             v = out['levels'][tag]; ax.plot(v['dlam'], v['rise'], 'o' if not tag.startswith('f') else 's', c=c, ms=8)
             ax.annotate(tag, (v['dlam'], v['rise']), (4, 4), textcoords='offset points', fontsize=8)
     for k, m in meas.items():
-        ax.plot(m['dlam'], m['rise'], '*', ms=16, c='#9a3412' if 'VLP' in k else '#4a5263'); ax.annotate('measured ' + k, (m['dlam'], m['rise']), (6, -12), textcoords='offset points', fontsize=8.5, weight='bold')
+        ax.plot(m['dlam'], m['rise'], '*', ms=16, c='#9a3412' if 'VLP' in k else '#4a5263'); ax.annotate('measured ' + k, (m['dlam'], m['rise']), (6, -16 if 'VLP' in k else 8), textcoords='offset points', fontsize=8.5, weight='bold')
     ax.axhline(0, c='0.6', lw=0.8); ax.axvline(0, c='0.6', lw=0.8)
     ax.set_xlabel('shift of the reflectance minimum (nm)'); ax.set_ylabel('rise of R at the old dip wavelength (%)')
     ax.set_title('round 9: which change reproduces the measurement? (SEM-thickness porous DBR)', fontsize=10)
