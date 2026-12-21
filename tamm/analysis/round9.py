@@ -30,7 +30,7 @@ def measured():
     for k, f in (('PBS', 'fig2d_vlp0.csv'), ('VLP 10 ng/mL', 'fig2c_vlp10.csv')):
         d = np.genfromtxt(os.path.join(ROOT, 'data', f), delimiter=',', names=True); d = d[np.argsort(d['lambda_nm'])]
         rb, ra = np.interp(lam, d['lambda_nm'], d['R_before']) / 100, np.interp(lam, d['lambda_nm'], d['R_after']) / 100
-        (l0, r0), (l1, r1) = M.tamm_dip(lam, rb), M.tamm_dip(lam, ra)
+        (l0, r0), (l1, r1) = M.dip(lam, rb, LO, HI), M.dip(lam, ra, LO, HI)     # measured spectra: deepest minimum (noisy flat bottom; as in version 1)
         out[k] = dict(before=rb, after=ra, dlam=l1 - l0, dR=100 * (r1 - r0), rise=100 * (np.interp(l0, lam, ra) - r0), dip0=l0, dip1=l1)
     return out
 
