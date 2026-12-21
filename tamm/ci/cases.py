@@ -144,6 +144,27 @@ def cases():
     for tag, k in mods9:
         if tag in ('base', 'fT100agcl', 'fTS100agcl'):
             add(f'H_{tag}_s3_x', **dict(hv, seed=3, **k))
+    # ---- round 11 (final checks before the revised report). (B) mass-consistent conversion: every nm of AgCl formed removes 1/2.5 nm of
+    # silver from the islands (molar volumes 25.8 / 10.3 cm3/mol): top TiO2 pores (38 % of 90 nm = 34 nm AgCl -> 13.7 nm Ag of 33),
+    # removed as uniform thinning or as dissolution (larger voids). (E) predictions the authors can measure on their samples: R from the
+    # film side (and T) of the as-deposited and converted devices. (F) grid convergence (5 vs 3.3 nm) of the best combination with the
+    # SEM DBR. (C) more amorphisation points (plasma frequency and damping separately), in the device and on glass.
+    for seed in (1, 2):
+        for tag, k in (('m50', dict(stack=dbrH('agcl50'), t_scale=0.79)), ('m100', dict(stack=dbrH('agcl100'), t_scale=0.585)),
+                       ('m100v', dict(stack=dbrH('agcl100'), void=0.50)),
+                       ('m100ig10', dict(stack=[[2.07, 0.010]] + dbrH('agcl100'), t_scale=0.46)),
+                       ('am_wp95_g15', dict(stack=dbrH(), wp_scale=0.95, dg_extra=0.15 / 1.23984)),
+                       ('am_wp100_g50', dict(stack=dbrH(), dg_extra=0.5 / 1.23984)), ('am_wp85_g0', dict(stack=dbrH(), wp_scale=0.85))):
+            add(f'Q_{tag}_s{seed}_x', **dict(hv, seed=seed, **k))
+        for tag, k in (('base', dict(stack=dbrH())), ('best', dict(stack=[[2.07, 0.020]] + dbrH('agcl100'))),
+                       ('m100', dict(stack=dbrH('agcl100'), t_scale=0.585))):
+            add(f'Q_top_{tag}_s{seed}_x', **dict(hv, seed=seed, inc='top', **k))
+        for tag, k in (('am_wp95_g15', dict(wp_scale=0.95, dg_extra=0.15 / 1.23984)), ('am_wp100_g50', dict(dg_extra=0.5 / 1.23984)),
+                       ('am_wp85_g0', dict(wp_scale=0.85))):
+            add(f'QG_{tag}_s{seed}_x', **dict(gl, seed=seed, **k))
+        for res in (200, 300):
+            add(f'Q_cv_base_r{res}_s{seed}_x', **dict(hv, P=0.4, res=res, seed=seed, stack=dbrH()))
+            add(f'Q_cv_best_r{res}_s{seed}_x', **dict(hv, P=0.4, res=res, seed=seed, stack=[[2.07, 0.020]] + dbrH('agcl100')))
     return C
 
 
