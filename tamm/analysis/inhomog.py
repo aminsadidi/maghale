@@ -25,13 +25,13 @@ def mean(prefix, seeds=(1, 2)):
 
 
 def metrics(Rb, Ra):
-    (l0, r0), (l1, r1) = M.dip(lam, Rb, 590, 845), M.dip(lam, Ra, 590, 845)
+    (l0, r0), (l1, r1) = M.tamm_dip(lam, Rb), M.tamm_dip(lam, Ra)
     return dict(dlam=float(l1 - l0), dR=float(100 * (r1 - r0)), rise=float(100 * (np.interp(l0, lam, Ra) - r0)))
 
 
 def main():
     meas = R9.measured(); base, _ = mean('H_base')
-    lb, _ = M.dip(lam, base, 590, 845)
+    lb, _ = M.tamm_dip(lam, base)
     out = {}
     fig, axs = plt.subplots(1, 2, figsize=(13, 4.6), sharey=True)
     for j, (k, m) in enumerate(meas.items()):

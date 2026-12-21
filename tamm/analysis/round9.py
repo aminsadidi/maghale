@@ -30,7 +30,7 @@ def measured():
     for k, f in (('PBS', 'fig2d_vlp0.csv'), ('VLP 10 ng/mL', 'fig2c_vlp10.csv')):
         d = np.genfromtxt(os.path.join(ROOT, 'data', f), delimiter=',', names=True); d = d[np.argsort(d['lambda_nm'])]
         rb, ra = np.interp(lam, d['lambda_nm'], d['R_before']) / 100, np.interp(lam, d['lambda_nm'], d['R_after']) / 100
-        (l0, r0), (l1, r1) = M.dip(lam, rb, LO, HI), M.dip(lam, ra, LO, HI)
+        (l0, r0), (l1, r1) = M.tamm_dip(lam, rb), M.tamm_dip(lam, ra)
         out[k] = dict(before=rb, after=ra, dlam=l1 - l0, dR=100 * (r1 - r0), rise=100 * (np.interp(l0, lam, ra) - r0), dip0=l0, dip1=l1)
     return out
 
@@ -44,17 +44,17 @@ def main():
         if rs: spec[tag] = np.mean([r[0] for s, r in rs.items() if s in (1, 2)], 0)       # same two realisations for every case; seed 3 only in the paired changes
         res[tag] = dict(label=lab, seeds=sorted(rs), runs=rs)
     if 'base' not in spec: sys.exit('base runs missing')
-    lb, Rb = M.dip(lam, spec['base'], LO, HI)
+    lb, Rb = M.tamm_dip(lam, spec['base'])
     out = dict(levels={}, measured={k: {q: float(v[q]) for q in ('dlam', 'dR', 'rise', 'dip0', 'dip1')} for k, v in meas.items()})
     print(f'as deposited (SEM DBR): dip {lb:.1f} nm, R {100*Rb:.1f} %   (measured before: PBS {meas["PBS"]["dip0"]:.0f}, VLP {meas["VLP 10 ng/mL"]["dip0"]:.0f} nm)')
     for tag, lab, c in TAGS[1:]:
         if tag not in spec: print(f'{lab:44s} missing'); continue
-        l, R = M.dip(lam, spec[tag], LO, HI)
+        l, R = M.tamm_dip(lam, spec[tag])
         paired = []
         for s, r in res[tag]['runs'].items():
             b = res['base']['runs'].get(s)
             if b is not None:
-                (l0, r0), (l1, r1) = M.dip(lam, b[0], LO, HI), M.dip(lam, r[0], LO, HI)
+                (l0, r0), (l1, r1) = M.tamm_dip(lam, b[0]), M.tamm_dip(lam, r[0])
                 paired.append((l1 - l0, 100 * (r1 - r0)))
         v = dict(label=lab, dip=float(l), Rdip=float(R), dlam=float(l - lb), dR=float(100 * (R - Rb)),
                  rise=float(100 * (np.interp(lb, lam, spec[tag]) - Rb)), paired=paired,

@@ -127,3 +127,23 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+def tamm_dip(lam, R, lo=540, hi=845, prom=0.02):
+    """the Tamm dip = the FIRST local minimum on the red side of the stop band (not the deepest minimum in the window, which for strong
+    silver changes is a broad minimum near 790 nm): start at the stop-band maximum in 540-650 nm, walk to longer wavelengths and take the
+    first local minimum whose depth below the following maximum exceeds `prom`"""
+    m = (lam >= 540) & (lam <= 650); i0 = np.where(m)[0][np.argmax(R[m])]
+    idx = np.where((lam >= lam[i0]) & (lam <= hi))[0]
+    for k in range(1, len(idx) - 1):
+        i = idx[k]
+        if R[i] <= R[i - 1] and R[i] < R[i + 1]:
+            nxt = R[i:idx[-1] + 1].max() if i < idx[-1] else R[i]
+            j = i + 1
+            while j <= idx[-1] and R[j] >= R[j - 1]: j += 1
+            if R[j - 1] - R[i] >= prom or j > idx[-1]:
+                if 0 < i < len(lam) - 1:
+                    a, b, c = R[i - 1], R[i], R[i + 1]; s = float(np.clip(0.5 * (a - c) / (a - 2 * b + c), -1, 1)) if (a - 2 * b + c) > 0 else 0.0
+                    return lam[i] + s * (lam[1] - lam[0]), b - 0.25 * (a - c) * s
+                return lam[i], R[i]
+    return dip(lam, R, lo, hi)
