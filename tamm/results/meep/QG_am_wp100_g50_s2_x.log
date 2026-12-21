@@ -1,0 +1,537 @@
+-----------
+Initializing structure...
+time for choose_chunkdivision = 5.91278e-05 s
+Working in 3D dimensions.
+Computational cell is 0.01 x 0.01 x 1.57 with resolution 200
+     block, center = (0,0,0)
+          size (1e+20,1e+20,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.3104,2.3104,2.3104)
+time for set_epsilon = 0.00818586 s
+-----------
+field decay(t = 2.0025): 0.00033729786048892807 / 0.00033729786048892807 = 1.0
+field decay(t = 4.005): 0.10840827719483892 / 0.10840827719483892 = 1.0
+field decay(t = 6.0075): 0.014866078602226015 / 0.10840827719483892 = 0.13713047552178753
+field decay(t = 8.01): 9.200072917020102e-12 / 0.10840827719483892 = 8.486504125958102e-11
+run 0 finished at t = 8.01 (3204 timesteps)
+-----------
+Initializing structure...
+time for choose_chunkdivision = 5.6982e-05 s
+Working in 3D dimensions.
+Computational cell is 0.01 x 0.01 x 1.57 with resolution 200
+     block, center = (0,0,0)
+          size (1e+20,1e+20,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (1,1,1)
+time for set_epsilon = 0.00813699 s
+-----------
+field decay(t = 2.0025): 0.0015242511228398855 / 0.0015242511228398855 = 1.0
+field decay(t = 4.005): 0.25015682494020763 / 0.25015682494020763 = 1.0
+field decay(t = 6.0075): 0.0090761897312058 / 0.25015682494020763 = 0.03628199923538039
+field decay(t = 8.01): 6.4355820250339175e-12 / 0.25015682494020763 = 2.57261900672594e-11
+run 0 finished at t = 8.01 (3204 timesteps)
+-----------
+Initializing structure...
+time for choose_chunkdivision = 0.00157022 s
+Working in 3D dimensions.
+Computational cell is 0.8 x 0.8 x 1.57 with resolution 200
+     block, center = (0,0,-0.41)
+          size (1e+20,1e+20,0.75)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.3104,2.3104,2.3104)
+     cylinder, center = (-0.161207,0.251381,-0.0167132)
+          radius 0.0267015, height 0.0365736, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.68111,2.68111,2.68111)
+     ellipsoid, center = (-0.161207,0.251381,0.00157361)
+          size (0.053403,0.053403,0.0182868)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.68111,2.68111,2.68111)
+     cylinder, center = (0.0800804,0.182848,-0.0184248)
+          radius 0.01, height 0.0331504, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.68111,2.68111,2.68111)
+     ellipsoid, center = (0.0800804,0.182848,-0.00184957)
+          size (0.02,0.02,0.0165752)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.68111,2.68111,2.68111)
+     cylinder, center = (-0.355883,-0.180025,-0.0174135)
+          radius 0.0220712, height 0.0351731, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.68111,2.68111,2.68111)
+     ellipsoid, center = (-0.355883,-0.180025,0.000173091)
+          size (0.0441424,0.0441424,0.0175865)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.68111,2.68111,2.68111)
+     cylinder, center = (0.444117,-0.180025,-0.0174135)
+          radius 0.0220712, height 0.0351731, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.68111,2.68111,2.68111)
+     ellipsoid, center = (0.444117,-0.180025,0.000173091)
+          size (0.0441424,0.0441424,0.0175865)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.68111,2.68111,2.68111)
+     cylinder, center = (0.0498125,-0.27995,-0.0218476)
+          radius 0.0200156, height 0.0263048, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.68111,2.68111,2.68111)
+     ...(+ 909 objects not shown)...
+time for set_epsilon = 110.258 s
+lorentzian susceptibility: frequency=2.70138, gamma=1.01828
+lorentzian susceptibility: frequency=3.69138, gamma=0.0439712
+drude susceptibility: frequency=6.9653, gamma=0.440086
+-----------
+on time step 1 (time=0.0025), 6.50458 s/step
+on time step 19 (time=0.0475), 0.225963 s/step
+on time step 37 (time=0.0925), 0.228573 s/step
+on time step 56 (time=0.14), 0.221579 s/step
+on time step 74 (time=0.185), 0.224069 s/step
+on time step 92 (time=0.23), 0.223331 s/step
+on time step 110 (time=0.275), 0.225093 s/step
+on time step 128 (time=0.32), 0.223094 s/step
+on time step 146 (time=0.365), 0.226048 s/step
+on time step 164 (time=0.41), 0.222535 s/step
+on time step 182 (time=0.455), 0.225475 s/step
+on time step 200 (time=0.5), 0.224901 s/step
+on time step 218 (time=0.545), 0.223155 s/step
+on time step 236 (time=0.59), 0.224207 s/step
+on time step 254 (time=0.635), 0.223969 s/step
+on time step 272 (time=0.68), 0.225969 s/step
+on time step 290 (time=0.725), 0.22634 s/step
+on time step 308 (time=0.77), 0.22483 s/step
+on time step 326 (time=0.815), 0.227962 s/step
+on time step 344 (time=0.86), 0.223588 s/step
+on time step 362 (time=0.905), 0.225809 s/step
+on time step 380 (time=0.95), 0.225427 s/step
+on time step 398 (time=0.995), 0.227819 s/step
+on time step 416 (time=1.04), 0.223528 s/step
+on time step 434 (time=1.085), 0.223342 s/step
+on time step 452 (time=1.13), 0.224856 s/step
+on time step 470 (time=1.175), 0.226768 s/step
+on time step 488 (time=1.22), 0.223539 s/step
+on time step 507 (time=1.2675), 0.222093 s/step
+on time step 525 (time=1.3125), 0.226421 s/step
+on time step 543 (time=1.3575), 0.223633 s/step
+on time step 561 (time=1.4025), 0.22536 s/step
+on time step 579 (time=1.4475), 0.22409 s/step
+on time step 597 (time=1.4925), 0.227053 s/step
+on time step 615 (time=1.5375), 0.223339 s/step
+on time step 633 (time=1.5825), 0.223744 s/step
+on time step 651 (time=1.6275), 0.225215 s/step
+on time step 670 (time=1.675), 0.222526 s/step
+on time step 688 (time=1.72), 0.222619 s/step
+on time step 707 (time=1.7675), 0.221215 s/step
+on time step 725 (time=1.8125), 0.224697 s/step
+on time step 743 (time=1.8575), 0.223202 s/step
+on time step 761 (time=1.9025), 0.223511 s/step
+on time step 779 (time=1.9475), 0.22407 s/step
+on time step 797 (time=1.9925), 0.226647 s/step
+field decay(t = 2.0025): 7.235643675318117e-05 / 7.235643675318117e-05 = 1.0
+on time step 816 (time=2.04), 0.221637 s/step
+on time step 834 (time=2.085), 0.223094 s/step
+on time step 852 (time=2.13), 0.225542 s/step
+on time step 870 (time=2.175), 0.223297 s/step
+on time step 888 (time=2.22), 0.224252 s/step
+on time step 906 (time=2.265), 0.222999 s/step
+on time step 924 (time=2.31), 0.225926 s/step
+on time step 942 (time=2.355), 0.22394 s/step
+on time step 960 (time=2.4), 0.22338 s/step
+on time step 978 (time=2.445), 0.225729 s/step
+on time step 996 (time=2.49), 0.223564 s/step
+on time step 1014 (time=2.535), 0.222846 s/step
+on time step 1032 (time=2.58), 0.224919 s/step
+on time step 1050 (time=2.625), 0.2268 s/step
+on time step 1068 (time=2.67), 0.224695 s/step
+on time step 1086 (time=2.715), 0.225141 s/step
+on time step 1104 (time=2.76), 0.22642 s/step
+on time step 1122 (time=2.805), 0.227186 s/step
+on time step 1140 (time=2.85), 0.224474 s/step
+on time step 1158 (time=2.895), 0.224005 s/step
+on time step 1176 (time=2.94), 0.226369 s/step
+on time step 1194 (time=2.985), 0.222911 s/step
+on time step 1212 (time=3.03), 0.223977 s/step
+on time step 1230 (time=3.075), 0.226535 s/step
+on time step 1248 (time=3.12), 0.227014 s/step
+on time step 1266 (time=3.165), 0.224318 s/step
+on time step 1284 (time=3.21), 0.224934 s/step
+on time step 1302 (time=3.255), 0.228341 s/step
+on time step 1320 (time=3.3), 0.224165 s/step
+on time step 1338 (time=3.345), 0.223273 s/step
+on time step 1356 (time=3.39), 0.226987 s/step
+on time step 1374 (time=3.435), 0.226673 s/step
+on time step 1392 (time=3.48), 0.224297 s/step
+on time step 1410 (time=3.525), 0.224064 s/step
+on time step 1428 (time=3.57), 0.225426 s/step
+on time step 1446 (time=3.615), 0.227789 s/step
+on time step 1464 (time=3.66), 0.226092 s/step
+on time step 1482 (time=3.705), 0.224512 s/step
+on time step 1500 (time=3.75), 0.226684 s/step
+on time step 1518 (time=3.795), 0.225305 s/step
+on time step 1536 (time=3.84), 0.223829 s/step
+on time step 1554 (time=3.885), 0.222995 s/step
+on time step 1572 (time=3.93), 0.226318 s/step
+on time step 1590 (time=3.975), 0.224926 s/step
+field decay(t = 4.005): 0.025870362419684788 / 0.025870362419684788 = 1.0
+on time step 1608 (time=4.02), 0.223768 s/step
+on time step 1626 (time=4.065), 0.228359 s/step
+on time step 1645 (time=4.1125), 0.222188 s/step
+on time step 1663 (time=4.1575), 0.223703 s/step
+on time step 1681 (time=4.2025), 0.223807 s/step
+on time step 1699 (time=4.2475), 0.226676 s/step
+on time step 1717 (time=4.2925), 0.223769 s/step
+on time step 1735 (time=4.3375), 0.223534 s/step
+on time step 1753 (time=4.3825), 0.22295 s/step
+on time step 1771 (time=4.4275), 0.225797 s/step
+on time step 1789 (time=4.4725), 0.224012 s/step
+on time step 1807 (time=4.5175), 0.222443 s/step
+on time step 1825 (time=4.5625), 0.224159 s/step
+on time step 1844 (time=4.61), 0.222153 s/step
+on time step 1862 (time=4.655), 0.223829 s/step
+on time step 1880 (time=4.7), 0.22314 s/step
+on time step 1898 (time=4.745), 0.226962 s/step
+on time step 1916 (time=4.79), 0.22263 s/step
+on time step 1934 (time=4.835), 0.224355 s/step
+on time step 1952 (time=4.88), 0.226996 s/step
+on time step 1970 (time=4.925), 0.224596 s/step
+on time step 1988 (time=4.97), 0.224348 s/step
+on time step 2006 (time=5.015), 0.224712 s/step
+on time step 2024 (time=5.06), 0.225388 s/step
+on time step 2042 (time=5.105), 0.222387 s/step
+on time step 2060 (time=5.15), 0.222693 s/step
+on time step 2078 (time=5.195), 0.22351 s/step
+on time step 2096 (time=5.24), 0.226973 s/step
+on time step 2114 (time=5.285), 0.224603 s/step
+on time step 2132 (time=5.33), 0.225912 s/step
+on time step 2150 (time=5.375), 0.228366 s/step
+on time step 2168 (time=5.42), 0.226295 s/step
+on time step 2186 (time=5.465), 0.224896 s/step
+on time step 2204 (time=5.51), 0.225426 s/step
+on time step 2222 (time=5.555), 0.228059 s/step
+on time step 2240 (time=5.6), 0.225435 s/step
+on time step 2258 (time=5.645), 0.224219 s/step
+on time step 2276 (time=5.69), 0.226464 s/step
+on time step 2294 (time=5.735), 0.225787 s/step
+on time step 2312 (time=5.78), 0.224486 s/step
+on time step 2330 (time=5.825), 0.224574 s/step
+on time step 2348 (time=5.87), 0.227982 s/step
+on time step 2366 (time=5.915), 0.2245 s/step
+on time step 2384 (time=5.96), 0.223561 s/step
+on time step 2402 (time=6.005), 0.224523 s/step
+field decay(t = 6.0075): 0.004682864810496909 / 0.025870362419684788 = 0.18101272547050645
+on time step 2420 (time=6.05), 0.228913 s/step
+on time step 2438 (time=6.095), 0.228212 s/step
+on time step 2456 (time=6.14), 0.224851 s/step
+on time step 2474 (time=6.185), 0.230091 s/step
+on time step 2492 (time=6.23), 0.227277 s/step
+on time step 2510 (time=6.275), 0.225749 s/step
+on time step 2528 (time=6.32), 0.223719 s/step
+on time step 2546 (time=6.365), 0.227109 s/step
+on time step 2564 (time=6.41), 0.225662 s/step
+on time step 2582 (time=6.455), 0.226435 s/step
+on time step 2600 (time=6.5), 0.227856 s/step
+on time step 2618 (time=6.545), 0.226525 s/step
+on time step 2636 (time=6.59), 0.226604 s/step
+on time step 2654 (time=6.635), 0.226631 s/step
+on time step 2672 (time=6.68), 0.229226 s/step
+on time step 2690 (time=6.725), 0.229168 s/step
+on time step 2708 (time=6.77), 0.227544 s/step
+on time step 2726 (time=6.815), 0.225989 s/step
+on time step 2744 (time=6.86), 0.228456 s/step
+on time step 2762 (time=6.905), 0.225073 s/step
+on time step 2780 (time=6.95), 0.224022 s/step
+on time step 2798 (time=6.995), 0.226235 s/step
+on time step 2816 (time=7.04), 0.223891 s/step
+on time step 2834 (time=7.085), 0.224219 s/step
+on time step 2852 (time=7.13), 0.227832 s/step
+on time step 2870 (time=7.175), 0.22832 s/step
+on time step 2888 (time=7.22), 0.224851 s/step
+on time step 2906 (time=7.265), 0.224922 s/step
+on time step 2924 (time=7.31), 0.224012 s/step
+on time step 2942 (time=7.355), 0.22797 s/step
+on time step 2960 (time=7.4), 0.225656 s/step
+on time step 2978 (time=7.445), 0.225196 s/step
+on time step 2996 (time=7.49), 0.227387 s/step
+on time step 3014 (time=7.535), 0.226296 s/step
+on time step 3032 (time=7.58), 0.224877 s/step
+on time step 3050 (time=7.625), 0.224341 s/step
+on time step 3068 (time=7.67), 0.229652 s/step
+on time step 3086 (time=7.715), 0.223551 s/step
+on time step 3104 (time=7.76), 0.22491 s/step
+on time step 3122 (time=7.805), 0.229034 s/step
+on time step 3140 (time=7.85), 0.224025 s/step
+on time step 3158 (time=7.895), 0.224787 s/step
+on time step 3176 (time=7.94), 0.223723 s/step
+on time step 3194 (time=7.985), 0.226117 s/step
+field decay(t = 8.01): 4.34670154858354e-06 / 0.025870362419684788 = 0.00016801857964216728
+on time step 3212 (time=8.03), 0.223932 s/step
+on time step 3230 (time=8.075), 0.225769 s/step
+on time step 3248 (time=8.12), 0.225451 s/step
+on time step 3266 (time=8.165), 0.229036 s/step
+on time step 3284 (time=8.21), 0.224019 s/step
+on time step 3302 (time=8.255), 0.224237 s/step
+on time step 3320 (time=8.3), 0.227325 s/step
+on time step 3338 (time=8.345), 0.225869 s/step
+on time step 3356 (time=8.39), 0.224737 s/step
+on time step 3374 (time=8.435), 0.22549 s/step
+on time step 3392 (time=8.48), 0.226954 s/step
+on time step 3410 (time=8.525), 0.2262 s/step
+on time step 3428 (time=8.57), 0.224849 s/step
+on time step 3446 (time=8.615), 0.226789 s/step
+on time step 3464 (time=8.66), 0.223596 s/step
+on time step 3482 (time=8.705), 0.224689 s/step
+on time step 3500 (time=8.75), 0.223856 s/step
+on time step 3518 (time=8.795), 0.225475 s/step
+on time step 3536 (time=8.84), 0.223362 s/step
+on time step 3554 (time=8.885), 0.223722 s/step
+on time step 3572 (time=8.93), 0.223922 s/step
+on time step 3590 (time=8.975), 0.22504 s/step
+on time step 3608 (time=9.02), 0.222663 s/step
+on time step 3626 (time=9.065), 0.22327 s/step
+on time step 3644 (time=9.11), 0.226894 s/step
+on time step 3662 (time=9.155), 0.222598 s/step
+on time step 3680 (time=9.2), 0.223742 s/step
+on time step 3698 (time=9.245), 0.223828 s/step
+on time step 3716 (time=9.29), 0.226013 s/step
+on time step 3734 (time=9.335), 0.223225 s/step
+on time step 3752 (time=9.38), 0.223897 s/step
+on time step 3770 (time=9.425), 0.22591 s/step
+on time step 3788 (time=9.47), 0.223116 s/step
+on time step 3806 (time=9.515), 0.222846 s/step
+on time step 3824 (time=9.56), 0.224832 s/step
+on time step 3842 (time=9.605), 0.226155 s/step
+on time step 3860 (time=9.65), 0.223038 s/step
+on time step 3878 (time=9.695), 0.22384 s/step
+on time step 3896 (time=9.74), 0.22445 s/step
+on time step 3914 (time=9.785), 0.226609 s/step
+on time step 3932 (time=9.83), 0.224758 s/step
+on time step 3950 (time=9.875), 0.224591 s/step
+on time step 3968 (time=9.92), 0.227292 s/step
+on time step 3986 (time=9.965), 0.224362 s/step
+on time step 4004 (time=10.01), 0.225197 s/step
+field decay(t = 10.012500000000001): 4.302841832733778e-06 / 0.025870362419684788 = 0.00016632321429945414
+on time step 4022 (time=10.055), 0.230715 s/step
+on time step 4040 (time=10.1), 0.230348 s/step
+on time step 4058 (time=10.145), 0.226027 s/step
+on time step 4076 (time=10.19), 0.226169 s/step
+on time step 4094 (time=10.235), 0.225356 s/step
+on time step 4112 (time=10.28), 0.229369 s/step
+on time step 4130 (time=10.325), 0.225664 s/step
+on time step 4148 (time=10.37), 0.224311 s/step
+on time step 4166 (time=10.415), 0.227011 s/step
+on time step 4184 (time=10.46), 0.223375 s/step
+on time step 4202 (time=10.505), 0.223992 s/step
+on time step 4220 (time=10.55), 0.22424 s/step
+on time step 4238 (time=10.595), 0.226773 s/step
+on time step 4256 (time=10.64), 0.223779 s/step
+on time step 4274 (time=10.685), 0.223442 s/step
+on time step 4292 (time=10.73), 0.228092 s/step
+on time step 4310 (time=10.775), 0.224443 s/step
+on time step 4328 (time=10.82), 0.223614 s/step
+on time step 4346 (time=10.865), 0.224727 s/step
+on time step 4364 (time=10.91), 0.225324 s/step
+on time step 4382 (time=10.955), 0.222802 s/step
+on time step 4400 (time=11), 0.222536 s/step
+on time step 4418 (time=11.045), 0.222231 s/step
+on time step 4436 (time=11.09), 0.226574 s/step
+on time step 4454 (time=11.135), 0.224315 s/step
+on time step 4472 (time=11.18), 0.223495 s/step
+on time step 4490 (time=11.225), 0.226544 s/step
+on time step 4508 (time=11.27), 0.224448 s/step
+on time step 4526 (time=11.315), 0.225692 s/step
+on time step 4544 (time=11.36), 0.224899 s/step
+on time step 4562 (time=11.405), 0.228607 s/step
+on time step 4580 (time=11.45), 0.224989 s/step
+on time step 4598 (time=11.495), 0.224975 s/step
+on time step 4616 (time=11.54), 0.22741 s/step
+on time step 4634 (time=11.585), 0.225793 s/step
+on time step 4652 (time=11.63), 0.224691 s/step
+on time step 4670 (time=11.675), 0.224848 s/step
+on time step 4688 (time=11.72), 0.226414 s/step
+on time step 4706 (time=11.765), 0.223945 s/step
+on time step 4724 (time=11.81), 0.224029 s/step
+on time step 4742 (time=11.855), 0.225502 s/step
+on time step 4760 (time=11.9), 0.22824 s/step
+on time step 4778 (time=11.945), 0.226467 s/step
+on time step 4796 (time=11.99), 0.223993 s/step
+field decay(t = 12.015): 1.6908366118827484e-06 / 0.025870362419684788 = 6.535805662297909e-05
+on time step 4814 (time=12.035), 0.2291 s/step
+on time step 4832 (time=12.08), 0.227812 s/step
+on time step 4850 (time=12.125), 0.2257 s/step
+on time step 4868 (time=12.17), 0.224061 s/step
+on time step 4886 (time=12.215), 0.225917 s/step
+on time step 4904 (time=12.26), 0.224145 s/step
+on time step 4922 (time=12.305), 0.223732 s/step
+on time step 4940 (time=12.35), 0.225813 s/step
+on time step 4958 (time=12.395), 0.223294 s/step
+on time step 4976 (time=12.44), 0.223901 s/step
+on time step 4994 (time=12.485), 0.22556 s/step
+on time step 5012 (time=12.53), 0.226935 s/step
+on time step 5030 (time=12.575), 0.224679 s/step
+on time step 5048 (time=12.62), 0.22449 s/step
+on time step 5066 (time=12.665), 0.226032 s/step
+on time step 5084 (time=12.71), 0.229822 s/step
+on time step 5102 (time=12.755), 0.226517 s/step
+on time step 5120 (time=12.8), 0.225261 s/step
+on time step 5138 (time=12.845), 0.227547 s/step
+on time step 5156 (time=12.89), 0.225517 s/step
+on time step 5174 (time=12.935), 0.226189 s/step
+on time step 5192 (time=12.98), 0.225569 s/step
+on time step 5210 (time=13.025), 0.227152 s/step
+on time step 5228 (time=13.07), 0.226016 s/step
+on time step 5246 (time=13.115), 0.225947 s/step
+on time step 5264 (time=13.16), 0.226229 s/step
+on time step 5282 (time=13.205), 0.22836 s/step
+on time step 5300 (time=13.25), 0.226126 s/step
+on time step 5318 (time=13.295), 0.226252 s/step
+on time step 5336 (time=13.34), 0.228304 s/step
+on time step 5354 (time=13.385), 0.228942 s/step
+on time step 5372 (time=13.43), 0.226045 s/step
+on time step 5390 (time=13.475), 0.225586 s/step
+on time step 5408 (time=13.52), 0.228726 s/step
+on time step 5426 (time=13.565), 0.225255 s/step
+on time step 5444 (time=13.61), 0.225381 s/step
+on time step 5462 (time=13.655), 0.228175 s/step
+on time step 5480 (time=13.7), 0.22536 s/step
+on time step 5498 (time=13.745), 0.225077 s/step
+on time step 5516 (time=13.79), 0.225895 s/step
+on time step 5534 (time=13.835), 0.227692 s/step
+on time step 5552 (time=13.88), 0.225407 s/step
+on time step 5570 (time=13.925), 0.225683 s/step
+on time step 5588 (time=13.97), 0.225883 s/step
+on time step 5606 (time=14.015), 0.228428 s/step
+field decay(t = 14.0175): 4.671514589052951e-07 / 0.025870362419684788 = 1.805739909348309e-05
+on time step 5624 (time=14.06), 0.227247 s/step
+on time step 5642 (time=14.105), 0.226826 s/step
+on time step 5660 (time=14.15), 0.228413 s/step
+on time step 5678 (time=14.195), 0.226708 s/step
+on time step 5696 (time=14.24), 0.226021 s/step
+on time step 5714 (time=14.285), 0.22597 s/step
+on time step 5732 (time=14.33), 0.22859 s/step
+on time step 5750 (time=14.375), 0.224331 s/step
+on time step 5768 (time=14.42), 0.225161 s/step
+on time step 5786 (time=14.465), 0.229205 s/step
+on time step 5804 (time=14.51), 0.225771 s/step
+on time step 5822 (time=14.555), 0.224931 s/step
+on time step 5840 (time=14.6), 0.224533 s/step
+on time step 5858 (time=14.645), 0.225841 s/step
+on time step 5876 (time=14.69), 0.223752 s/step
+on time step 5894 (time=14.735), 0.224386 s/step
+on time step 5913 (time=14.7825), 0.222219 s/step
+on time step 5931 (time=14.8275), 0.227436 s/step
+on time step 5949 (time=14.8725), 0.224459 s/step
+on time step 5967 (time=14.9175), 0.224637 s/step
+on time step 5985 (time=14.9625), 0.228115 s/step
+on time step 6003 (time=15.0075), 0.224663 s/step
+on time step 6021 (time=15.0525), 0.222952 s/step
+on time step 6039 (time=15.0975), 0.222816 s/step
+on time step 6057 (time=15.1425), 0.22488 s/step
+on time step 6075 (time=15.1875), 0.224283 s/step
+on time step 6093 (time=15.2325), 0.223558 s/step
+on time step 6111 (time=15.2775), 0.228408 s/step
+on time step 6129 (time=15.3225), 0.223752 s/step
+on time step 6147 (time=15.3675), 0.226732 s/step
+on time step 6165 (time=15.4125), 0.228063 s/step
+on time step 6183 (time=15.4575), 0.230488 s/step
+on time step 6201 (time=15.5025), 0.226866 s/step
+on time step 6219 (time=15.5475), 0.226025 s/step
+on time step 6237 (time=15.5925), 0.227164 s/step
+on time step 6255 (time=15.6375), 0.227892 s/step
+on time step 6273 (time=15.6825), 0.225121 s/step
+on time step 6291 (time=15.7275), 0.225401 s/step
+on time step 6309 (time=15.7725), 0.228143 s/step
+on time step 6327 (time=15.8175), 0.225162 s/step
+on time step 6345 (time=15.8625), 0.224307 s/step
+on time step 6363 (time=15.9075), 0.222382 s/step
+on time step 6381 (time=15.9525), 0.225659 s/step
+on time step 6399 (time=15.9975), 0.224681 s/step
+field decay(t = 16.02): 1.1302021145782388e-07 / 0.025870362419684788 = 4.368713882872653e-06
+on time step 6417 (time=16.0425), 0.225331 s/step
+on time step 6435 (time=16.0875), 0.226291 s/step
+on time step 6453 (time=16.1325), 0.224102 s/step
+on time step 6471 (time=16.1775), 0.22419 s/step
+on time step 6489 (time=16.2225), 0.22546 s/step
+on time step 6507 (time=16.2675), 0.225707 s/step
+on time step 6525 (time=16.3125), 0.223676 s/step
+on time step 6543 (time=16.3575), 0.223058 s/step
+on time step 6561 (time=16.4025), 0.222653 s/step
+on time step 6579 (time=16.4475), 0.226147 s/step
+on time step 6597 (time=16.4925), 0.223133 s/step
+on time step 6615 (time=16.5375), 0.224396 s/step
+on time step 6633 (time=16.5825), 0.226081 s/step
+on time step 6651 (time=16.6275), 0.223001 s/step
+on time step 6669 (time=16.6725), 0.22456 s/step
+on time step 6687 (time=16.7175), 0.227303 s/step
+on time step 6705 (time=16.7625), 0.226305 s/step
+on time step 6723 (time=16.8075), 0.223722 s/step
+on time step 6741 (time=16.8525), 0.224385 s/step
+on time step 6759 (time=16.8975), 0.224399 s/step
+on time step 6777 (time=16.9425), 0.226735 s/step
+on time step 6796 (time=16.99), 0.221343 s/step
+on time step 6814 (time=17.035), 0.222728 s/step
+on time step 6832 (time=17.08), 0.22718 s/step
+on time step 6850 (time=17.125), 0.224219 s/step
+on time step 6868 (time=17.17), 0.224257 s/step
+on time step 6886 (time=17.215), 0.22407 s/step
+on time step 6904 (time=17.26), 0.227248 s/step
+on time step 6922 (time=17.305), 0.223361 s/step
+on time step 6940 (time=17.35), 0.225076 s/step
+on time step 6958 (time=17.395), 0.23076 s/step
+on time step 6976 (time=17.44), 0.22677 s/step
+on time step 6994 (time=17.485), 0.224501 s/step
+on time step 7012 (time=17.53), 0.226203 s/step
+on time step 7030 (time=17.575), 0.228278 s/step
+on time step 7048 (time=17.62), 0.226228 s/step
+on time step 7066 (time=17.665), 0.224742 s/step
+on time step 7084 (time=17.71), 0.224173 s/step
+on time step 7102 (time=17.755), 0.22802 s/step
+on time step 7120 (time=17.8), 0.223985 s/step
+on time step 7138 (time=17.845), 0.223433 s/step
+on time step 7156 (time=17.89), 0.226981 s/step
+on time step 7174 (time=17.935), 0.225517 s/step
+on time step 7192 (time=17.98), 0.225153 s/step
+field decay(t = 18.0225): 3.7163079921469695e-08 / 0.025870362419684788 = 1.436511762710841e-06
+on time step 7210 (time=18.025), 0.225364 s/step
+on time step 7228 (time=18.07), 0.226443 s/step
+on time step 7246 (time=18.115), 0.22388 s/step
+on time step 7264 (time=18.16), 0.223371 s/step
+on time step 7282 (time=18.205), 0.225018 s/step
+on time step 7300 (time=18.25), 0.222799 s/step
+on time step 7318 (time=18.295), 0.223113 s/step
+on time step 7336 (time=18.34), 0.223048 s/step
+on time step 7354 (time=18.385), 0.224746 s/step
+on time step 7372 (time=18.43), 0.223289 s/step
+on time step 7390 (time=18.475), 0.224216 s/step
+on time step 7408 (time=18.52), 0.223802 s/step
+on time step 7426 (time=18.565), 0.226675 s/step
+on time step 7444 (time=18.61), 0.227899 s/step
+on time step 7462 (time=18.655), 0.225097 s/step
+on time step 7480 (time=18.7), 0.230234 s/step
+on time step 7498 (time=18.745), 0.224023 s/step
+on time step 7516 (time=18.79), 0.225206 s/step
+on time step 7534 (time=18.835), 0.225259 s/step
+on time step 7552 (time=18.88), 0.22696 s/step
+on time step 7570 (time=18.925), 0.223693 s/step
+on time step 7588 (time=18.97), 0.224232 s/step
+on time step 7606 (time=19.015), 0.228815 s/step
+on time step 7624 (time=19.06), 0.226058 s/step
+on time step 7642 (time=19.105), 0.224865 s/step
+on time step 7660 (time=19.15), 0.225205 s/step
+on time step 7678 (time=19.195), 0.228396 s/step
+on time step 7696 (time=19.24), 0.225307 s/step
+on time step 7714 (time=19.285), 0.224168 s/step
+on time step 7732 (time=19.33), 0.224286 s/step
+on time step 7750 (time=19.375), 0.228393 s/step
+on time step 7768 (time=19.42), 0.224442 s/step
+on time step 7786 (time=19.465), 0.225604 s/step
+on time step 7804 (time=19.51), 0.227015 s/step
+on time step 7822 (time=19.555), 0.224288 s/step
+on time step 7840 (time=19.6), 0.226005 s/step
+on time step 7858 (time=19.645), 0.222501 s/step
+on time step 7876 (time=19.69), 0.225592 s/step
+on time step 7894 (time=19.735), 0.224592 s/step
+on time step 7912 (time=19.78), 0.224329 s/step
+on time step 7930 (time=19.825), 0.226826 s/step
+on time step 7948 (time=19.87), 0.224385 s/step
+on time step 7966 (time=19.915), 0.224037 s/step
+on time step 7984 (time=19.96), 0.226004 s/step
+on time step 8002 (time=20.005), 0.22826 s/step
+field decay(t = 20.025000000000002): 2.125839304621847e-08 / 0.025870362419684788 = 8.217276859655794e-07
+run 0 finished at t = 20.025000000000002 (8010 timesteps)
+done: 32.4 min (+ norm 0.0 min), 8.04e+06 voxels, 8010 steps; R(600nm) 0.365 T 0.128
+
+Elapsed run time = 1943.4185 s
