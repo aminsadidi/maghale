@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamm Sensor Red Shift, Revised</title>
+<style>
+:root{--bg:#f6f5f1;--paper:#fff;--ink:#1d2330;--ink2:#4a5263;--line:#e3e1da;--accent:#1f4e9c;--accent-soft:#e8eef8;--gold:#b8892a;--gold-soft:#faf3e3;
+--good:#2a7a4b;--good-soft:#e7f4ec;--warn:#9a5b00;--warn-soft:#fbf1e1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Serif 4",Georgia,"Times New Roman",serif;line-height:1.6;font-size:15.5px}
+.page{max-width:900px;margin:0 auto;padding:28px 16px 60px}
+header.cover{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:30px 32px 24px;border-top:6px solid var(--accent)}
+.kicker{color:var(--gold);font:600 .85rem/1.4 "DejaVu Sans",Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:1.65rem;line-height:1.3;margin:.4rem 0 .6rem}
+.meta{color:var(--ink2);font-size:.95rem}
+section{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px 28px;margin-top:18px}
+h2{font-size:1.22rem;margin:0 0 .7rem;color:var(--accent);font-family:"DejaVu Sans",Arial,sans-serif}
+h3{font-size:1.02rem;margin:1.1rem 0 .35rem;font-family:"DejaVu Sans",Arial,sans-serif}
+p{margin:.45rem 0}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.9rem;font-family:"DejaVu Sans",Arial,sans-serif}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{background:#f3f2ed;font-weight:600}
+td.n{text-align:right}
+tr.hl td{background:var(--good-soft)} tr.ms td{background:var(--gold-soft);font-weight:600}
+figure{margin:14px 0;text-align:center}
+figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff;padding:4px}
+figcaption{font-size:.86rem;color:var(--ink2);margin-top:5px;text-align:left}
+.callout{border-left:4px solid var(--gold);background:var(--gold-soft);padding:10px 14px;border-radius:6px;margin:12px 0}
+.callout.g{border-color:var(--good);background:var(--good-soft)} .callout.w{border-color:var(--warn);background:var(--warn-soft)}
+ul,ol{margin:.35rem 0;padding-left:1.3rem} li{margin:.2rem 0}
+.small{font-size:.86rem;color:var(--ink2)}
+@media print{h2,h3{break-after:avoid} body{background:#fff} section,header.cover{break-inside:auto;border:none;padding:10px 0} figure,table{break-inside:avoid} .page{padding:0 10px}}
+@media (max-width:640px){section,header.cover{padding:18px 16px}}
+</style>
+</head>
+<body><div class="page">
+
+<header class="cover">
+  <div class="kicker">Revised numerical study · reply to the comments of G. M. Paternò and A. Rossini</div>
+  <h1>Origin of the ~90 nm red shift of the Ag / nanoparticle-DBR Tamm sensor: full 3D electrodynamic modelling (revised)</h1>
+  <div class="meta">A. Hossain Sadidi, S. M. P. Molaei Tabari — Department of Physics, University of Isfahan (supervisor: Dr. M. Bagheri Harouni)<br>
+  Data: Rossini et al., doi:10.1002/nap2.70138 (arXiv:2601.03795); data set doi:10.5281/zenodo.18064645 · December 2026 · version 2</div>
+</header>
+
+<section>
+<h2>Summary</h2>
+<p>We thank G. M. Paternò and A. Rossini for their careful comments and for the information on the measurements (spectra recorded dry without washing; overnight exposure of 15–16 h at about 20 °C; no adhesion layer). Following their suggestions we (i) reproduced the authors' own transfer-matrix model line by line, (ii) adopted the SEM thicknesses of the DBR, which imply a large pore fraction close to the filling factor of their model, (iii) simulated silver amorphisation over a range of parameters, uniform thinning of the islands, the residue of dried PBS, 8° incidence, and mass-consistent conversion of silver, and (iv) quantified the effect of a laterally inhomogeneous change. About 100 new full 3D runs were added (rounds 9–11, about 350 in total).</p>
+<ol>
+<li><b>Changes of the silver alone do not move the Tamm dip.</b> Amorphisation (five combinations of plasma frequency and damping), thinning of the islands to 80 % or 60 %, and the dried-PBS residue move the Tamm dip by less than about 15 nm. They do, however, reproduce the measured drop of the reflectance of Ag on glass (Fig. S3c,d): amorphisation gives −6.5 to −11 % (measured −5.5 % for PBS, −12.1 % for VLP), thinning to 80 % gives −5.1 %.</li>
+<li><b>With the porous DBR implied by the SEM thicknesses, filling of the pores under the silver produces the measured type of change.</b> AgCl formed from the silver and filling the pores of the TiO<sub>2</sub> layer under the film shifts the dip by +49 nm; with the pores of the next SiO<sub>2</sub> layer, +61 nm; with an additional thin AgCl layer at the interface, +71 nm. The shift remains (+55 to +68 nm) when the silver that is converted is removed from the islands (mass balance). The result is grid-independent (+72 nm with 5 nm and with 3.3 nm cells).</li>
+<li><b>The dip depth is explained by a laterally inhomogeneous conversion.</b> If about 70 % of the illuminated area is converted, the model gives dR = −0.2 % and a rise of R at the old dip of +38 % (PBS measured: +2.1 % and +36 %). For VLP the same mixture gives dR = +2.6 % against +15 % measured: the extra attenuation with VLP is not explained by the buffer chemistry, consistent with a specific VLP effect as proposed in the paper.</li>
+<li><b>Open points.</b> The best combinations reach about 80 % of the measured shift (+71 nm of ~+85–90 nm). The conversion mechanism remains a hypothesis; we give predictions that can be checked on the existing samples (Section 8).</li>
+</ol>
+</section>
+
+<section>
+<h2>1. Point-by-point reply to the comments</h2>
+<table>
+<tr><th style="width:30%">Comment</th><th>Reply and change</th></tr>
+<tr><td>“Why AgCl interlayer without considering also a possible reduction of the silver island thickness?” (G.M.P.)</td><td>Uniform thinning of the islands (to 80 % and 60 % of the height) is now simulated in the device and on glass (Sections 4, 6). Thinning alone moves the Tamm dip by ≤ 5 nm (paired change) but reproduces the Ag-on-glass control (−5.1 % for 80 %). In the mass-consistent runs (Section 5.3) the AgCl formed is removed from the islands as thinning or as dissolution.</td></tr>
+<tr><td>“Why the light is not normal to the surface like the experiments?” (A.R.)</td><td>The 3D runs use normal incidence. A transfer-matrix check with unpolarised light at 8° moves the dip by −2.5 nm and leaves the shifts caused by any of the changes unchanged (+44.5 nm at 0° and at 8° for the pore filling). We added this to Section 7.</td></tr>
+<tr><td>Planar models in the SI of Adv. Opt. Mater. 2025, e03019 reproduce the results qualitatively; why is a planar model not enough and why 3D? (G.M.P.)</td><td>We agree that planar models reproduce the trend qualitatively, and we reworded this point. We ported the TMM code of the SI of the VLP paper and reproduce its DBR curve exactly (Section 2). In planar models the Tamm dip is very sensitive to details that are not constrained by the data: in that model the same change of the silver shifts the dip by +50 nm or by −55 nm depending on the order of the layers (Fig. 2b). The island film couples the Tamm mode to its near field and scattering, which a zeroth-order description misses by up to 0.33 in R. We therefore draw conclusions only from full 3D runs.</td></tr>
+<tr><td>“In our TMM model we used a filling factor = 57 %” (G.M.P.)</td><td>Thank you, this was important. With the SEM thicknesses (110 / 90 nm) fixed, our fit of Fig. 1 gives pore fractions of 44 % (SiO<sub>2</sub>) and 38 % (TiO<sub>2</sub>), in line with your filling factor, and fits the DBR as well as our previous thinner, denser solution (rms 3.1 % vs 2.8 %). The DBR spectrum alone cannot distinguish the two; the SEM thicknesses can, so all new runs use the porous DBR. This changes the conclusion: large pores under the silver make pore filling an efficient way to shift the dip.</td></tr>
+<tr><td>Validation section: only the last check showed a result. (G.M.P.)</td><td>We apologise: a layout error pushed the results column off the page. The table is corrected (Section 3) and its purpose stated: it shows that the numerical method itself (grid, cell size, realisations, material fit) is accurate enough for the conclusions.</td></tr>
+<tr><td>Amorphisation of the silver nanoislands (Chem. Phys. Rev. 2, 021401 (2021)). (G.M.P.)</td><td>Now simulated over a range: plasma frequency reduced by 5–20 % and/or damping increased by 0.15–0.6 eV, in the device and on glass (Section 4). Amorphisation reproduces the Ag-on-glass control quantitatively but does not move the Tamm dip; combined with the pore filling it deepens the dip. We would be grateful for the optical constants of the amorphised silver, if available.</td></tr>
+<tr><td>Interlayer cases raise R below the Tamm feature, which is not understood; AgCl 40 nm shows no attenuation. (A.R.)</td><td>The rise of R on the short-wavelength side is also present in the measured spectra: averaged over 550 nm to the old dip, R increases by +15 % (PBS) and +22 % (VLP), against +15 to +24 % in the model. It occurs because the stop-band edge moves to longer wavelengths together with the Tamm dip. The missing attenuation is the main shortcoming of a uniform change and is resolved by a laterally inhomogeneous conversion (Section 5.4).</td></tr>
+<tr><td>Thickness needed (~55–110 nm): “boh”. (A.R.)</td><td>Agreed; an extra layer of that thickness is implausible. With the porous DBR no extra layer is needed: AgCl filling the existing pores of the TiO<sub>2</sub> layer under the silver (34 nm of AgCl, formed from 14 nm of the 33 nm silver) gives +49 nm.</td></tr>
+<tr><td>Spectra recorded dry, without washing. (A.R.)</td><td>A dried-PBS residue (n = 1.5) filling the voids and covering the film by 65 nm was simulated: it does not shift the dip (−1 nm) and raises the Ag-on-glass reflectance (+5 %, opposite to the measurement), so it is excluded as the main cause.</td></tr>
+<tr><td>Raman; chloride-free buffer; time series (broadening, no attenuation). (G.M.P., A.R.)</td><td>Thank you. Section 8 lists predictions for Raman / EDX, for a chloride-free control and for reflection from the film side and transmission, which can be measured on the existing samples.</td></tr>
+</table>
+</section>
+
+<section>
+<h2>2. The authors' transfer-matrix model</h2>
+<p>We ported the MATLAB code of the SI line by line (<code>tamm/analysis/authors_tmm.py</code>): Ag 33 nm (Drude, filling factor 0.82), 5 × (TiO<sub>2</sub> 90 nm / SiO<sub>2</sub> 110 nm), filling factor 0.57, normal incidence from the substrate. Note that in the spreadsheet of Fig. S6 the TMM columns are on the energy grid of the code (E = 1 + 0.005 i eV, 701 rows), not on the wavelength column of the measured data.</p>
+<ul>
+<li>The DBR curve of Fig. S6 is reproduced to 5 × 10<sup>−6</sup> in R (Fig. 2a).</li>
+<li>The published Tamm-device curve (dip at 625 nm, R = 54 %) differs from what the parameters printed in the code give (641 nm, R = 35 %); it was probably computed with slightly different silver parameters. Could you confirm?</li>
+<li>In the code, TiO<sub>2</sub> is the first layer on the glass and SiO<sub>2</sub> touches the silver; the paper describes SiO<sub>2</sub>/TiO<sub>2</sub> bilayers, and our fit of the DBR also prefers SiO<sub>2</sub> first on the glass (TiO<sub>2</sub> under the silver). Could you confirm the order?</li>
+<li>In this planar model the response to a given change depends strongly on the layer order (Fig. 2b): amorphised silver (+0.3 eV, ω<sub>p</sub> × 0.9) shifts the dip by +50 nm with TiO<sub>2</sub> first and by −55 nm with SiO<sub>2</sub> first. This is why we use the planar model only for trends and the full 3D model for conclusions.</li>
+</ul>
+<figure><img src="{{IMG:fig_r10_authors}}" alt="authors model"><figcaption>Fig. 2. (a) Measured spectra (thin), the TMM curves of Fig. S6 (thick, light) and our port of the published code (dashed). (b) The same model with the layer order of the code (solid, TiO<sub>2</sub> first on the glass) and with SiO<sub>2</sub> first (dashed): as deposited (black), amorphised silver (red), AgCl in the pores of the two layers under the silver (green).</figcaption></figure>
+</section>
+
+<section>
+<h2>3. Numerical method and validation</h2>
+<p>Meep 3D FDTD of the complete device: random island film (AFM statistics: grains 50 ± 18 nm, 14.4 % voids, 33 nm mean thickness; Ag permittivity of Ciesielski et al. 2017, Drude + 2 Lorentz terms) on the DBR on glass, light from the glass side, periodic 0.8 µm cells, 5 nm grid, R and T from Poynting fluxes; the thick glass is added incoherently. All changes are evaluated as <b>paired differences</b> (same random film with and without the change), averaged over 2–3 realisations. The DBR is the porous one with the SEM thicknesses (effective indices 1.68 / 1.25 at 620 nm). The Tamm dip is tracked as the first minimum on the red side of the stop band.</p>
+<table>
+<tr><th>Check</th><th>Result</th></tr>
+<tr><td>Flat 33 nm Ag film in Meep vs exact transfer matrix (both incidence sides)</td><td>|ΔR|, |ΔT| ≤ 0.007</td></tr>
+<tr><td>Drude–Lorentz fit vs tabulated Ag permittivity (350–1000 nm)</td><td>max. relative error 0.18 %</td></tr>
+<tr><td>DBR fit of Fig. 1 (R, T): SEM thicknesses fixed / thicknesses free</td><td>rms 3.1 % (pores 44 / 38 %) / rms 2.8 % (pores 5 / 18 %)</td></tr>
+<tr><td>Full 3D device, as deposited, vs measured Tamm dip</td><td>633 nm (mean of 2 realisations) vs 635 nm</td></tr>
+<tr><td>Realisation scatter of the as-deposited dip</td><td>618 / 635 / 622 nm for three realisations</td></tr>
+<tr><td>Grid convergence of the main result (P = 0.4 µm, 5 nm vs 3.3 nm grid, 2 realisations)</td><td>shift of the best combination +72 nm (5 nm) vs +72 nm (3.3 nm)</td></tr>
+<tr><td>Incidence 8°, unpolarised (transfer matrix)</td><td>absolute dip −2.5 nm; shifts unchanged</td></tr>
+</table>
+<p class="small">The absolute spectrum of an island film depends on the realisation and, by a few nanometres, on the grid, because neighbouring grains are separated by gaps of a few nanometres. All conclusions rest on paired differences, which are robust (grid check above).</p>
+</section>
+
+<section>
+<h2>4. Changes of the silver only</h2>
+<table>
+<tr><th>Change (full 3D device)</th><th class="n">Tamm dip shift</th><th class="n">ΔR<sub>dip</sub></th><th class="n">Ag on glass, ΔR (450–700 nm)</th></tr>
+<tr><td>Amorphised: ω<sub>p</sub> × 0.95, damping +0.15 eV</td><td class="n">+3 nm</td><td class="n">−2 %</td><td class="n">−6.6 %</td></tr>
+<tr><td>Amorphised: ω<sub>p</sub> × 0.85</td><td class="n">+5 nm</td><td class="n">−8 %</td><td class="n">−6.5 %</td></tr>
+<tr><td>Amorphised: damping +0.5 eV</td><td class="n">+1 nm</td><td class="n">0 %</td><td class="n">−10.3 %</td></tr>
+<tr><td>Amorphised: ω<sub>p</sub> × 0.9, damping +0.3 eV</td><td class="n">+5 nm</td><td class="n">−2 %</td><td class="n">−11.4 %</td></tr>
+<tr><td>Amorphised: ω<sub>p</sub> × 0.8, damping +0.6 eV</td><td class="n">+15 nm</td><td class="n">+2 %</td><td class="n">−22.2 %</td></tr>
+<tr><td>Islands thinned to 80 %</td><td class="n">+5 nm</td><td class="n">+3 %</td><td class="n">−5.1 %</td></tr>
+<tr><td>Islands thinned to 60 %</td><td class="n">−1 nm</td><td class="n">+8 %</td><td class="n">−11.0 %</td></tr>
+<tr><td>Dried PBS residue, n = 1.5, voids + 65 nm</td><td class="n">−1 nm</td><td class="n">−17 %</td><td class="n">+5.2 %</td></tr>
+<tr class="ms"><td>Measured PBS / VLP 10 ng/mL</td><td class="n">+85 / +92 nm</td><td class="n">+2 / +15 %</td><td class="n">−5.5 / −12.1 %</td></tr>
+</table>
+<p>For strong changes a second broad minimum near 790 nm becomes deeper than the Tamm dip (the "jumps" of version 1); the Tamm dip itself does not move. The Ag-on-glass control is reproduced by amorphisation or thinning, so these processes very likely occur, but they are not the origin of the shift.</p>
+<figure><img src="{{IMG:fig_r11_glass}}" alt="glass"><figcaption>Fig. 3. Ag film on glass: mean change of reflectance over 450–700 nm (mean ± sd of 2 realisations) for each silver change; dotted lines: measured (Fig. S3c,d).</figcaption></figure>
+</section>
+
+<section>
+<h2>5. Pore filling under the silver</h2>
+<h3>5.1 Why the pores matter</h3>
+<p>With 38–44 % pores, a change of the pore content of the layers next to the silver changes the optical path of the Tamm cavity without any extra layer. The bare-DBR control (red edge moves by ≤ 1 nm) excludes water or salt left in the pores of the whole stack (all pores water: +58 nm in the model). AgCl, however, can only form where silver is present, i.e. under and around the film, so it is compatible with this control.</p>
+<h3>5.2 Results (paired changes, full 3D)</h3>
+<table>
+<tr><th>Change</th><th class="n">Tamm dip shift</th><th class="n">ΔR<sub>dip</sub></th><th class="n">rise of R at old dip</th></tr>
+<tr><td>Pores of the top TiO<sub>2</sub> layer: 50 % AgCl</td><td class="n">+27 nm</td><td class="n">−7 %</td><td class="n">+30 %</td></tr>
+<tr><td>Pores of the top TiO<sub>2</sub> layer: dried salt (n = 1.5)</td><td class="n">+27 nm</td><td class="n">−7 %</td><td class="n">+30 %</td></tr>
+<tr><td>Pores of the top two DBR pairs: water</td><td class="n">+38 nm</td><td class="n">−9 %</td><td class="n">+42 %</td></tr>
+<tr><td>Pores of the top TiO<sub>2</sub> layer: 100 % AgCl (3 realisations)</td><td class="n">+49 nm</td><td class="n">−10 %</td><td class="n">+54 %</td></tr>
+<tr><td>Pores of the top TiO<sub>2</sub> and SiO<sub>2</sub> layers: AgCl (3 realisations)</td><td class="n">+61 nm</td><td class="n">−11 %</td><td class="n">+57 %</td></tr>
+<tr class="hl"><td>Top TiO<sub>2</sub> pores AgCl + 20 nm AgCl at the interface</td><td class="n">+71 nm</td><td class="n">−6 %</td><td class="n">+63 %</td></tr>
+<tr class="hl"><td>Top TiO<sub>2</sub> + SiO<sub>2</sub> pores AgCl + 10 nm AgCl at the interface</td><td class="n">+71 nm</td><td class="n">−7 %</td><td class="n">+58 %</td></tr>
+<tr><td>Top TiO<sub>2</sub> pores AgCl + 20 nm interlayer + amorphised Ag</td><td class="n">+76 nm</td><td class="n">−15 %</td><td class="n">+61 %</td></tr>
+<tr class="ms"><td>Measured PBS / VLP 10 ng/mL (Fig. 2 spectra)</td><td class="n">+85 / +92 nm</td><td class="n">+2 / +15 %</td><td class="n">+36 / +39 %</td></tr>
+</table>
+<h3>5.3 Mass balance</h3>
+<p>Molar volumes of AgCl and Ag (25.8 / 10.3 cm³/mol) give 2.5 nm of AgCl per nm of silver. In the following runs the silver used for the AgCl is removed from the islands.</p>
+<table>
+<tr><th>Mass-consistent conversion</th><th class="n">Tamm dip shift</th><th class="n">ΔR<sub>dip</sub></th><th class="n">rise at old dip</th></tr>
+<tr><td>Top TiO<sub>2</sub> pores 50 % AgCl, Ag 33 → 26 nm</td><td class="n">+33 nm</td><td class="n">−5 %</td><td class="n">+28 %</td></tr>
+<tr><td>Top TiO<sub>2</sub> pores 100 % AgCl, Ag 33 → 19 nm (thinning)</td><td class="n">+55 nm</td><td class="n">−16 %</td><td class="n">+49 %</td></tr>
+<tr><td>Same AgCl, silver lost by dissolution (voids 50 %)</td><td class="n">+43 nm</td><td class="n">+3 %</td><td class="n">+40 %</td></tr>
+<tr><td>Pores + 10 nm interlayer, Ag 33 → 15 nm</td><td class="n">+68 nm</td><td class="n">−15 %</td><td class="n">+55 %</td></tr>
+</table>
+<figure><img src="{{IMG:fig_r11_map}}" alt="map"><figcaption>Fig. 4. Response map: shift of the Tamm dip vs rise of R at the old dip wavelength for every change (paired, mean over realisations; bars: range). Blue: silver only; grey: dried PBS residue; green: pore filling; dark green: pore filling with a thin AgCl interlayer; orange: mass-consistent conversion. Stars: measured.</figcaption></figure>
+<h3>5.4 Dip depth: laterally inhomogeneous conversion</h3>
+<p>The illuminated spot (millimetres) averages regions where the silver is converted and regions where it is not; their spectra add incoherently. We fitted the converted fraction f to the measured change of the spectrum (after aligning the simulated and measured as-deposited dips).</p>
+<table>
+<tr><th>Converted state (best: top TiO<sub>2</sub> pores AgCl + 20 nm interlayer)</th><th class="n">f</th><th class="n">shift</th><th class="n">ΔR<sub>dip</sub></th><th class="n">rise at old dip</th></tr>
+<tr><td>PBS: model</td><td class="n">0.69</td><td class="n">+65 nm</td><td class="n">−0.2 %</td><td class="n">+38 %</td></tr>
+<tr class="ms"><td>PBS: measured</td><td class="n">—</td><td class="n">+85 nm</td><td class="n">+2.1 %</td><td class="n">+36 %</td></tr>
+<tr><td>VLP 10 ng/mL: model</td><td class="n">0.61</td><td class="n">+65 nm</td><td class="n">+2.6 %</td><td class="n">+34 %</td></tr>
+<tr class="ms"><td>VLP 10 ng/mL: measured</td><td class="n">—</td><td class="n">+92 nm</td><td class="n">+15.0 %</td><td class="n">+39 %</td></tr>
+</table>
+<figure><img src="{{IMG:fig_r11_inhomog}}" alt="inhomogeneous"><figcaption>Fig. 5. Measured change of the spectrum (black) and the model with a converted fraction f (green), for PBS (a) and VLP 10 ng/mL (b); dotted: fully converted.</figcaption></figure>
+<p>For PBS the mixture reproduces the depth and the rise at the old dip. For VLP it leaves about 12 % of the attenuation unexplained, which supports the conclusion of the paper that the VLPs add an attenuation of their own.</p>
+</section>
+
+<section>
+<h2>6. Spectra</h2>
+<figure><img src="{{IMG:fig_r9_spectra}}" alt="spectra"><figcaption>Fig. 6. Full 3D device, realisation means (seeds 1, 2), porous DBR with SEM thicknesses. (a) Pore filling of the layers under the silver; (b) silver changes, residue and combinations.</figcaption></figure>
+</section>
+
+<section>
+<h2>7. Interpretation and limitations</h2>
+<ul>
+<li><b>Working hypothesis.</b> Chloride from the buffer converts part of the silver to AgCl, which fills the pores of the porous TiO<sub>2</sub> (and SiO<sub>2</sub>) layer under the film and partly forms a thin layer at the interface; the remaining silver is thinned or amorphised; the conversion is laterally inhomogeneous. This reproduces the continuous red shift with the stop-band edge moving along, the rise of R at the old dip and on the blue side, the depth change for PBS, and the Ag-on-glass controls.</li>
+<li><b>Not yet reproduced.</b> About 80 % of the shift (+71 of ~+85–90 nm); the extra attenuation with VLP.</li>
+<li><b>Assumptions.</b> Bruggeman pore indices; AgCl with n = 2.07; normal incidence, x polarisation (y checked earlier: within 3 nm); 8° incidence checked with the transfer-matrix model only.</li>
+<li><b>Status.</b> This is a hypothesis supported by simulation, not a proof; Section 8 lists measurements that can confirm or rule it out.</li>
+</ul>
+</section>
+
+<section>
+<h2>8. Predictions and suggested measurements</h2>
+<ol>
+<li><b>Reflection from the silver side and transmission of the exposed samples</b> (no new exposure needed). Predicted for the converted state: the falling edge of the film-side reflectance (R = 65 %) moves from 629 nm to about 667 nm; the rising edge of the transmission (T = 10 %) moves from 608 nm to 640–676 nm. The transmission at 720–850 nm distinguishes whether silver is consumed: about 28 % if the islands are thinned by the conversion, about 15 % if not (as deposited: 18 %).</li>
+<li><b>Chloride-free buffer control</b> (phosphate buffer without NaCl / KCl): the hypothesis predicts no red shift.</li>
+<li><b>Raman / EDX / XPS depth profile</b>: chlorine at the Ag / TiO<sub>2</sub> interface and in the top DBR layer.</li>
+<li><b>Exposure time</b>: the shift should grow with time as conversion proceeds, possibly with broadening as the conversion spreads laterally, as you observed.</li>
+</ol>
+<figure><img src="{{IMG:fig_r11_filmside}}" alt="film side"><figcaption>Fig. 7. Predicted reflectance from the silver (air) side (a) and transmittance (b): as deposited (black), converted with the best combination (green), converted with mass balance, silver 33 → 19 nm (blue). Full 3D, mean of 2 realisations.</figcaption></figure>
+<h3>Questions</h3>
+<ul>
+<li>Which layer is first on the glass, SiO<sub>2</sub> or TiO<sub>2</sub>?</li>
+<li>Which silver parameters were used for the Tamm-device curve of Fig. S6?</li>
+<li>Are optical constants of the amorphised silver available (Chem. Phys. Rev. 2021)?</li>
+<li>Could the film-side reflection and the transmission of the exposed samples be measured?</li>
+</ul>
+</section>
+
+<section>
+<h2>Appendix: reproducibility</h2>
+<p class="small">All code, input data and raw results are in the project repository: <code>tamm/analysis</code> (authors_tmm.py, round9.py, round11.py, inhomog.py, final_figs.py), <code>tamm/meep</code> (island generator, 3D FDTD), <code>tamm/ci/cases.py</code> (all ≈ 350 cases), <code>tamm/results/meep</code> (raw results).</p>
+</section>
+
+</div></body>
+</html>
