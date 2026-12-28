@@ -256,7 +256,7 @@ end
 % =====================================================================================================================
 function entangle(root, mode, W, T0)
 %  ENTANGLE - follow-up run for the entanglement study (XX-X cascade pairs, December 2026). Its own folder <root>/entangle
-%  (results, logs), so it never mixes with the trimer campaign. Emitter positions: a cross of 25 points around the best
+%  (results, logs), so it never mixes with the trimer campaign. Emitter positions: a cross of 26 points around the best
 %  spot (x = 0, y = 5 nm): along y (0..12 nm), and along x and z at y = 5 nm (+-1.5 .. +-6 nm); all come from one BEM solve.
 %    E1  mesh 5 nm: best trimers + reference dimers at the band and the biexciton line (band + 2 nm); arm length L +-8 nm
 %    E2  mesh 5 nm: coarse spectra 1150..1750 nm (step 50) of the two best trimers per band
@@ -267,7 +267,7 @@ for d = {'logs', 'results'}, if ~exist(fullfile(eroot, d{1}), 'dir'), mkdir(full
 tf = fullfile(root, 'logs', 'timing.csv');  te = fullfile(eroot, 'logs', 'timing.csv');
 if exist(tf, 'file') && ~exist(te, 'file'), copyfile(tf, te); end                % speed of this PC, for the estimates
 C = tr_config('full');
-ys = 0:1.5:12;  xs = [-6 -4.5 -3 -1.5 1.5 3 4.5 6];
+ys = sort([0:1.5:12, 5]);  xs = [-6 -4.5 -3 -1.5 1.5 3 4.5 6];          % y line includes 5 nm, where the x and z lines cross
 P = [zeros(numel(ys), 1), ys(:), zeros(numel(ys), 1); xs(:), 5 * ones(numel(xs), 1), zeros(numel(xs), 1); ...
      zeros(numel(xs), 1), 5 * ones(numel(xs), 1), xs(:)];
 lab = @(v) strrep(strrep(sprintf('%g', v), '.', 'p'), '-', 'm');
