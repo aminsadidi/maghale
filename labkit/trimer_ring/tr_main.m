@@ -280,7 +280,7 @@ best = [1 2 5 6];                                  % the two best per band (E2, 
 Ds = {{20, 284, 1550}, {25, 288, 1550}, {20, 229, 1320}, {25, 233, 1320}};
 hs = 5;  hf = 4;  dxx = 2;  lspec = 1150:50:1750;
 if strcmp(mode, 'entci')                           % GitHub test: coarse and tiny, same code path
-    hs = 14;  hf = 12;  Gs = Gs(1);  best = 1;  Ds = Ds(1);  lspec = [1450 1550 1650];  C.pos = P([1 4 5], :);  C.plab = C.plab([1 4 5]);
+    hs = 14;  hf = 12;  Gs = Gs([1 4]);  best = 1;  Ds = Ds(1);  lspec = [1450 1550 1650];          % all 25 positions, as on the PC
 end
 mk = @(g, dL) tr_geom(g{1}, g{2}, g{3} + dL, g{4}, g{5}, g{6}, C);
 tr_log(eroot, sprintf('===== entanglement run, mode %s, worker %d of %d, %d emitter positions =====', mode, W.id, W.n, size(C.pos, 1)));
