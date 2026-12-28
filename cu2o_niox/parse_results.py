@@ -3,7 +3,7 @@ Parse SCAPS outputs of CN_study.script (CN_results*.zip unpacked into one folder
 
 usage: python parse_results.py <folder_with_CN_files> <out_folder> [run_manifest.csv]
 
-Checks every run (LESSONS / references/scaps.md):
+Checks every run:
   missing            no output file
   failed             no J-V data in the last block, or the block belongs to another .def (stale copy),
                      or it is byte-identical to the previous run's block (SCAPS re-saved an old result)

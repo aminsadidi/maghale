@@ -8,7 +8,7 @@ if errorlevel 1 (
 )
 cd /d "%~dp0"
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0resume.ps1"
-if errorlevel 1 ( echo [ERROR] send this window to Claude & pause & exit /b 1 )
+if errorlevel 1 ( echo [ERROR] take a screenshot of this window & pause & exit /b 1 )
 echo.
 echo DONE. In SCAPS (Run as administrator): Script set-up -^> CN_resume.script -^> Execute script
 pause

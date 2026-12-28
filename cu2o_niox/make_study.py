@@ -566,7 +566,7 @@ if errorlevel 1 (
 cd /d "%~dp0"
 echo Searching for SCAPS (1-3 minutes) ...
 powershell -NoProfile -Command "$p='C:\Program Files (x86)\Scaps3306'; if(Test-Path (Join-Path $p 'scaps3306.exe')){$d=$p}else{$s=Get-ChildItem -Path C:\,D:\ -Filter 'scaps*.exe' -Recurse -ErrorAction SilentlyContinue | Select-Object -First 1; if(-not $s){Write-Host 'SCAPS NOT FOUND'; exit 1}; $d=$s.DirectoryName}; Set-Content -Path scaps_path.txt -Value $d; New-Item -ItemType Directory -Force -Path (Join-Path $d 'script') | Out-Null; New-Item -ItemType Directory -Force -Path (Join-Path $d 'def') | Out-Null; Copy-Item def\CNd_*.def (Join-Path $d 'def') -Force; Copy-Item def\CN_study.script (Join-Path $d 'script') -Force; Copy-Item def\backup\CN_part*.script (Join-Path $d 'script') -Force; $n=(Get-ChildItem (Join-Path $d 'def') -Filter 'CNd_*.def').Count; Write-Host ('Installed into: ' + $d + '   def files: ' + $n + ' (expected %NDEF%)'); if($n -lt %NDEF%){Write-Host 'NOT ALL FILES COPIED'; exit 1}"
-if errorlevel 1 ( echo [ERROR] install failed - send this window to Claude & pause & exit /b 1 )
+if errorlevel 1 ( echo [ERROR] install failed - take a screenshot of this window & pause & exit /b 1 )
 echo.
 echo DONE. Open SCAPS with "Run as administrator" -^> Script set-up -^> CN_study.script -^> Execute script
 echo Set Windows to never sleep before starting (about %HOURS% hours).
@@ -577,7 +577,7 @@ REM Collects all study outputs (CN_*) into 3 small zips next to this file (each 
 cd /d "%~dp0"
 powershell -NoProfile -Command "$d = Get-Content scaps_path.txt; $f = @(Get-ChildItem -Path $d, (Join-Path $env:LOCALAPPDATA 'VirtualStore') -Recurse -Force -Include 'CN_*.iv','CN_*.qe','CN_*.cv','CN_*.eb' -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Group-Object Name | ForEach-Object { $_.Group[0] }); Write-Host ('files found: ' + $f.Count + ' of %NMAIN% (+%NEB% optional band files)'); $g = @{ 'CN_results_1.zip' = '^CN_(V|WF|T|TR|TS)_'; 'CN_results_2.zip' = '^CN_(NA|NW)_'; 'CN_results_3.zip' = '^CN_(IF|IFW|IFE|LI|TT|NT|CHI|SEN|QE|CV|EB)_' }; foreach ($k in $g.Keys) { $s = @($f | Where-Object { $_.Name -match $g[$k] }); if ($s.Count -gt 0) { Compress-Archive -Path $s.FullName -DestinationPath (Join-Path (Get-Location) $k) -Force; $z = Get-Item $k; Write-Host ($k + ': ' + $s.Count + ' files, ' + [math]::Round($z.Length/1MB,1) + ' MB') } }"
 echo.
-echo Send the 3 zip files (CN_results_1/2/3.zip) in the chat.
+echo Keep the 3 zip files (CN_results_1/2/3.zip) for the analysis.
 pause
 """.replace("%NMAIN%", str(n_main)).replace("%NEB%", str(len(B.runs) - n_main))
     progress = r"""@echo off

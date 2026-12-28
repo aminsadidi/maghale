@@ -8,7 +8,7 @@ if errorlevel 1 (
 )
 cd /d "%~dp0"
 powershell -NoProfile -Command "$d='C:\Program Files (x86)\Scaps3306'; if(Test-Path scaps_path.txt){$d=(Get-Content scaps_path.txt | Select-Object -First 1).Trim()}; $n=(Get-ChildItem (Join-Path $d 'def') -Filter 'CNd_*.def').Count; if($n -lt 412){Write-Host ('def files found: ' + $n + ' - run 1_INSTALL.bat of the main package first'); exit 1}; Copy-Item CN_rerun.script (Join-Path $d 'script') -Force; Write-Host ('Installed CN_rerun.script into ' + $d)"
-if errorlevel 1 ( echo [ERROR] send this window to Claude & pause & exit /b 1 )
+if errorlevel 1 ( echo [ERROR] take a screenshot of this window & pause & exit /b 1 )
 echo.
 echo DONE. In SCAPS (Run as administrator): Script set-up -^> CN_rerun.script -^> Execute script   (about 32 minutes)
 pause

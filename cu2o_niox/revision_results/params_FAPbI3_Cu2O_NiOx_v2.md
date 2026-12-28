@@ -67,7 +67,7 @@ Consequences the study will test:
 - FAPbI3/Cu2O: ΔEv = 0.14 eV (holes go uphill-free), electron block ΔEc = 0.80 eV, interface gap
   Ec,abs - Ev,HTL = 1.37 eV.
 - FAPbI3/NiOx (reverse order): ΔEv = 0.25 eV, electron block 2.54 eV, interface gap 1.26 eV, so a lower
-  Voc ceiling when NiOx touches the absorber (LESSONS: Voc follows this gap).
+  Voc ceiling when NiOx touches the absorber (Voc follows this gap).
 - Cu2O to NiOx: VBM steps up by 0.11 eV toward the metal: a cascade for holes.
 - Contact barrier for holes at the metal: φb ≈ VBM(last HTL) - WF. NiOx last: 5.26 - WF; Cu2O last: 5.37 - WF.
   Ag (4.26) gives ~1.0 eV, Au (5.1) ~0.16-0.27 eV.
@@ -88,7 +88,7 @@ Consequences the study will test:
 | SnO2/FAPbI3 | neutral | 0.6 eV above Ev | single | 1e-17 / 1e-18 | 1e10 | 1e9-1e14 | type, σ, Nit: [S4 p.43214 T3]; Et: [S7 p.11 T4] |
 | FAPbI3/Cu2O | neutral | 0.6 eV above Ev | single | 1e-18 / 1e-19 | 1e10 | 1e9-1e14 | [S4 p.43214 T3]; Et [S7 T4]; sweep range extends [S5] 1e9-1e13 |
 | Cu2O/NiOx | neutral | **mid-gap of the interface gap** (SCAPS reference 9, Et = 0; NiOx VBM to Cu2O CBM = 2.06 eV) | single | 1e-18 / 1e-19 | 1e10 | 1e9-1e14 | **ASSUMED** (no published value). Revision: Nit 1e10/1e12/1e14 x Et 0.1-1.9 eV above NiOx VBM x σ 1e-19-1e-15: no effect (Tab18) |
-| NiOx/Metal | - | - | - | - | - | - | SCAPS cannot put interface defects on a metal contact (LESSONS): modelled with back-contact Sn (electrons), swept 1e1-1e7 cm/s, Sp = 1e7 cm/s. **ASSUMED method** |
+| NiOx/Metal | - | - | - | - | - | - | SCAPS cannot put interface defects on a metal contact: modelled with back-contact Sn (electrons), swept 1e1-1e7 cm/s, Sp = 1e7 cm/s. **ASSUMED method** |
 
 ⚠ Unit typos seen: S7 Table 4 and S2 p.1902 print interface densities in "cm-3"; they are areal (cm-2).
 S4 Table 3 gives "above VB maximum" without a number; 0.6 eV is taken from S7.
